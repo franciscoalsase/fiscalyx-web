@@ -99,6 +99,20 @@ export const guias: Guia[] = [
     fecha: "noviembre de 2026",
   },
   {
+    slug: "vender-criptomonedas-fin-de-ano",
+    titulo: "Vender criptomonedas antes del 31 de diciembre: lo que cambia en tu Renta",
+    resumen: "Compensar pérdidas, repartir ganancias entre años, las pérdidas de 2022 que caducan y el caso Binance.",
+    tema: "Criptomonedas",
+    fecha: "noviembre de 2026",
+  },
+  {
+    slug: "impuestos-vender-bitcoin",
+    titulo: "Cuánto pagas a Hacienda por vender bitcoin (con ejemplos)",
+    resumen: "Pagas por la ganancia, no por la venta: del 19 % al 30 % por tramos. Ejemplos en euros y cuándo se paga.",
+    tema: "Criptomonedas",
+    fecha: "noviembre de 2026",
+  },
+  {
     slug: "binance-hacienda",
     titulo: "Binance y Hacienda: qué declarar si cierras tu cuenta",
     resumen: "Binance cierra cuentas en España el 31 de diciembre. Qué tributa al sacar tu dinero y por qué descargar ya tu historial.",

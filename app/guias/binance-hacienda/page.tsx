@@ -88,7 +88,8 @@ export default function BinanceHacienda() {
       </ul>
       <p>
         Si vas a vender, calcula antes el resultado: según tus precios de compra, puede convenirte llevarte las
-        criptomonedas a otra plataforma en vez de venderlas todas este año, o compensar ganancias con pérdidas.
+        criptomonedas a otra plataforma en vez de venderlas todas este año, o compensar ganancias con pérdidas. Lo vemos en{" "}
+        <Link href="/guias/vender-criptomonedas-fin-de-ano/">Vender criptomonedas antes del 31 de diciembre</Link>.
       </p>
 
       <h2>Qué sabe ya Hacienda de tu Binance</h2>

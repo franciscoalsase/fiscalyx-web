@@ -282,7 +282,9 @@ export default function CalculadoraCripto() {
                 </Link>
               </p>
               <p style={{ marginTop: "1.25rem" }}>
-                Cómo funciona todo esto, en la <Link href="/guias/declarar-criptomonedas-renta/">guía para declarar criptomonedas</Link>.
+                Cómo funciona todo esto, en la <Link href="/guias/declarar-criptomonedas-renta/">guía para declarar criptomonedas</Link>, con ejemplos en{" "}
+                <Link href="/guias/impuestos-vender-bitcoin/">cuánto pagas por vender bitcoin</Link>. Y si piensas vender antes de fin de año, mira{" "}
+                <Link href="/guias/vender-criptomonedas-fin-de-ano/">qué cambia si vendes en diciembre o en enero</Link>.
               </p>
             </div>
           </div>
