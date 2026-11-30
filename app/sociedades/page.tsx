@@ -63,6 +63,22 @@ const preguntas = [
     r: "Depende de cuánto ganas, de cuánto necesitas sacar cada año para vivir y de los riesgos de tu actividad. Lo calculamos con tus números reales antes de que decidas.",
   },
   {
+    p: "¿Cuánto paga de Impuesto sobre Sociedades una SL pequeña?",
+    r: "En 2026, si facturó menos de un millón de euros el año anterior, el 19 % por los primeros 50.000 € de base imponible y el 21 % por el resto. Entre uno y diez millones, el 23 %. Las sociedades nuevas pagan el 15 % el primer año con beneficio y el siguiente. Y si dejas el beneficio en la empresa, la reserva de capitalización reduce la base.",
+  },
+  {
+    p: "¿Qué son los pagos fraccionados de abril, octubre y diciembre?",
+    r: "Adelantos del Impuesto sobre Sociedades del año en curso (modelo 202). Con el método más habitual, cada uno es el 18 % de la cuota del último impuesto presentado, así que una sociedad que pagó cero no adelanta nada. En julio se descuentan del impuesto final.",
+  },
+  {
+    p: "¿Puedo cobrar un sueldo como administrador?",
+    r: "Sí, pero para que la sociedad se lo deduzca los estatutos tienen que decir que el cargo es retribuido, y la cifra se aprueba en junta. Si además trabajas en la empresa, hay otras formas de cobrar. Lo explicamos en la guía de cómo cobrar de tu sociedad, y te decimos qué combinación de sueldo y dividendos te sale mejor.",
+  },
+  {
+    p: "Mi sociedad no ha tenido actividad este año. ¿Tengo que presentar algo?",
+    r: "Sí. Sigue presentando el Impuesto sobre Sociedades y depositando las cuentas anuales, aunque estén a cero, y los trimestrales de IVA si sigue dada de alta. Si no depositas las cuentas, el Registro Mercantil cierra la hoja de la sociedad y no puedes inscribir nada más.",
+  },
+  {
     p: "¿Puedo cambiarme a mitad de año?",
     r: "Sí. Recogemos la contabilidad de tu gestoría actual, la revisamos y seguimos desde ahí. Te avisamos si encontramos algo que haya que corregir.",
   },

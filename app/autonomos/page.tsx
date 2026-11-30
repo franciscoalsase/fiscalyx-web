@@ -76,6 +76,18 @@ const preguntas = [
     r: "La del titular va en la cuota. Si queréis que hagamos también la de tu pareja, o la conjunta, te damos el precio por adelantado.",
   },
   {
+    p: "¿Cuánto dinero tengo que apartar cada trimestre?",
+    r: "Todo el IVA que cobras, porque no es tuyo: lo ingresas en el 303 después de restar el de tus gastos. Y una parte del beneficio para el pago a cuenta del IRPF o, si tus clientes ya te retienen, para lo que salga en la Renta. Antes de cada trimestre te mandamos la cifra para que no te pille por sorpresa.",
+  },
+  {
+    p: "¿Qué gastos me puedo deducir?",
+    r: "Los que están relacionados con tu actividad y tienen factura a tu nombre: material, programas, el alquiler del local, la cuota de autónomos, seguros, asesoría. Si trabajas desde casa, una parte de los suministros. Lo explicamos con ejemplos en la guía de gastos deducibles, y cada trimestre revisamos contigo los que no estés aprovechando.",
+  },
+  {
+    p: "Trabajo por cuenta ajena y quiero darme de alta como autónomo. ¿Puedo?",
+    r: "Sí. Cotizas en los dos regímenes a la vez, presentas los modelos de tu actividad y en la Renta se suman la nómina y lo que ganas como autónomo. Al empezar puedes aplicar la retención reducida del 7 % en tus facturas a empresas. Te explicamos qué te conviene antes del alta.",
+  },
+  {
     p: "¿Hay permanencia?",
     r: "No. Pagas mes a mes y puedes irte cuando quieras. Te entregamos toda tu documentación.",
   },
@@ -264,6 +276,59 @@ export default function Autonomos() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        <section className="seccion" aria-labelledby="ejemplo-aut">
+          <div className="contenedor texto-estrecho">
+            <h2 id="ejemplo-aut">Un trimestre de un autónomo, en euros</h2>
+            <p style={{ marginTop: "1rem" }}>
+              Una consultora que trabaja para empresas factura 12.000 € en el trimestre y gasta 1.500 € en programas,
+              material y formación. Sus clientes le retienen el 15 %. Es un ejemplo con cifras inventadas, pero así
+              es la cuenta que le hacemos:
+            </p>
+            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }}>
+              <table className="tabla tabla-guia">
+                <caption className="visualmente-oculto">Ejemplo de un trimestre de una autónoma que factura con retención</caption>
+                <tbody>
+                  <tr>
+                    <th scope="row">Facturado sin IVA</th>
+                    <td className="importe">12.000&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">IVA que cobra (21 %)</th>
+                    <td className="importe">+2.520&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Retención que le quitan sus clientes (15 %)</th>
+                    <td className="importe">−1.800&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Lo que le llega al banco</th>
+                    <td className="importe">12.720&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">IVA de sus gastos (21 % de 1.500 €)</th>
+                    <td className="importe">315&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Modelo 303: 2.520 € menos 315 €</th>
+                    <td className="importe">2.205&nbsp;€</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Modelo 130</th>
+                    <td className="importe">No lo presenta</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style={{ marginTop: "1.25rem" }}>
+              No presenta el 130 porque más del 70 % de sus ingresos ya llevan retención: los 1.800 € los adelantan
+              sus clientes a Hacienda y cuentan como pagados en su Renta. Lo que sí tiene que tener apartado son los
+              2.205 € del IVA, que se pagan el día 20 del mes siguiente al trimestre. Si se acaba de dar de alta, sus
+              facturas pueden llevar el 7 % de retención ese año y los dos siguientes, y entonces le llega más dinero
+              ahora y paga más en la Renta.
+            </p>
           </div>
         </section>
 
