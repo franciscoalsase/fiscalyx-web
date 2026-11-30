@@ -34,7 +34,9 @@ export default function GestoriaVegaBaja() {
           <p>
             Si estás en Orihuela o en Torrevieja, tienes páginas con lo propio de cada sitio:{" "}
             <Link href="/gestoria-orihuela/">el régimen agrario y la costa de Orihuela</Link> y{" "}
-            <Link href="/gestoria-torrevieja/">los autónomos extranjeros de Torrevieja</Link>.
+            <Link href="/gestoria-torrevieja/">los autónomos extranjeros de Torrevieja</Link>. Y si tu negocio
+            está al otro lado del límite, mira las de <Link href="/gestoria-murcia/">Murcia</Link>,{" "}
+            <Link href="/gestoria-cartagena/">Cartagena</Link> y <Link href="/gestoria-mar-menor/">el Mar Menor</Link>.
           </p>
           <h2>Quién se encarga de cada impuesto</h2>
           <p>

@@ -21,14 +21,20 @@ export default function GestoriaMurcia() {
         <>
           <h2>Al lado de la Región, y online</h2>
           <p>
-            Trabajamos desde la <Link href="/gestoria-vega-baja/">Vega Baja</Link>, a pocos kilómetros de Murcia, y
-            muchos de nuestros clientes viven a un lado del límite y trabajan al otro, entre{" "}
+            La sede está en Alicante, a una hora de Murcia, y muchos de nuestros clientes de la{" "}
+            <Link href="/gestoria-vega-baja/">Vega Baja</Link> viven a un lado del límite y trabajan al otro, entre{" "}
             <Link href="/gestoria-orihuela/">Orihuela</Link> y la Región. Por eso conocemos bien las dos normativas autonómicas y lo que cambia en tus
             impuestos según dónde tengas tu residencia.
           </p>
           <p>
             El servicio es el mismo para toda la Región: nos envías tus facturas por WhatsApp o correo, te avisamos de
             cada plazo, te llamamos antes de cada trimestre y presentamos todo en tu nombre. Sin desplazamientos.
+          </p>
+          <p>
+            Y cada zona tiene lo suyo. Tenemos páginas para <Link href="/gestoria-cartagena/">Cartagena</Link>, con
+            las reglas de las subcontratas; <Link href="/gestoria-lorca/">Lorca</Link>, con el relevo de la empresa
+            familiar; <Link href="/gestoria-molina-de-segura/">Molina de Segura</Link>, con lo que paga una sociedad
+            pequeña, y <Link href="/gestoria-mar-menor/">el Mar Menor</Link>, con el alquiler turístico.
           </p>
           <h2>Murcia tiene su propia escala del IRPF</h2>
           <p>

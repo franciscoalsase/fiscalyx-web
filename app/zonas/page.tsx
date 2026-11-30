@@ -5,9 +5,9 @@ import { Pie } from "@/components/Pie";
 import { comunidades, otrasComunidades, pct, ESTATAL_MAX } from "@/lib/comunidades";
 
 export const metadata: Metadata = {
-  title: "Gestoría online por zonas: Alicante y toda España",
+  title: "Gestoría online por zonas: Alicante, Murcia y España",
   description:
-    "Trabajamos online con autónomos y sociedades de toda España. Lo que cambia en cada ciudad de la provincia de Alicante y en cada comunidad autónoma.",
+    "Trabajamos online con autónomos y sociedades de toda España. Lo que cambia en cada ciudad de Alicante y de la Región de Murcia, y en cada comunidad autónoma.",
   alternates: { canonical: "/zonas/" },
 };
 
@@ -25,6 +25,14 @@ const alicante = [
   { ruta: "/gestoria-san-vicente-del-raspeig/", nombre: "San Vicente del Raspeig", tema: "Empresas emergentes: lo que da la ley de startups." },
   { ruta: "/gestoria-villena/", nombre: "Villena", tema: "Comprar una nave: IVA o transmisiones patrimoniales." },
   { ruta: "/gestoria-xabia/", nombre: "Xàbia", tema: "Herencias en la Comunitat Valenciana: bonificaciones de 2026 y 2027." },
+];
+
+const murcia = [
+  { ruta: "/gestoria-murcia/", nombre: "Murcia", tema: "La escala autonómica del IRPF y los impuestos que gestiona la Región." },
+  { ruta: "/gestoria-cartagena/", nombre: "Cartagena", tema: "Subcontratas: IVA en obras, certificado de contratistas y REA." },
+  { ruta: "/gestoria-lorca/", nombre: "Lorca", tema: "Empresa familiar: donar el negocio a los hijos con la reducción del 99 %." },
+  { ruta: "/gestoria-molina-de-segura/", nombre: "Molina de Segura", tema: "Sociedades pequeñas: tipos de 2026 y 2027 y reserva de capitalización." },
+  { ruta: "/gestoria-mar-menor/", nombre: "el Mar Menor", tema: "Alquiler turístico: registro de la Región, IVA y Renta tras el fin del registro estatal." },
 ];
 
 export default function Zonas() {
@@ -57,6 +65,20 @@ export default function Zonas() {
             </h2>
             <ul className="lista-guias">
               {alicante.map((z) => (
+                <li key={z.ruta}>
+                  <h3>
+                    <Link href={z.ruta}>Gestoría en {z.nombre}</Link>
+                  </h3>
+                  <p>{z.tema}</p>
+                </li>
+              ))}
+            </ul>
+
+            <h2 id="zonas-murcia" className="grupo-guias">
+              Región de Murcia
+            </h2>
+            <ul className="lista-guias">
+              {murcia.map((z) => (
                 <li key={z.ruta}>
                   <h3>
                     <Link href={z.ruta}>Gestoría en {z.nombre}</Link>
