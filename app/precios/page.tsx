@@ -30,7 +30,7 @@ const preguntas = [
   },
   {
     p: "¿Qué pasa si tengo muchas facturas?",
-    r: "La cuota de autónomo cubre la actividad habitual de un profesional o un pequeño negocio. Si tu volumen es muy alto, te lo decimos antes de empezar y te damos una cuota cerrada.",
+    r: "La cuota de autónomo incluye hasta 100 facturas al trimestre, sumando las que emites y las que recibes, que cubren la actividad de casi todos los profesionales y pequeños negocios. Si pasas de 100, te damos una cuota cerrada por escrito antes de empezar.",
   },
 ];
 
@@ -129,6 +129,7 @@ export default function Precios() {
                     <li>Declaración de la Renta del titular</li>
                     <li>Alta en Hacienda y Seguridad Social</li>
                     <li>Asesor asignado, WhatsApp y llamada trimestral</li>
+                    <li>Hasta 100 facturas al trimestre</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=autonomo">Calcular y empezar como autónomo</Link>
                 </li>

@@ -88,6 +88,10 @@ const preguntas = [
     r: "Sí. Cotizas en los dos regímenes a la vez, presentas los modelos de tu actividad y en la Renta se suman la nómina y lo que ganas como autónomo. Al empezar puedes aplicar la retención reducida del 7 % en tus facturas a empresas. Te explicamos qué te conviene antes del alta.",
   },
   {
+    p: "¿Hay un límite de facturas?",
+    r: "La cuota incluye hasta 100 facturas al trimestre, sumando las que emites y las que recibes. Si pasas de 100, te damos una cuota cerrada por escrito antes de empezar.",
+  },
+  {
     p: "¿Hay permanencia?",
     r: "No. Pagas mes a mes y puedes irte cuando quieras. Te entregamos toda tu documentación.",
   },
