@@ -213,7 +213,7 @@ export const guias: Guia[] = [
   {
     slug: "irpf-por-comunidades-2026",
     titulo: "El IRPF por comunidades en 2026",
-    resumen: "La escala autonómica de cada comunidad, ordenada de menor a mayor: tramos, tipo mínimo y máximo, el máximo con la estatal y el ITP.",
+    resumen: "La escala autonómica de cada comunidad, ordenada de menor a mayor: tramos, tipo mínimo y máximo, y el máximo sumando la estatal.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
   },

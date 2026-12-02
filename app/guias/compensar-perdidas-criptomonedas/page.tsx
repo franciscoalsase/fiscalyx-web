@@ -21,11 +21,11 @@ export default function CompensarPerdidas() {
         titulo: "Revisa tu año antes del 31 de diciembre",
         texto: "Calculamos dónde estás este año, qué pérdidas tienes pendientes de años anteriores y cómo encajarlo todo en tu Renta.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
         { nombre: "Ley del IRPF, artículo 49 (integración y compensación en la base del ahorro)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
-        { nombre: "Escala de la base del ahorro 2026", url: "https://guiafiscal.es/irpf/tramos-irpf/" },
+        { nombre: "Ley 35/2006 del IRPF, artículos 66 y 76: escala de la base del ahorro (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
       ]}
     >
       <h2>Cómo funciona la compensación</h2>

@@ -35,7 +35,7 @@ export default function GastosDeducibles() {
         titulo: "Que no se te escape ningún gasto",
         texto: "En la llamada antes de cada trimestre repasamos tus gastos contigo y te decimos cuáles entran. Desde 49 € al mes, sin permanencia.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: estimación directa simplificada y difícil justificación", url: "https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Presentacion/100/7_4_2.html" },

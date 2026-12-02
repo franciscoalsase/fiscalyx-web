@@ -7,12 +7,12 @@ import { MapaIrpf } from "@/components/MapaIrpf";
 export const metadata: Metadata = {
   title: "IRPF por comunidades en 2026: escalas y tipos",
   description:
-    "La escala autonómica del IRPF de 2026 en cada comunidad: tramos, tipo mínimo y máximo, máximo con la estatal e ITP, con datos de Hacienda.",
+    "La escala autonómica del IRPF de 2026 en cada comunidad: tramos, tipo mínimo y máximo, y máximo con la estatal, con datos de Hacienda.",
   alternates: { canonical: "/guias/irpf-por-comunidades-2026/" },
 };
 
 const filas = [
-  ...comunidades.map((c) => ({ nombre: c.nombre, tramos: c.tramos, min: c.min, max: c.max, itp: c.itp.replace(/, el más bajo.*$/, ""), pagina: `/gestoria-${c.slug}/` })),
+  ...comunidades.map((c) => ({ nombre: c.nombre, tramos: c.tramos, min: c.min, max: c.max, pagina: `/gestoria-${c.slug}/` })),
   ...otrasComunidades,
 ].sort((a, b) => a.max - b.max || a.min - b.min);
 
@@ -29,7 +29,7 @@ export default function IrpfComunidades() {
         titulo: "Tu Renta, con las deducciones de tu comunidad",
         texto: "Llevamos autónomos y sociedades de todas las comunidades de régimen común, con la escala y las deducciones autonómicas aplicadas.",
         href: "/empezar/",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Ministerio de Hacienda: Tributación Autonómica, medidas 2026, capítulo I", url: "https://www.hacienda.gob.es/SGFAL/FinanciacionTerritorial/Autonomica/Capitulo-I-Tributacion-Autonomica-2026.pdf" },
@@ -61,7 +61,6 @@ export default function IrpfComunidades() {
               <th scope="col">Tipo mínimo</th>
               <th scope="col">Tipo máximo</th>
               <th scope="col">Máximo con la estatal</th>
-              <th scope="col">ITP vivienda usada</th>
             </tr>
           </thead>
           <tbody>
@@ -74,7 +73,6 @@ export default function IrpfComunidades() {
                 <td>{pct(f.min)}</td>
                 <td>{pct(f.max)}</td>
                 <td>{pct(Math.round((f.max + ESTATAL_MAX) * 100) / 100)}</td>
-                <td>{f.itp}</td>
               </tr>
             ))}
           </tbody>

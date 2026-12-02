@@ -38,13 +38,13 @@ export const prices = {
       tiers: [
         { label: "Hasta 200 operaciones", price: "301,29 €", total: 301.29 },
         { label: "Hasta 2.000 operaciones", price: "664,29 €", total: 664.29 },
-        { label: "Más volumen, DeFi o NFT", price: "desde 1.149,50 €", total: 1149.5 },
+        { label: "Más de 2.000 operaciones, DeFi o NFT", price: "desde 1.149,50 €", total: 1149.5, criterio: "Depende de los protocolos y monederos; te damos el precio cerrado por escrito antes de empezar." },
       ],
     },
     {
       name: "Modelo 721",
       detail: "Declaración de criptomonedas custodiadas en el extranjero por más de 50.000 €.",
-      tiers: [{ label: "Por ejercicio", price: "desde 181,50 €", total: 181.5 }],
+      tiers: [{ label: "Por ejercicio", price: "desde 181,50 €", total: 181.5, criterio: "Depende del número de plataformas; te damos el precio cerrado por escrito antes de empezar." }],
     },
     {
       name: "Regularización o requerimiento",

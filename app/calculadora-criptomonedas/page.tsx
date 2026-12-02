@@ -295,7 +295,8 @@ export default function CalculadoraCripto() {
             <p className="nota-fuente">
               Método FIFO del artículo 37.2 de la Ley del IRPF, que Hacienda aplica a las criptomonedas. Escala del ahorro vigente: 19 % hasta 6.000 €, 21 % hasta
               50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % a partir de ahí. Es una estimación: no
-              sustituye a revisar tu caso.
+              sustituye a revisar tu caso. Parámetros revisados el 2 de diciembre de 2026, según los artículos 37.2, 66 y
+              76 de la Ley 35/2006 del IRPF.
             </p>
           </div>
         </section>

@@ -95,7 +95,7 @@ export default function Criptomonedas() {
                 </a>
                 <a
                   className="enlace-sencillo"
-                  href={whatsappLink("Hola, tengo una consulta sobre criptomonedas.")}
+                  href={whatsappLink("Hola, quiero presupuesto para mi Renta con criptomonedas. Plataformas que uso: ")}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
@@ -145,7 +145,10 @@ export default function Criptomonedas() {
                     <tbody>
                       {s.tiers.map((t) => (
                         <tr key={t.label}>
-                          <th scope="row">{t.label}</th>
+                          <th scope="row">
+                            {t.label}
+                            {"criterio" in t && t.criterio ? <span className="tier-criterio">{t.criterio}</span> : null}
+                          </th>
                           <td className="importe">{t.price}</td>
                         </tr>
                       ))}

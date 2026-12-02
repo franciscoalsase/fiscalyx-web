@@ -39,7 +39,7 @@ export default function CuantoCuestaGestoria() {
         titulo: "Compara con nuestra cuota",
         texto: `${prices.autonomoMes} € al mes para autónomos, con la Renta, los resúmenes anuales y el alta dentro. Sin permanencia.`,
         href: "/empezar/",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Getrenn: precios de gestorías para autónomos en 2026", url: "https://www.getrenn.com/es/blog/gestoria-autonomos-precios" },

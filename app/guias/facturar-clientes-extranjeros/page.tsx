@@ -28,7 +28,7 @@ export default function FacturarExtranjeros() {
         titulo: "¿Trabajas para clientes de fuera?",
         texto: "Nos ocupamos del alta en el ROI, del 349 y de que cada factura lleve la mención correcta. Dentro de la cuota de autónomo.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Ley 37/1992 del IVA, artículos 69 y 70: lugar de prestación de los servicios", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },

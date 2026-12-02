@@ -146,6 +146,9 @@ export default function CalculadoraCuota() {
                 2027: rendimiento neto menos un 7 % de gastos genéricos (un 3 % si eres societario), dividido entre doce,
                 y cuota del 31,50 % de la base.
               </p>
+              <p className="aclaracion parametros">
+                Parámetros revisados el 2 de diciembre de 2026, según la Orden PJC/297/2026, de cotización para 2026.
+              </p>
             </div>
           </div>
         </section>

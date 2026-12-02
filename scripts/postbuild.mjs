@@ -97,6 +97,26 @@ function fechaYAutor(html, ruta) {
   return html;
 }
 
+
+// Accesibilidad de tablas: cada tabla lleva <caption> (si no la tiene, la del título de su sección,
+// oculta a la vista) y cada <th> su scope: col en la cabecera y row en el cuerpo.
+const limpiarTexto = (t) => t.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+function tablasAccesibles(html) {
+  let n = 0;
+  return html.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/g, (todo, attrs, dentro, pos) => {
+    n++;
+    dentro = dentro.replace(/<thead\b[^>]*>[\s\S]*?<\/thead>/g, (t) => t.replace(/<th(?![^>]*\bscope=)(\s|>)/g, '<th scope="col"$1'));
+    dentro = dentro.replace(/<tbody\b[^>]*>[\s\S]*?<\/tbody>/g, (t) => t.replace(/<th(?![^>]*\bscope=)(\s|>)/g, '<th scope="row"$1'));
+    if (!/<caption\b/.test(dentro) && !/aria-label(ledby)?=/.test(attrs)) {
+      const antes = html.slice(0, pos);
+      const titulos = [...antes.matchAll(/<h[2-4]\b[^>]*>([\s\S]*?)<\/h[2-4]>/g)];
+      const t = titulos.length ? limpiarTexto(titulos[titulos.length - 1][1]) : "";
+      if (t) dentro = `<caption class="visualmente-oculto">${t}</caption>` + dentro;
+    }
+    return `<table${attrs}>${dentro}</table>`;
+  });
+}
+
 let paginas = 0, borrados = 0;
 recorrer(OUT, (ruta, nombre) => {
   if (nombre.endsWith(".html")) {
@@ -111,6 +131,7 @@ recorrer(OUT, (ruta, nombre) => {
     html = metasSociales(html);
     // Google pide que la URL del favicon sea estable: quitamos el ?hash que añade Next.
     html = html.replace(/(href="\/(?:favicon\.ico|icon\.svg|icon\.png|apple-icon\.png))\?[^"]*"/g, '$1"');
+    html = tablasAccesibles(html);
     html = fechaYAutor(html, ruta);
     writeFileSync(ruta, html);
     paginas++;

@@ -22,12 +22,11 @@ export default function Modelo347() {
         titulo: "Lo cuadramos por ti",
         texto: "Preparamos el 347 con tu contabilidad y lo revisamos contigo antes de presentarlo. Dentro de la cuota.",
         href: "/empezar/",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: modelo 347, declaración anual de operaciones con terceras personas", url: "https://sede.agenciatributaria.gob.es/Sede/procedimientos/GI27.shtml" },
         { nombre: "Real Decreto 1065/2007, artículos 31 a 35", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984" },
-        { nombre: "Guía Fiscal: modelo 347 para autónomos", url: "https://guiafiscal.es/iva/modelo-347-autonomo-guia/" },
       ]}
       preguntas={[
         {

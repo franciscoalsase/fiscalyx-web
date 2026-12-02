@@ -25,7 +25,7 @@ export default function Calendario2027() {
         titulo: "Que los plazos sean cosa nuestra",
         texto: "Te avisamos antes de cada uno, te llamamos para revisar las cifras y presentamos los modelos. Por una cuota fija y sin permanencia.",
         href: "/empezar/",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: calendario del contribuyente", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente.html" },

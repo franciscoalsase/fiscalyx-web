@@ -55,7 +55,7 @@ const detalle: [string, string, string][] = [
 const puntuales: [string, string, string][] = [
   ["Cambiarte desde otra gestoría", "/cambiar-de-gestoria/", "Sin coste si contratas una cuota"],
   ["Renta con criptomonedas", "/criptomonedas/", `Desde ${prices.cripto[0].tiers[0].price}`],
-  ["Modelo 721", "/guias/modelo-721/", prices.cripto[1].tiers[0].price.replace(/^d/, "D")],
+  ["Modelo 721", "/guias/modelo-721/", `${prices.cripto[1].tiers[0].price.replace(/^d/, "D")}, según el número de plataformas`],
   ["Regularizar años anteriores de cripto", "/criptomonedas/", `Diagnóstico de ${prices.cripto[2].tiers[0].price}, descontable`],
   ["Capitalizar el paro", "/capitalizar-paro/", "Presupuesto cerrado"],
   ["Constituir una sociedad limitada", "/constituir-sociedad/", "Presupuesto cerrado; notaría y Registro aparte"],
@@ -121,7 +121,7 @@ export default function Precios() {
                     </p>
                   </div>
                   <p>
-                    <mark>La Renta va dentro.</mark> En algunas gestorías online se cobra aparte, por ejemplo desde 40 €.
+                    <mark>La Renta va dentro.</mark> En algunas gestorías online se paga aparte; mira cuánto en nuestra <Link href="/guias/comparativa-gestorias-online/">comparativa</Link>.
                   </p>
                   <ul className="honorarios-incluye">
                     <li>Modelos 303, 130, 111 y 115</li>
@@ -171,6 +171,7 @@ export default function Precios() {
                     {prices.cripto[0].tiers.map((t) => (
                       <li key={t.label}>
                         Renta, {t.label.charAt(0).toLowerCase() + t.label.slice(1)}: {t.price}
+                        {"criterio" in t && t.criterio ? ` (${t.criterio.charAt(0).toLowerCase() + t.criterio.slice(1).replace(/\.$/, "")})` : ""}
                       </li>
                     ))}
                     <li>Modelo 721: {prices.cripto[1].tiers[0].price}</li>

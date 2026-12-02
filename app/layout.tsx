@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Fiscalyx",
   },
   description:
-    "Gestoría online para autónomos y sociedades de toda España. Economistas colegiados, cuota fija, un asesor asignado y sin permanencia.",
+    "Gestoría online para autónomos y SL con un economista colegiado asignado. Renta incluida y sin permanencia, desde 49 €/mes + IVA. También tu Renta con cripto.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Gestoría y asesoría online de economistas colegiados | Fiscalyx",
@@ -53,7 +53,7 @@ const datosEstructurados = {
   telephone: `+${site.phoneIntl}`,
   areaServed: { "@type": "Country", name: "España" },
   priceRange: "Desde 49 € al mes",
-  logo: `${site.url}/icon.png`,
+  logo: `${site.url}/logo-512.png`,
   image: `${site.url}/og.png`,
   openingHoursSpecification: [
     {

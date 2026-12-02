@@ -21,7 +21,7 @@ export default function RentaAutonomos() {
         titulo: "Tu Renta, dentro de la cuota",
         texto: "Hacemos la declaración del titular con el año ya revisado trimestre a trimestre, sin factura aparte en abril.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Ley 35/2006 del IRPF, artículos 28 a 32 y 96", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },

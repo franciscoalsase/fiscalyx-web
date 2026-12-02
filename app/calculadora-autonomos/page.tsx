@@ -167,6 +167,10 @@ export default function Calculadora() {
                 130 real se calcula con lo acumulado en el año y resta los pagos anteriores. Para una cifra exacta,
                 hay que revisar cada factura.
               </p>
+              <p className="aclaracion parametros">
+                Parámetros revisados el 2 de diciembre de 2026, según la Ley 37/1992 del IVA (artículo 90) y la Ley
+                35/2006 del IRPF y su reglamento (artículo 110 del RIRPF: el 20 % del rendimiento acumulado).
+              </p>
             </div>
           </div>
         </section>
@@ -181,7 +185,7 @@ export default function Calculadora() {
               </p>
             </div>
             <Link className="boton boton-claro" href="/empezar/?plan=autonomo">
-              Empezar<span className="visualmente-oculto"> como autónomo</span>
+              Calcula tu cuota<span className="visualmente-oculto"> como autónomo</span>
             </Link>
           </div>
         </section>

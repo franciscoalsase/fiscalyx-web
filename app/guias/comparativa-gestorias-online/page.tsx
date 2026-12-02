@@ -73,7 +73,7 @@ export default function ComparativaGestorias() {
         titulo: "Compara también con nosotros",
         texto: "Te decimos por escrito qué incluye tu cuota y qué va aparte, antes de que decidas.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={filas.filter((f) => f.fuente.startsWith("http")).map((f) => ({ nombre: `${f.nombre}: precios publicados`, url: f.fuente }))}
     >

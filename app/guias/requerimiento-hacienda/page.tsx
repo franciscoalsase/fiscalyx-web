@@ -21,7 +21,7 @@ export default function RequerimientoHacienda() {
         titulo: "Reenvíanos la carta",
         texto: "Te decimos qué piden y qué plazo tienes en 24 horas laborables. Si hay que contestar o alegar, te damos el precio antes de empezar.",
         href: "/empezar/",
-        boton: "Empezar",
+        boton: "Pedir presupuesto",
       }}
       fuentes={[
         { nombre: "Ley 58/2003, General Tributaria (artículos 188, 203, 223 y 235)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },

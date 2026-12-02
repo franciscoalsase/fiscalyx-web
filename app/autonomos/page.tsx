@@ -165,11 +165,11 @@ export default function Autonomos() {
               </p>
               <div className="acciones">
                 <Link className="boton boton-principal" href="/empezar/?plan=autonomo">
-                  Empezar<span className="visualmente-oculto"> como autónomo</span>
+                  Calcula tu cuota<span className="visualmente-oculto"> como autónomo</span>
                 </Link>
                 <a
                   className="enlace-sencillo"
-                  href={whatsappLink("Hola, soy autónomo y quería información.")}
+                  href={whatsappLink("Hola, soy autónomo/a y quiero información sobre la cuota de 49 €. Me dedico a: ")}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
@@ -222,7 +222,7 @@ export default function Autonomos() {
                     <th scope="col">
                       <span className="visualmente-oculto">Concepto</span>
                     </th>
-                    <th scope="col">Gestoría online habitual</th>
+                    <th scope="col">Lo publicado por otras gestorías online (revisado el 2/12/2026)</th>
                     <th scope="col" className="comparar-nos">Fiscalyx</th>
                   </tr>
                 </thead>
@@ -256,8 +256,9 @@ export default function Autonomos() {
               </table>
             </div>
             <p className="nota-fuente">
-              Comparación con las tarifas y condiciones publicadas por gestorías online para autónomos en noviembre de
-              2026. Los rangos de precio del mercado, y cómo calcular lo que pagarás en un año, están en{" "}
+              Comparación con las tarifas y condiciones publicadas por gestorías online para autónomos, revisadas el 2 de diciembre de
+              2026; el detalle de cada una está en la{" "}
+              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link>. Los rangos de precio del mercado, y cómo calcular lo que pagarás en un año, están en{" "}
               <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría para autónomos</Link>.
             </p>
           </div>

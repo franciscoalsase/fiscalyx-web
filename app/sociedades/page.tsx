@@ -105,11 +105,11 @@ export default function Sociedades() {
               </p>
               <div className="acciones">
                 <a className="boton boton-principal" href="/empezar/?plan=sociedad">
-                  Empezar<span className="visualmente-oculto"> con tu sociedad</span>
+                  Calcula tu cuota<span className="visualmente-oculto"> con tu sociedad</span>
                 </a>
                 <a
                   className="enlace-sencillo"
-                  href={whatsappLink("Hola, quería información para mi sociedad.")}
+                  href={whatsappLink("Hola, tengo una SL y quiero presupuesto. Facturas al mes aproximadas: ")}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
@@ -182,7 +182,7 @@ export default function Sociedades() {
             <div className="cabeza-seccion">
               <h2 id="julio-sl">Sin factura extra en julio</h2>
               <p>
-                En julio toca el Impuesto sobre Sociedades y el depósito de las cuentas anuales, y es cuando muchas
+                En julio toca el Impuesto sobre Sociedades y el depósito de las cuentas anuales, y es cuando algunas
                 gestorías pasan una factura aparte. Con nosotros, el cierre del año va dentro de la cuota.
               </p>
             </div>
@@ -193,7 +193,7 @@ export default function Sociedades() {
                     <th scope="col">
                       <span className="visualmente-oculto">Concepto</span>
                     </th>
-                    <th scope="col">Lo habitual</th>
+                    <th scope="col">Lo publicado por otras gestorías online (revisado el 2/12/2026)</th>
                     <th scope="col" className="comparar-nos">Fiscalyx</th>
                   </tr>
                 </thead>
@@ -222,7 +222,9 @@ export default function Sociedades() {
               </table>
             </div>
             <p className="nota-fuente">
-              Comparación con las tarifas y condiciones publicadas por gestorías online para sociedades en noviembre de 2026.
+              Comparación con las tarifas y condiciones publicadas por gestorías online para sociedades, revisadas el 2 de diciembre de 2026. Para
+              autónomos, el detalle de cada gestoría está en la{" "}
+              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link>.
             </p>
           </div>
         </section>

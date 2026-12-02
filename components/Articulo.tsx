@@ -178,7 +178,7 @@ export function Articulo({
                   {cta.boton}
                   {cta.boton === "Empezar" && <span className="visualmente-oculto"> con Fiscalyx</span>}
                 </Link>
-                <a className="enlace-sencillo" href={whatsappLink(`Hola, vengo de la guía «${titulo}» y tengo una duda.`)} target="_blank" rel="nofollow noopener noreferrer">
+                <a className="enlace-sencillo" href={whatsappLink(`Hola, he leído la guía «${titulo}» y tengo una duda: `)} target="_blank" rel="nofollow noopener noreferrer">
                   Escríbenos por WhatsApp
                 </a>
               </div>
@@ -188,7 +188,7 @@ export function Articulo({
               <h2 id="fuentes-titulo">Fuentes</h2>
               <ul>
                 {fuentes.map((f) => (
-                  <li key={f.url}>
+                  <li key={f.nombre + f.url}>
                     <a href={f.url} target="_blank" rel="noopener noreferrer">
                       {f.nombre}
                     </a>
@@ -197,7 +197,8 @@ export function Articulo({
               </ul>
               <p>
                 Esta guía es información general y no sustituye al análisis de tu caso. La normativa cambia: revisamos
-                las guías cada vez que hay novedades.
+                las guías cada vez que hay novedades. Si ves un error, avísanos: así{" "}
+                <Link href="/como-trabajamos-las-guias/">revisamos las guías y anotamos cada corrección</Link>.
               </p>
             </section>
             </div>

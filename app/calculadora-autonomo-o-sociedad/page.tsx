@@ -187,6 +187,10 @@ export default function CalculadoraForma() {
                 microempresa del Impuesto sobre Sociedades (19 % y 21 %) y la diferencia entre nuestras cuotas de
                 gestoría. No incluye deducciones personales ni la escala propia de tu comunidad autónoma.
               </p>
+              <p className="aclaracion parametros">
+                Parámetros revisados el 2 de diciembre de 2026, según la Ley 35/2006 del IRPF (artículos 63 y 66), la Ley
+                27/2014 del Impuesto sobre Sociedades (artículo 29) y la Orden PJC/297/2026 de cotización.
+              </p>
             </div>
           </div>
         </section>

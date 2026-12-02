@@ -22,12 +22,12 @@ export default function AutonomoOSociedad() {
         titulo: "Hagamos la cuenta con tus números",
         texto: "Comparamos lo que pagas hoy como autónomo con lo que pagarías con una sociedad, incluidos los costes de la SL. Si compensa, te ayudamos a crearla.",
         href: "/empezar/?plan=sociedad",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: tipos de gravamen del Impuesto sobre Sociedades 2025 y siguientes", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-sociedades-2025/principales-novedades-impuesto-sobre-sociedades-2025/tipos-gravamen.html" },
-        { nombre: "Wolters Kluwer: tipos del Impuesto sobre Sociedades por período", url: "https://www.wolterskluwer.com/es-es/expert-insights/impuesto-sociedades-2023-2024-novedades" },
-        { nombre: "Tramos del IRPF y de la base del ahorro 2026", url: "https://guiafiscal.es/irpf/tramos-irpf/" },
+        { nombre: "Ley 27/2014 del Impuesto sobre Sociedades, artículo 29 y disposición transitoria: tipos de gravamen (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328" },
+        { nombre: "Ley 35/2006 del IRPF, artículos 63, 66 y 76: escalas general y del ahorro (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
       ]}
     >
       <h2>La diferencia de fondo</h2>

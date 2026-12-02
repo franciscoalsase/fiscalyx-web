@@ -22,7 +22,7 @@ export default function Modelo303() {
         titulo: "Te decimos la cifra antes de presentarlo",
         texto: "Preparamos tu 303 con tus facturas, te enseñamos el resultado antes del día 20 y revisamos qué IVA puedes deducir. Dentro de la cuota de autónomo.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: modelo 303, autoliquidación del IVA", url: "https://sede.agenciatributaria.gob.es/Sede/iva.html" },

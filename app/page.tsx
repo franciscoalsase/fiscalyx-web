@@ -52,18 +52,19 @@ export default function Inicio() {
             <div className="portada-texto">
               <h1>Tu gestoría online, llevada por economistas colegiados</h1>
               <p className="entradilla">
-                Llevamos los impuestos y la contabilidad de autónomos y sociedades de toda España por una cuota fija,
-                con un asesor asignado que te contesta en 24 horas laborables. Y si además inviertes en criptomonedas, tu Renta
-                con cripto la hace el mismo asesor.
+                Llevamos los impuestos y la contabilidad de autónomos y sociedades de toda España. Te decimos cuánto vas a
+                pagar antes de cada trimestre y presentamos con tu visto bueno. Para autónomos, {prices.autonomoMes} € al mes
+                + IVA, con la Renta incluida y sin permanencia. Y si además inviertes en criptomonedas, tu Renta con cripto la
+                hace el mismo asesor.
               </p>
             </div>
             <AvisoTrimestre />
             <div className="portada-acciones">
               <div className="acciones">
                 <Link className="boton boton-principal" href="/empezar/">
-                  Empezar<span className="visualmente-oculto"> con Fiscalyx</span>
+                  Calcula tu cuota<span className="visualmente-oculto"> con Fiscalyx</span>
                 </Link>
-                <a className="enlace-sencillo" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
+                <a className="enlace-sencillo" href={whatsappLink("Hola, vengo de la web de Fiscalyx y quiero saber si podéis llevar mis impuestos.")} target="_blank" rel="nofollow noopener noreferrer">
                   Escríbenos por WhatsApp
                 </a>
               </div>
@@ -72,7 +73,8 @@ export default function Inicio() {
               Francisco Seva, que dirige Fiscalyx, lleva <strong>más de 10 años</strong> con los impuestos de autónomos y empresas. Somos{" "}
               <strong>colaboradores sociales de la Agencia Tributaria</strong> y de varias haciendas autonómicas,
               estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
-              cuesta un recargo, <strong>lo pagamos nosotros</strong>.
+              cuesta un recargo, <strong>lo pagamos nosotros</strong> (está en nuestras{" "}
+              <Link href="/condiciones/">condiciones</Link>).
             </p>
             </div>
           </div>

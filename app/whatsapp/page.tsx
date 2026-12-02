@@ -4,6 +4,7 @@ import { site, whatsappDirecto } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Abriendo WhatsApp",
   robots: { index: false, follow: false },
+  alternates: { canonical: null },
 };
 
 // Cuenta la visita (analítica sin cookies) y redirige a WhatsApp con el texto recibido en ?t=

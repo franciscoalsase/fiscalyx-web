@@ -20,14 +20,14 @@ export default function FacturaElectronica() {
         titulo: "Llega a tu fecha con todo preparado",
         texto: "Te ayudamos a elegir un programa de facturación adaptado y revisamos tus primeras facturas para que salgan bien desde el primer día.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
         { nombre: "Agencia Tributaria: medidas del Real Decreto-ley 43/2026", url: "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html" },
         { nombre: "Nota de Hacienda del 5 de octubre de 2026 y calendario anterior", url: "https://www.infoautonomos.com/blog/retraso-verifactu/" },
-        { nombre: "Facturación electrónica obligatoria B2B: Orden HAC/1028/2026 y plazos", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/facturacion-electronica-obligatoria-b2b" },
-        { nombre: "Reglamento de facturación electrónica B2B (Real Decreto 238/2026)", url: "https://www.cuatrecasas.com/es/global/fiscalidad/art/reglamento-facturacion-electronica-obligatorio-operaciones" },
+        { nombre: "Orden HAC/1028/2026, de 2 de octubre: solución pública de facturación electrónica (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20587" },
+        { nombre: "Real Decreto 238/2026, de 25 de marzo: facturación electrónica obligatoria entre empresarios (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7295" },
       ]}
     >
       <h2>Las fechas, de un vistazo</h2>

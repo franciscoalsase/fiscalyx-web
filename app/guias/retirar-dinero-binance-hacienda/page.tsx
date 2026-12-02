@@ -22,7 +22,7 @@ export default function RetirarBinance() {
         titulo: "Antes de retirar una cantidad grande, háblalo con nosotros",
         texto: "Calculamos lo que debes declarar, te preparamos el informe de origen de fondos que suele pedir el banco y, si hay años sin declarar, te decimos cómo regularizarlos.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
         { nombre: "Ley 10/2010 de prevención del blanqueo de capitales", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6737" },

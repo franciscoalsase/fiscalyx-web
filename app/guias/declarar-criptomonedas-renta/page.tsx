@@ -46,8 +46,8 @@ export default function DeclararCriptoRenta() {
       fuentes={[
         { nombre: "Agencia Tributaria: Manual práctico de Renta, ganancias y pérdidas patrimoniales", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos.html" },
         { nombre: "Ley 35/2006 del IRPF (escala del ahorro, artículos 66 y 76)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
-        { nombre: "PwC: la Agencia Tributaria y la fiscalidad de las criptomonedas (recompras y pérdidas)", url: "https://periscopiofiscalylegal.pwc.es/wp-content/uploads/2022/02/La-Agencia-Tributaria-y-la-fiscalidad-de-las-criptomonedas-1.pdf" },
-        { nombre: "Dirección General de Tributos: consulta V1766-22 sobre staking", url: "https://www.cuatrecasas.com/es/spain/articulo/tributacion-del-staking-en-irpf" },
+        { nombre: "Ley 35/2006 del IRPF, artículo 33.5, letras f y g: pérdidas que no se computan si recompras (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
+        { nombre: "Dirección General de Tributos: consulta V1766-22 sobre staking", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1766-22" },
       ]}
       preguntas={[
         {

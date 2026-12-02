@@ -21,11 +21,11 @@ export default function PermutasFifo() {
         titulo: "Cientos de permutas no se calculan a mano",
         texto: "Reconstruimos tu historial de todos los exchanges y monederos, aplicamos FIFO operación por operación y presentamos tu Renta con el archivo que lo justifica.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
         { nombre: "Dirección General de Tributos: consulta vinculante V0999-18", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0999-18" },
-        { nombre: "Escala de la base del ahorro 2026", url: "https://guiafiscal.es/irpf/tramos-irpf/" },
+        { nombre: "Ley 35/2006 del IRPF, artículos 66 y 76: escala de la base del ahorro (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
       ]}
     >
       <h2>Una permuta es una venta</h2>

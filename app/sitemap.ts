@@ -53,10 +53,12 @@ const rutas = [
   "/guias/",
   ...guias.map((g) => `/guias/${g.slug}/`),
   "/quienes-somos/",
+  "/como-trabajamos-las-guias/",
   "/aviso-legal/",
   "/privacidad/",
   "/condiciones/",
   "/cookies/",
+  "/accesibilidad/",
 ];
 
 const fechas = fechasJson as Record<string, { m: string; p: string }>;

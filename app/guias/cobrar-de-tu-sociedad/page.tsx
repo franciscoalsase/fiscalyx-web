@@ -21,11 +21,11 @@ export default function CobrarSociedad() {
         titulo: "Decidimos contigo cuánto y cómo cobrar",
         texto: "Cada año calculamos qué combinación de sueldo y dividendos te deja más dinero neto, y preparamos las nóminas, el acta y las retenciones.",
         href: "/empezar/?plan=sociedad",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: cuadro de tipos de retención del IRPF de 2026", url: "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/CUADRO_TIPOS_RETENCION_IRPF_2026.pdf" },
-        { nombre: "Dirección General de Tributos: consulta V0977-26, de 4 de mayo de 2026", url: "https://www.fiscal-impuestos.com/sites/fiscal-impuestos.com/files/V0977-26.pdf" },
+        { nombre: "Dirección General de Tributos: consulta V0977-26, de 4 de mayo de 2026", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0977-26" },
         { nombre: "Ley de Sociedades de Capital, artículos 217 y 273", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },
         { nombre: "Ley General de la Seguridad Social, artículo 305", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" },
       ]}

@@ -75,7 +75,7 @@ export default function AltaAutonomo() {
         titulo: "Te damos de alta nosotros",
         texto: "El alta en Hacienda y en la Seguridad Social va incluida en nuestra cuota de autónomo. Te ayudamos a elegir epígrafe, base de cotización y la tarifa plana.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Orden HAC/1526/2024, que suprime el modelo 037 (BOE)", url: "https://www.boe.es/boe/dias/2025/01/09/pdfs/BOE-A-2025-410.pdf" },

@@ -23,7 +23,7 @@ export default function Modelo721() {
         titulo: "¿No sabes si te toca?",
         texto: "Revisamos tus saldos a 31 de diciembre, te decimos si estás obligado y, si lo estás, lo presentamos junto con tu Renta.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: qué información debe suministrarse en el modelo 721", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-721-decla-sobre-monedas-extranjero/preguntas-frecuentes-sobre-modelo-721/que-informacion-debe-suministrarse-modelo-721.html" },

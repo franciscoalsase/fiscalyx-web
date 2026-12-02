@@ -22,7 +22,7 @@ export default function Modelo130() {
         titulo: "Que tu Renta no te pille por sorpresa",
         texto: "Cada trimestre revisamos si te toca el 130, aplicamos las deducciones y te decimos cómo va tu IRPF del año antes de llegar a la Renta.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: instrucciones del modelo 130", url: "https://sede.agenciatributaria.gob.es/Sede/impuestos-tasas/impuesto-sobre-renta-personas-fisicas/modelo-130-irpf______esionales-estimacion-directa-fraccionado_/instrucciones.html" },

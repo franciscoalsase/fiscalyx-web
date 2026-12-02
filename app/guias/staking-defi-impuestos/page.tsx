@@ -21,12 +21,12 @@ export default function StakingDefi() {
         titulo: "Cientos de recompensas pequeñas, una sola Renta",
         texto: "Recogemos cada recompensa de tus plataformas y monederos, la valoramos en euros a su fecha y la integramos con tus compras y ventas.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
-        { nombre: "Dirección General de Tributos: consulta vinculante V1766-22 sobre staking", url: "https://www.cuatrecasas.com/es/spain/articulo/tributacion-del-staking-en-irpf" },
-        { nombre: "Dirección General de Tributos: consulta vinculante V0648-24 sobre DeFi", url: "https://www.cuatrecasas.com/es/spain/fiscalidad/art/defi-dgt-analiza-diversas-cuestiones" },
-        { nombre: "Consulta vinculante V1551-25: permutas y staking", url: "https://www.supercontable.com/boletin/H/articulos/tributacion_irpf_perdidas_intercambio_criptomonedas_operaciones_de_staking.html" },
+        { nombre: "Dirección General de Tributos: consulta vinculante V1766-22 sobre staking", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1766-22" },
+        { nombre: "Dirección General de Tributos: consulta vinculante V0648-24 sobre DeFi", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V0648-24" },
+        { nombre: "Dirección General de Tributos: consulta vinculante V1551-25 sobre permutas y staking", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1551-25" },
       ]}
     >
       <h2>Qué dice Hacienda del staking</h2>

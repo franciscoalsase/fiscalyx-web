@@ -29,7 +29,7 @@ export default function CuentasAnuales() {
         titulo: "El cierre, dentro de la cuota",
         texto: "Formulamos las cuentas, preparamos el acta de la junta, legalizamos los libros y las depositamos. Solo pagas aparte las tasas del Registro.",
         href: "/empezar/?plan=sociedad",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Ley de Sociedades de Capital, artículos 253, 279, 282 y 283", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },

@@ -22,7 +22,7 @@ export default function Dac8() {
         titulo: "Revisa tus operaciones antes de que lo haga Hacienda",
         texto: "Reconstruimos tu historial, calculamos cada operación y presentamos tu Renta y el Modelo 721. Si hay años anteriores mal declarados, te decimos cómo regularizarlos y cuánto costaría.",
         href: "/empezar/?plan=cripto",
-        boton: "Empezar",
+        boton: "Calcula tu precio",
       }}
       fuentes={[
         { nombre: "Comisión Europea: DAC8", url: "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en" },

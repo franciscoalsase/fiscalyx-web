@@ -26,7 +26,7 @@ export default function VenderFinDeAno() {
       }}
       fuentes={[
         { nombre: "Ley 35/2006 del IRPF, artículos 14, 33, 48, 49 y 76 (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
-        { nombre: "PwC: la Agencia Tributaria y la fiscalidad de las criptomonedas", url: "https://periscopiofiscalylegal.pwc.es/wp-content/uploads/2022/02/La-Agencia-Tributaria-y-la-fiscalidad-de-las-criptomonedas-1.pdf" },
+        { nombre: "Ley 35/2006 del IRPF, artículo 33.5, letras f y g: pérdidas que no se computan si recompras (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
       ]}
     >
       <h2>La fecha que cuenta</h2>

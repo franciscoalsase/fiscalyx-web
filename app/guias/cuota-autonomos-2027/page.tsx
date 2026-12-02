@@ -40,11 +40,11 @@ export default function CuotaAutonomos2027() {
         titulo: "¿Estás en el tramo que te toca?",
         texto: "Revisamos tus rendimientos cada trimestre y te avisamos de cuándo conviene cambiar de base, para que la regularización no te pille por sorpresa.",
         href: "/empezar/?plan=autonomo",
-        boton: "Empezar",
+        boton: "Calcula tu cuota",
       }}
       fuentes={[
         { nombre: "Seguridad Social: simulador de cuotas de autónomos", url: "https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/" },
-        { nombre: "Tabla de tramos y cuotas de 2026 (Orden PJC/297/2026)", url: "https://www.cuestioneslaborales.es/cuota-autonomos-2026/" },
+        { nombre: "Orden PJC/297/2026, de 30 de marzo: normas de cotización para 2026 (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" },
         { nombre: "Base mínima del autónomo societario en 2026", url: "https://taxdown.es/informacion-autonomos/autonomo-societario" },
       ]}
     >

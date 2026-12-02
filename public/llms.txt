@@ -1,75 +1,92 @@
 # Fiscalyx
 
-> Gestoría online para autónomos y sociedades de toda España y asesoría fiscal sobre criptomonedas, dirigida por Francisco Seva Soriano, economista colegiado. Sede en Alicante.
+> Gestoría online para autónomos y sociedades de toda España, y fiscalidad de criptomonedas. La dirige Francisco Seva Soriano, economista colegiado n.º 4174 del Colegio de Economistas de Alicante. Sede en Alicante.
 
-## Servicios
+## Servicios y precios
 
-- [Gestoría para autónomos](https://www.fiscalyx.com/): cuota fija mensual con modelos trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y declaración de la Renta. Asesor asignado, WhatsApp y una llamada antes de cada trimestre. Sin permanencia.
-- [Gestoría para autónomos](https://www.fiscalyx.com/autonomos/): trimestrales, resúmenes anuales y la declaración de la Renta por 49 € al mes + IVA, con un economista colegiado asignado. Sin permanencia.
-- [Capitalizar el paro (pago único)](https://www.fiscalyx.com/capitalizar-paro/): requisitos, orden de los trámites, memoria y plan de inversión, alta y justificación.
-- [Licitaciones públicas](https://www.fiscalyx.com/licitaciones-publicas/): parte económica de una licitación (solvencia, cuentas o libros legalizados, certificados, DEUC) y calculadora del volumen de negocios exigible.
-- [Gestoría para sociedades](https://www.fiscalyx.com/sociedades/): contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales incluidos en la cuota. Precio cerrado según volumen.
-- [Criptomonedas](https://www.fiscalyx.com/criptomonedas/): informe de trazabilidad, Renta con criptomonedas, Modelo 721 y regularización de ejercicios anteriores, con precio cerrado.
+- [Gestoría para autónomos](https://www.fiscalyx.com/autonomos/): 49 € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado y sin permanencia.
+- [Gestoría para sociedades](https://www.fiscalyx.com/sociedades/): desde 129 € al mes + IVA. Contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales incluidos en la cuota.
+- [Criptomonedas](https://www.fiscalyx.com/criptomonedas/): Renta con criptomonedas 301,29 € con IVA incluido (hasta 200 operaciones), 664,29 € (hasta 2.000), desde 1.149,50 € con DeFi o NFT; Modelo 721 desde 181,50 €; diagnóstico de regularización 72,60 €, descontable.
+- [Todos los precios](https://www.fiscalyx.com/precios/) y [condiciones de contratación](https://www.fiscalyx.com/condiciones/)
 
-## Más
+## Guías clave
 
-- [Precios](https://www.fiscalyx.com/precios/)
+- [Binance y Hacienda: qué declarar si cierras tu cuenta](https://www.fiscalyx.com/guias/binance-hacienda/): Binance cierra cuentas en España el 31 de diciembre. Qué tributa al sacar tu dinero y por qué descargar ya tu historial.
+- [Retirar dinero de Binance al banco: qué ve Hacienda](https://www.fiscalyx.com/guias/retirar-dinero-binance-hacienda/): La transferencia no tributa, la venta sí. Qué te puede pedir el banco y cómo regularizar años sin declarar.
+- [Coinbase y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/coinbase-hacienda/): Qué llega a Hacienda con DAC8, por qué el informe de ganancias de Coinbase no sirve en España y cómo sacar tu historial.
+- [Cómo declarar criptomonedas en la Renta](https://www.fiscalyx.com/guias/declarar-criptomonedas-renta/): Qué operaciones tributan, cómo se calcula la ganancia con FIFO, cuánto se paga, cómo compensar pérdidas y qué documentación guardar.
+- [Cuánto pagas a Hacienda por vender bitcoin (con ejemplos)](https://www.fiscalyx.com/guias/impuestos-vender-bitcoin/): Pagas por la ganancia, no por la venta: del 19 % al 30 % por tramos. Ejemplos en euros y cuándo se paga.
+- [Permutas de criptomonedas y método FIFO](https://www.fiscalyx.com/guias/permutas-criptomonedas-fifo/): Por qué cambiar una cripto por otra tributa aunque no pases a euros, y cómo se calcula la ganancia, con un ejemplo.
+- [Staking y DeFi: cómo tributan las recompensas](https://www.fiscalyx.com/guias/staking-defi-impuestos/): Por qué las recompensas tributan al recibirlas, cómo se valoran y qué ha dicho Hacienda de los préstamos y los pools de liquidez.
+- [Modelo 721: quién tiene que presentarlo y cuándo](https://www.fiscalyx.com/guias/modelo-721/): El umbral de 50.000 €, el plazo de enero a marzo, cuándo hay que repetirlo y qué sanciones tiene no presentarlo.
+- [Regularizar criptomonedas no declaradas: cómo y cuánto cuesta](https://www.fiscalyx.com/guias/regularizar-criptomonedas/): Qué años siguen abiertos, el recargo si lo haces antes de una carta, cómo se presenta y qué pasa con las pérdidas.
+- [DAC8: qué sabrá Hacienda de tus criptomonedas y desde cuándo](https://www.fiscalyx.com/guias/dac8-criptomonedas/): Qué datos van a enviar los exchanges, a partir de qué fecha, y qué conviene revisar antes de presentar la Renta de 2026.
+- [Gastos deducibles de autónomos en 2026](https://www.fiscalyx.com/guias/gastos-deducibles-autonomos/): Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 5 % sin factura.
+- [Modelo 303: el IVA trimestral, explicado](https://www.fiscalyx.com/guias/modelo-303-iva-trimestral/): Cómo se calcula con un ejemplo, qué IVA puedes deducir, los plazos de 2027 y qué pasa si sale a devolver o a cero.
+- [Modelo 130 y retenciones: cómo adelanta el IRPF un autónomo](https://www.fiscalyx.com/guias/modelo-130-retenciones/): Retención del 15 % o del 7 %, cuándo no te toca el 130, cómo se calcula y la deducción de hasta 100 € por trimestre.
+- [Cuánto cuesta una gestoría para autónomos y sociedades](https://www.fiscalyx.com/guias/cuanto-cuesta-una-gestoria/): Cuotas reales de gestorías online y tradicionales, lo que suele ir aparte y una calculadora del coste de verdad al año.
+- [¿Autónomo o sociedad limitada? Cuándo compensa](https://www.fiscalyx.com/guias/autonomo-o-sociedad/): Los tipos del Impuesto sobre Sociedades de 2026 frente al IRPF, y lo que decide si te conviene una SL, más allá del impuesto.
+
+## Más guías
+
+- [Deducciones de la Comunitat Valenciana en la Renta 2026](https://www.fiscalyx.com/guias/deducciones-comunitat-valenciana-renta/): Hijos, alquiler, vivienda, dentista, gimnasio y música: importes, límites de renta y cómo no dejarte ninguna.
+- [Pérdidas con criptomonedas: cómo compensarlas](https://www.fiscalyx.com/guias/compensar-perdidas-criptomonedas/): Cómo restar tus pérdidas de las ganancias de este año y de los cuatro siguientes, y por qué diciembre es el momento de revisarlo.
+- [Calendario fiscal de 2027 para autónomos y sociedades](https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/): Todos los plazos del año, mes a mes, y un calendario para descargar en el móvil con aviso cinco días antes de cada uno.
+- [Cuota de autónomos en 2027: tramos y cómo se calcula](https://www.fiscalyx.com/guias/cuota-autonomos-2027/): Los 15 tramos por rendimientos, la tarifa plana, la cuota del autónomo societario y cómo funciona la regularización anual.
+- [VeriFactu y factura electrónica: qué cambia y cuándo te toca](https://www.fiscalyx.com/guias/factura-electronica-verifactu/): Un real decreto-ley retrasa VeriFactu a octubre de 2028, pendiente de convalidación. Las dos fechas posibles y qué hacer ya.
+- [Wallet propia (MetaMask, Ledger) y Hacienda: qué ve y qué declarar](https://www.fiscalyx.com/guias/wallet-propia-hacienda/): No cuenta para el Modelo 721, pero Hacienda ve lo que entra y sale de los exchanges. Qué declarar y cómo justificar los envíos.
+- [Airdrops y NFT: cómo tributan en la Renta](https://www.fiscalyx.com/guias/airdrops-nft-impuestos/): El airdrop tributa al recibirlo, en la base general. Vender un NFT es ganancia patrimonial; crearlo puede llevar IVA.
+- [Vender criptomonedas antes del 31 de diciembre: lo que cambia en tu Renta](https://www.fiscalyx.com/guias/vender-criptomonedas-fin-de-ano/): Compensar pérdidas, repartir ganancias entre años, las pérdidas de 2022 que caducan y el caso Binance.
+- [Informe de origen de fondos de criptomonedas: qué pide el banco](https://www.fiscalyx.com/guias/informe-origen-fondos-criptomonedas/): El informe de trazabilidad que piden el banco o el notario: qué debe demostrar, un ejemplo y qué hacer si faltan datos.
+- [Bit2Me y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/bit2me-hacienda/): Bit2Me envía cada año tus saldos y operaciones a Hacienda. Qué datos tiene ya y por qué a muchos no les cuadra la Renta.
+- [Kraken y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/kraken-hacienda/): Qué llega a Hacienda desde Irlanda con DAC8, los dos archivos que hay que descargar y cómo declarar staking y futuros.
+- [Bitpanda y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/bitpanda-hacienda/): Criptomonedas, planes de ahorro, acciones y metales: qué tributa de cada uno y cómo sacar tu historial de Bitpanda.
+- [Gestorías online para autónomos: comparativa de precios](https://www.fiscalyx.com/guias/comparativa-gestorias-online/): Precios publicados, Renta, permanencia y programa de seis gestorías online, y seis preguntas antes de contratar.
+- [Cómo darse de alta como autónomo, paso a paso](https://www.fiscalyx.com/guias/darse-de-alta-autonomo/): El orden correcto: paro, modelo 036, Seguridad Social, tarifa plana, licencias y primera factura, con los errores que más caros salen.
+- [Cómo facturar a clientes extranjeros siendo autónomo](https://www.fiscalyx.com/guias/facturar-clientes-extranjeros/): Cuándo la factura lleva IVA y cuándo no, el ROI, el modelo 349 y por qué puede tocarte el 130.
+- [El IRPF por comunidades en 2026](https://www.fiscalyx.com/guias/irpf-por-comunidades-2026/): La escala autonómica de cada comunidad, ordenada de menor a mayor: tramos, tipo mínimo y máximo, y el máximo sumando la estatal.
+- [Te ha llegado una carta de Hacienda: qué hacer](https://www.fiscalyx.com/guias/requerimiento-hacienda/): Qué tipo de carta es, cuántos días tienes y cómo se cuentan, cómo se contesta por la sede electrónica y qué pasa si no lo haces.
+- [Modelo 347: la declaración de operaciones con terceros](https://www.fiscalyx.com/guias/modelo-347/): Cuándo superas los 3.005,06 €, qué se declara y qué no, el plazo de 2027 y por qué conviene cuadrarlo antes.
+- [Cuentas anuales de una sociedad limitada: plazos y depósito](https://www.fiscalyx.com/guias/cuentas-anuales-sociedad/): Formular, legalizar libros, aprobar en junta y depositar: las fechas de 2027 y qué pasa si no depositas.
+- [Cómo cobrar de tu sociedad limitada](https://www.fiscalyx.com/guias/cobrar-de-tu-sociedad/): Sueldo de administrador (35 % o 19 %), nómina por tu trabajo o dividendos: qué tributa cada uno y la cuota de autónomo societario.
+- [La Renta del autónomo: qué cambia y qué revisar](https://www.fiscalyx.com/guias/renta-autonomos/): Por qué no sirve el borrador, cómo se calcula el rendimiento, qué se resta y lo que más se olvida, como el plan de pensiones de autónomos.
+
+## Calculadoras
+
+- [Calculadora trimestral para autónomos](https://www.fiscalyx.com/calculadora-autonomos/): Modelo 303 (IVA) y Modelo 130 (IRPF) de un trimestre.
+- [Calculadora de la cuota de autónomos](https://www.fiscalyx.com/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2026.
+- [Calculadora autónomo o SL](https://www.fiscalyx.com/calculadora-autonomo-o-sociedad/): impuestos y cotizaciones en cada caso.
+- [Calculadora de criptomonedas con FIFO](https://www.fiscalyx.com/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada.
+
+## Otros servicios
+
 - [Constituir una sociedad limitada](https://www.fiscalyx.com/constituir-sociedad/)
+- [Cambiar de gestoría](https://www.fiscalyx.com/cambiar-de-gestoria/)
+- [Capitalizar el paro (pago único)](https://www.fiscalyx.com/capitalizar-paro/)
 
-## Herramientas
+## Provincia de Alicante y Región de Murcia
 
-- [Calculadora trimestral para autónomos](https://www.fiscalyx.com/calculadora-autonomos/): estimación del Modelo 303 (IVA) y del Modelo 130 (IRPF) de un trimestre.
-- [Cambiar de gestoría sin dejar nada a medias](https://www.fiscalyx.com/cambiar-de-gestoria/)
 - [Gestoría en Alicante](https://www.fiscalyx.com/gestoria-alicante/)
-- [Gestoría en Elche](https://www.fiscalyx.com/gestoria-elche/): IVA intracomunitario, exportaciones y ventas online.
+- [Gestoría en Elche](https://www.fiscalyx.com/gestoria-elche/)
+- [Gestoría en Torrevieja](https://www.fiscalyx.com/gestoria-torrevieja/)
+- [Gestoría en Orihuela](https://www.fiscalyx.com/gestoria-orihuela/)
 - [Gestoría en la Vega Baja](https://www.fiscalyx.com/gestoria-vega-baja/)
-- [Gestoría en Orihuela](https://www.fiscalyx.com/gestoria-orihuela/): régimen especial agrario del IVA y residentes extranjeros en la costa.
-- [Gestoría en Torrevieja](https://www.fiscalyx.com/gestoria-torrevieja/): autónomos extranjeros, residencia fiscal y modelo 720.
+- [Gestoría en Benidorm](https://www.fiscalyx.com/gestoria-benidorm/)
+- [Gestoría en Dénia](https://www.fiscalyx.com/gestoria-denia/)
+- [Gestoría en Xàbia](https://www.fiscalyx.com/gestoria-xabia/)
+- [Gestoría en Alcoy](https://www.fiscalyx.com/gestoria-alcoy/)
+- [Gestoría en Elda y Petrer](https://www.fiscalyx.com/gestoria-elda-petrer/)
+- [Gestoría en Villena](https://www.fiscalyx.com/gestoria-villena/)
+- [Gestoría en San Vicente del Raspeig](https://www.fiscalyx.com/gestoria-san-vicente-del-raspeig/)
 - [Gestoría en Murcia](https://www.fiscalyx.com/gestoria-murcia/)
-- [Gestoría online en Comunidad de Madrid](https://www.fiscalyx.com/gestoria-madrid/)
-- [Gestoría online en Andalucía](https://www.fiscalyx.com/gestoria-andalucia/)
-- [Gestoría online en Cataluña](https://www.fiscalyx.com/gestoria-cataluna/)
-- [Gestoría online en Galicia](https://www.fiscalyx.com/gestoria-galicia/)
-- [Gestoría online en Castilla y León](https://www.fiscalyx.com/gestoria-castilla-y-leon/)
-- [Gestoría online en Castilla-La Mancha](https://www.fiscalyx.com/gestoria-castilla-la-mancha/)
-- [Gestoría online en Aragón](https://www.fiscalyx.com/gestoria-aragon/)
-- [Gestoría online en Principado de Asturias](https://www.fiscalyx.com/gestoria-asturias/)
-- [Gestoría online en Illes Balears](https://www.fiscalyx.com/gestoria-baleares/)
-- [Gestoría online en Cantabria](https://www.fiscalyx.com/gestoria-cantabria/)
-- [Gestoría online en Extremadura](https://www.fiscalyx.com/gestoria-extremadura/)
-- [Gestoría online en La Rioja](https://www.fiscalyx.com/gestoria-la-rioja/)
-- [Calculadora de la cuota de autónomos](https://www.fiscalyx.com/calculadora-cuota-autonomos/): tramo y cuota mínima según los rendimientos netos, con la tabla de 2026.
-- [Calculadora de autónomo o sociedad](https://www.fiscalyx.com/calculadora-autonomo-o-sociedad/): compara impuestos y cotizaciones de trabajar como autónomo o con una sociedad limitada.
+- [Gestoría en Cartagena](https://www.fiscalyx.com/gestoria-cartagena/)
+- [Gestoría en Lorca](https://www.fiscalyx.com/gestoria-lorca/)
+- [Gestoría en Molina de Segura](https://www.fiscalyx.com/gestoria-molina-de-segura/)
+- [Gestoría en el Mar Menor](https://www.fiscalyx.com/gestoria-mar-menor/)
+- [Todas las zonas y comunidades](https://www.fiscalyx.com/zonas/)
 
-## Guías
-
-- [Gastos deducibles de autónomos en 2026](https://www.fiscalyx.com/guias/gastos-deducibles-autonomos/)
-- [¿Autónomo o sociedad limitada?](https://www.fiscalyx.com/guias/autonomo-o-sociedad/)
-- [Permutas de criptomonedas y método FIFO](https://www.fiscalyx.com/guias/permutas-criptomonedas-fifo/)
-- [Pérdidas con criptomonedas: cómo compensarlas](https://www.fiscalyx.com/guias/compensar-perdidas-criptomonedas/)
-- [Calculadora de criptomonedas con FIFO](https://www.fiscalyx.com/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada con la escala del ahorro.
-- [Facturar a clientes extranjeros](https://www.fiscalyx.com/guias/facturar-clientes-extranjeros/): IVA por tipo de cliente, ROI, modelo 349, OSS y modelo 130.
-- [Modelo 303](https://www.fiscalyx.com/guias/modelo-303-iva-trimestral/): IVA trimestral, cálculo, deducciones y plazos de 2027.
-- [Modelo 130 y retenciones](https://www.fiscalyx.com/guias/modelo-130-retenciones/): retención del 15 % y del 7 %, regla del 70 %, cálculo del 130 y deducción de hasta 100 €.
-- [Cómo cobrar de tu SL](https://www.fiscalyx.com/guias/cobrar-de-tu-sociedad/): retribución de administrador (35 % o 19 %), nómina por funciones, dividendos y autónomo societario.
-- [Cuentas anuales de una SL](https://www.fiscalyx.com/guias/cuentas-anuales-sociedad/): plazos de 2027, legalización de libros, depósito y sanciones.
-- [La Renta del autónomo](https://www.fiscalyx.com/guias/renta-autonomos/): cálculo del rendimiento, pagos a cuenta, deducciones olvidadas y pago fraccionado.
-- [Modelo 347](https://www.fiscalyx.com/guias/modelo-347/): operaciones con terceros, umbral, exclusiones y plazo.
-- [IRPF por comunidades 2026](https://www.fiscalyx.com/guias/irpf-por-comunidades-2026/): escala autonómica de cada comunidad de régimen común, ordenada.
-- [Comparativa de gestorías online 2026](https://www.fiscalyx.com/guias/comparativa-gestorias-online/): precios publicados, Renta, permanencia y software de seis gestorías.
-- [Carta de Hacienda](https://www.fiscalyx.com/guias/requerimiento-hacienda/): tipos de carta, plazos de respuesta, cómo contestar y qué pasa si no se hace.
-- [Cuánto cuesta una gestoría](https://www.fiscalyx.com/guias/cuanto-cuesta-una-gestoria/): rangos de precios, extras habituales y calculadora del coste anual.
-- [Darse de alta como autónomo](https://www.fiscalyx.com/guias/darse-de-alta-autonomo/): orden de los trámites, modelo 036, Seguridad Social y tarifa plana.
-- [Calendario fiscal de 2027 para autónomos y sociedades](https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/), con descarga .ics
-- [DAC8: qué sabrá Hacienda de tus criptomonedas y desde cuándo](https://www.fiscalyx.com/guias/dac8-criptomonedas/)
-- [Cómo declarar criptomonedas en la Renta](https://www.fiscalyx.com/guias/declarar-criptomonedas-renta/)
-- [Modelo 721: quién tiene que presentarlo y cuándo](https://www.fiscalyx.com/guias/modelo-721/)
-- [Cuota de autónomos en 2027](https://www.fiscalyx.com/guias/cuota-autonomos-2027/)
-- [VeriFactu y factura electrónica: fechas](https://www.fiscalyx.com/guias/factura-electronica-verifactu/)
-- [Staking y DeFi: cómo tributan las recompensas](https://www.fiscalyx.com/guias/staking-defi-impuestos/)
-- [Retirar dinero de Binance al banco: qué ve Hacienda](https://www.fiscalyx.com/guias/retirar-dinero-binance-hacienda/)
-
-## Contacto
+## Sobre nosotros
 
 - [Quiénes somos](https://www.fiscalyx.com/quienes-somos/)
+- [Cómo hacemos y revisamos las guías](https://www.fiscalyx.com/como-trabajamos-las-guias/)
 - Correo: info@fiscalyx.com

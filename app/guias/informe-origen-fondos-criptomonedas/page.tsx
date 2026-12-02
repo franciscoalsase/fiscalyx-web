@@ -28,7 +28,6 @@ export default function InformeOrigenFondos() {
         { nombre: "Banco de España: los bancos pueden bloquear una transferencia relacionada con criptomonedas", url: "https://clientebancario.bde.es/pcb/es/blog/puede-bloquear-mi-banco-una-transferencia-para-comprar-criptomonedas-.html" },
         { nombre: "Ley 10/2010 de prevención del blanqueo de capitales y de la financiación del terrorismo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6737" },
         { nombre: "Real Decreto 304/2014, reglamento de la Ley 10/2010 (artículo 20, medidas reforzadas)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2014-4742" },
-        { nombre: "Consejo General de la Abogacía: ¿es posible comprar una vivienda con criptomonedas? (identificación de medios de pago ante notario)", url: "https://www.abogacia.es/actualidad/opinion-y-analisis/es-posible-comprar-una-vivienda-con-criptomonedas/" },
         { nombre: "Agencia Tributaria: tributación de la compraventa de monedas virtuales", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/monedas-virtuales/compra-venta-monedas-virtuales-tributacion-inversor.html" },
       ]}
       preguntas={[
