@@ -47,6 +47,24 @@ export default function DeclararCriptoRenta() {
         { nombre: "PwC: la Agencia Tributaria y la fiscalidad de las criptomonedas (recompras y pérdidas)", url: "https://periscopiofiscalylegal.pwc.es/wp-content/uploads/2022/02/La-Agencia-Tributaria-y-la-fiscalidad-de-las-criptomonedas-1.pdf" },
         { nombre: "Dirección General de Tributos: consulta V1766-22 sobre staking", url: "https://www.cuatrecasas.com/es/spain/articulo/tributacion-del-staking-en-irpf" },
       ]}
+      preguntas={[
+        {
+          p: "¿A partir de cuánto hay que declarar las criptomonedas?",
+          r: "No hay un mínimo exento: cualquier ganancia tributa. Pero si ganas más de 1.000 € con criptomonedas en el año, tienes que presentar la Renta aunque por lo demás no estuvieras obligado. Y si pierdes, conviene presentarla para poder compensar la pérdida en los cuatro años siguientes.",
+        },
+        {
+          p: "¿Hay que declarar las criptomonedas si no las he vendido?",
+          r: "En la Renta, no: comprar y mantener no tributa. Pero si a 31 de diciembre tienes más de 50.000 € en plataformas extranjeras, presentas el Modelo 721, que es informativo. Y cambiar una criptomoneda por otra sí cuenta como venta.",
+        },
+        {
+          p: "¿Dónde se ponen las criptomonedas en la declaración?",
+          r: "En el apartado de ganancias y pérdidas patrimoniales derivadas de la transmisión o permuta de monedas virtuales, con una línea por cada criptomoneda, indicando el valor de venta y el de compra según el método FIFO.",
+        },
+        {
+          p: "¿Puedo compensar pérdidas de criptomonedas con otras ganancias?",
+          r: "Sí. Se compensan con otras ganancias patrimoniales del año, como las de acciones o fondos, y si sobra, hasta el 25 % de los rendimientos del capital mobiliario, como intereses o dividendos. Lo que no se compense se arrastra cuatro años.",
+        },
+      ]}
     >
       <h2>Qué operaciones tributan</h2>
       <p>

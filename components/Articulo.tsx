@@ -29,6 +29,7 @@ export function Articulo({
   fecha,
   fuentes,
   cta,
+  preguntas,
   children,
 }: {
   titulo: string;
@@ -37,6 +38,7 @@ export function Articulo({
   fecha: string;
   fuentes: Fuente[];
   cta: { titulo: string; texto: string; href: string; boton: string };
+  preguntas?: { p: string; r: string }[];
   children: React.ReactNode;
 }) {
   const schema = {
@@ -83,6 +85,14 @@ export function Articulo({
     }
     return n;
   });
+  if (preguntas?.length) indice.push({ id: "preguntas-frecuentes", t: "Preguntas frecuentes" });
+  const faq = preguntas?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: preguntas.map((q) => ({ "@type": "Question", name: q.p, acceptedAnswer: { "@type": "Answer", text: q.r } })),
+      }
+    : null;
   const minutos = Math.max(2, Math.round(texto(children).split(/\s+/).filter(Boolean).length / 220));
 
   return (
@@ -117,7 +127,22 @@ export function Articulo({
               </nav>
             )}
             <div className="articulo-principal">
-            <div className="articulo-cuerpo">{cuerpo}</div>
+            <div className="articulo-cuerpo">
+              {cuerpo}
+              {preguntas?.length ? (
+                <>
+                  <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+                  <dl className="preguntas-abiertas preguntas-guia">
+                    {preguntas.map((q) => (
+                      <div key={q.p}>
+                        <dt>{q.p}</dt>
+                        <dd>{q.r}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              ) : null}
+            </div>
 
             <aside className="articulo-cta" aria-label="Contacto">
               <h2>{cta.titulo}</h2>
@@ -155,7 +180,7 @@ export function Articulo({
         </article>
       </main>
       <Pie cierre />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([schema, migas]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq ? [schema, migas, faq] : [schema, migas]) }} />
     </>
   );
 }

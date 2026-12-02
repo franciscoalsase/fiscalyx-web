@@ -26,6 +26,24 @@ export default function RetirarBinance() {
         { nombre: "Ley 10/2010 de prevención del blanqueo de capitales", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6737" },
         { nombre: "Ley 58/2003 General Tributaria, artículo 27: recargos por presentar fuera de plazo", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
       ]}
+      preguntas={[
+        {
+          p: "¿Cuánto dinero puedo sacar de Binance sin declarar?",
+          r: "No hay una cantidad libre. Lo que se declara no es la retirada sino la venta de criptomonedas que la origina: si ganas dinero, tributa sea cual sea el importe. En general, si ganas más de 1.000 € con criptomonedas en el año, tienes que presentar la Renta aunque por lo demás no estuvieras obligado. Y si pierdes, conviene presentarla para poder compensar esa pérdida en los cuatro años siguientes.",
+        },
+        {
+          p: "¿Hacienda se entera si saco dinero de Binance al banco?",
+          r: "Puede saberlo por dos vías: la información que las plataformas dan sobre tus saldos y operaciones, y los movimientos de tu cuenta bancaria. Pero no hace falta que se entere de la transferencia: lo relevante es que declares la ganancia de la venta.",
+        },
+        {
+          p: "El banco me pide justificar el origen del dinero. ¿Qué le doy?",
+          r: "El historial de Binance con tus compras y la venta, los justificantes de las transferencias con las que compraste y, si las cantidades son importantes, un informe que relacione compras, ventas y resultado fiscal de cada año. Si además declaraste esas ganancias, adjunta la Renta.",
+        },
+        {
+          p: "¿Tributa pasar mis criptomonedas de Binance a otro exchange?",
+          r: "No, si envías la misma criptomoneda a una cuenta tuya: sigue siendo tuya y no hay venta. Guarda el justificante del envío y la dirección de destino, porque te servirán para demostrar el precio de compra cuando vendas desde la plataforma nueva.",
+        },
+      ]}
     >
       <p>
         <strong>Si tienes cuenta de Binance en España:</strong> Binance ha anunciado el cierre de las cuentas afectadas

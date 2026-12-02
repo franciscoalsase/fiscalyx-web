@@ -28,6 +28,24 @@ export default function Dac8() {
         { nombre: "Ministerio de Hacienda: proyecto de orden de los modelos 172, 175 y 721", url: "https://www.hacienda.gob.es/sgt/normativadoctrina/proyectos/09032026-main-proyecto-om-dac8.pdf" },
         { nombre: "Ley General Tributaria, artículo 27 (recargos)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
       ]}
+      preguntas={[
+        {
+          p: "¿Qué es DAC8 en criptomonedas?",
+          r: "Una directiva europea que obliga a las plataformas de criptomonedas que operan en la Unión a registrar la residencia fiscal de sus clientes y sus operaciones, y a comunicarlas a Hacienda a través de las autoridades fiscales de cada país.",
+        },
+        {
+          p: "¿Desde cuándo se aplica DAC8?",
+          r: "Desde el 1 de enero de 2026. Las operaciones de 2026 son las primeras que se registran y se intercambian entre países como tarde el 30 de septiembre de 2027, después de que hayas presentado la Renta de 2026.",
+        },
+        {
+          p: "¿DAC8 afecta a mi wallet propia?",
+          r: "No directamente: la información la dan las plataformas, no los monederos que controlas tú. Pero sí verá Hacienda los envíos desde y hacia tu wallet cuando pasen por una plataforma, y las ventas siguen tributando igual.",
+        },
+        {
+          p: "¿Qué pasa si no declaré criptomonedas en años anteriores?",
+          r: "Si lo regularizas antes de que Hacienda te escriba, pagas un recargo y no una sanción. Con DAC8 la información va a llegar, así que es el momento de revisarlo.",
+        },
+      ]}
     >
       <h2>Qué es DAC8</h2>
       <p>

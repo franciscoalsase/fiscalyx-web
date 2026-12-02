@@ -27,6 +27,29 @@ export default function BinanceHacienda() {
         { nombre: "The Paypers: Binance cerrará cuentas en varios países de la UE (noviembre de 2026)", url: "https://thepaypers.com/crypto-web3-and-cbdc/news/binance-to-close-accounts-in-some-eu-countries-amid-mica-licence-gap" },
         { nombre: "Agencia Tributaria: preguntas frecuentes de los modelos 172 y 173", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-172-declaracion-informativa-sobre-virtuales/preguntas-frecuentes.html" },
         { nombre: "Ley 58/2003 General Tributaria, artículo 27 (recargos)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
+        { nombre: "Roams: comisión mensual de Binance a los saldos de las cuentas afectadas en España", url: "https://roams.es/actualidad/finanzas/binance-cobrara-10-usdc-0-025-espana-no-retire-saldo-29-noviembre/" },
+      ]}
+      preguntas={[
+        {
+          p: "¿Binance informa a Hacienda?",
+          r: "Mientras operó en España con su entidad española, presentó los modelos 172 y 173 con los saldos a 31 de diciembre y las operaciones de sus clientes. Y con la directiva DAC8, las operaciones de 2026 en plataformas europeas autorizadas llegarán a Hacienda en 2027. Da por hecho que tiene tus datos de Binance de los últimos años.",
+        },
+        {
+          p: "¿Tengo que pagar impuestos por sacar mi dinero de Binance al banco?",
+          r: "La transferencia al banco no tributa. Lo que tributa es la venta que haces antes, al pasar tus criptomonedas a euros: la diferencia entre lo que te costaron y lo que obtienes va a la Renta de 2026 como ganancia o pérdida patrimonial.",
+        },
+        {
+          p: "¿Qué pasa si dejo el saldo dentro y Binance lo convierte después del cierre?",
+          r: "Si Binance vende o convierte tus criptomonedas, para Hacienda es una venta o una permuta tuya, con su ganancia o pérdida, aunque no la hayas decidido tú. Además pagas las comisiones mensuales hasta entonces. Es mejor decidir tú qué vendes y qué te llevas.",
+        },
+        {
+          p: "¿Sirve el informe fiscal de Binance para la declaración de la Renta?",
+          r: "Sirve como punto de partida, pero no para presentarlo tal cual. No siempre aplica el método FIFO por cada criptomoneda que exige Hacienda, no incluye lo que tengas en otras plataformas y falla con depósitos de los que no conoce el precio de compra. Necesitas el historial completo para calcularlo bien.",
+        },
+        {
+          p: "¿Cómo descargo el extracto de Binance para Hacienda?",
+          r: "Desde la web de Binance, en el apartado de órdenes e historial de transacciones, puedes generar informes de operaciones, de depósitos y retiradas y de Earn. Pídelos desde que abriste la cuenta, en tramos de fechas si hace falta, y guarda los archivos fuera del ordenador.",
+        },
       ]}
     >
       <h2>Qué está pasando con Binance en España</h2>
@@ -38,8 +61,10 @@ export default function BinanceHacienda() {
       </p>
       <p>
         En noviembre, usuarios de España, Francia, Italia y Polonia empezaron a recibir avisos de cierre, y Binance
-        confirmó que las cuentas afectadas se cerrarán con efecto el 31 de diciembre de 2026. Los avisos también
-        anunciaban comisiones mensuales sobre los saldos que sigan dentro. Además, tras el ataque que sufrió el 29 de
+        confirmó que las cuentas afectadas se cerrarán con efecto el 31 de diciembre de 2026. Desde el 29 de noviembre
+        cobra una comisión mensual a los saldos que sigan dentro, el 0,025 % o 10 USDC, lo que sea mayor, con un segundo
+        cobro después del 24 de diciembre. Y lo que quede tras el cierre, según sus condiciones, Binance podrá
+        convertirlo o transferirlo. Además, tras el ataque que sufrió el 29 de
         octubre, Binance reabrió las retiradas por fases y red a red, así que comprueba que la red que vas a usar está
         disponible antes de enviar.
       </p>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gestoría online en Alicante para autónomos",
@@ -102,6 +103,10 @@ export default function GestoriaAlicante() {
         </section>
       }
       preguntas={[
+        {
+          p: `¿Cuánto cuesta una gestoría para autónomos en Alicante?`,
+          r: `Con nosotros, ${prices.autonomoMes} € al mes más IVA, con los trimestrales, los resúmenes anuales y tu declaración de la Renta incluidos, y sin permanencia. Las sociedades, desde ${prices.sociedadMes} € al mes. Te damos la cuota cerrada por escrito antes de empezar.`,
+        },
         {
           p: "¿Tenéis oficina en Alicante?",
           r: "La sede de Fiscalyx está en Alicante. Trabajamos en remoto por WhatsApp, correo y videollamada, que es lo más cómodo para la mayoría de clientes; si necesitas que nos veamos, lo concertamos.",

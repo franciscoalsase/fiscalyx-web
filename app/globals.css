@@ -3753,3 +3753,7 @@ td.comparar-nos {
 .precio-pasos strong { font-family: var(--sans); font-size: 1rem; color: #fff; }
 .precio-pasos span { color: rgba(255, 255, 255, 0.78); font-size: 0.95rem; }
 .precio-pasos a { color: #fff; text-decoration-color: var(--subrayador); }
+
+/* Preguntas frecuentes dentro de una guía: una columna, al ancho del texto */
+.articulo-cuerpo .preguntas-guia { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+.articulo-cuerpo .preguntas-guia > div { padding-top: 1.25rem; }

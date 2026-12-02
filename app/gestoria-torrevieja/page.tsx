@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gestoría en Torrevieja para autónomos y sociedades",
@@ -88,6 +89,14 @@ export default function GestoriaTorrevieja() {
         </section>
       }
       preguntas={[
+        {
+          p: `¿Cuánto cuesta una gestoría para autónomos en Torrevieja?`,
+          r: `Con nosotros, ${prices.autonomoMes} € al mes más IVA, con los trimestrales, los resúmenes anuales y tu declaración de la Renta incluidos, y sin permanencia. Las sociedades, desde ${prices.sociedadMes} € al mes. Te damos la cuota cerrada por escrito antes de empezar.`,
+        },
+        {
+          p: "¿Lleváis también empresas y sociedades de Torrevieja?",
+          r: "Sí: contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales, con el mismo asesor todo el año. Muchas son pequeñas sociedades de hostelería, comercio, inmobiliarias y servicios de la costa.",
+        },
         {
           p: "Soy extranjero y quiero darme de alta como autónomo. ¿Por dónde empiezo?",
           r: "Por comprobar que tienes NIE y, si no eres de la UE, una autorización para trabajar por cuenta propia. Con eso te damos de alta en Hacienda y en la Seguridad Social, pedimos la tarifa plana si te corresponde y te explicamos qué tienes que facturar desde el primer día.",

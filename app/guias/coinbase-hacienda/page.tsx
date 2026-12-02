@@ -28,6 +28,24 @@ export default function CoinbaseHacienda() {
         { nombre: "Ministerio de Hacienda: proyecto de orden de los modelos 172, 175 y 721 (marzo de 2026)", url: "https://www.hacienda.gob.es/sgt/normativadoctrina/proyectos/09032026-main-proyecto-om-dac8.pdf" },
         { nombre: "Coinbase: extractos de cuenta e informe de ganancias y pérdidas", url: "https://help.coinbase.com/es-es/coinbase/taxes/tools/statements" },
       ]}
+      preguntas={[
+        {
+          p: "¿Coinbase informa a Hacienda?",
+          r: "No presenta los modelos españoles 172 y 173 porque opera desde fuera de España. Pero con la directiva DAC8 comunica las operaciones de 2026 de sus clientes españoles a su autoridad fiscal, que las envía a Hacienda como tarde el 30 de septiembre de 2027.",
+        },
+        {
+          p: "¿Puedo usar el informe de ganancias de Coinbase para la Renta?",
+          r: "No tal cual. Está pensado para otros países y no siempre calcula con el método FIFO por cada criptomoneda que exige Hacienda, ni incluye lo que tengas en otras plataformas. Sirve para cuadrar cifras, no para copiar el resultado.",
+        },
+        {
+          p: "¿Tengo que presentar el Modelo 721 si uso Coinbase?",
+          r: "Si a 31 de diciembre tienes en plataformas extranjeras criptomonedas por más de 50.000 € en total, sí, entre el 1 de enero y el 31 de marzo. Coinbase cuenta como extranjera porque no es una entidad española.",
+        },
+        {
+          p: "¿Tributa sacar dinero de Coinbase a mi banco?",
+          r: "La transferencia no. Tributa la venta previa de criptomonedas a euros, por la diferencia entre lo que te costaron y lo que obtienes, en la base del ahorro de tu Renta.",
+        },
+      ]}
     >
       <h2>Qué sabe Hacienda de tu cuenta de Coinbase</h2>
       <p>
