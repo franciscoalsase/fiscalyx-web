@@ -120,6 +120,13 @@ export const guias: Guia[] = [
     fecha: "noviembre de 2026",
   },
   {
+    slug: "informe-origen-fondos-criptomonedas",
+    titulo: "Informe de origen de fondos de criptomonedas: qué pide el banco",
+    resumen: "El informe de trazabilidad que piden el banco o el notario: qué debe demostrar, un ejemplo y qué hacer si faltan datos.",
+    tema: "Criptomonedas",
+    fecha: "diciembre de 2026",
+  },
+  {
     slug: "retirar-dinero-binance-hacienda",
     titulo: "Retirar dinero de Binance al banco: qué ve Hacienda",
     resumen: "La transferencia no tributa, la venta sí. Qué te puede pedir el banco y cómo regularizar años sin declarar.",

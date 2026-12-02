@@ -79,7 +79,10 @@ export default function RetirarBinance() {
       <ul>
         <li>El historial de operaciones del exchange, con tus compras y la venta que origina el dinero.</li>
         <li>Los justificantes de las transferencias con las que compraste en su día.</li>
-        <li>Un informe que relacione las compras, las ventas y el resultado fiscal de cada año.</li>
+        <li>
+          Un informe que relacione las compras, las ventas y el resultado fiscal de cada año. Lo explicamos en{" "}
+          <Link href="/guias/informe-origen-fondos-criptomonedas/">el informe de origen de fondos</Link>.
+        </li>
         <li>Si ya lo declaraste, la Renta del año en que vendiste.</li>
       </ul>
       <p>

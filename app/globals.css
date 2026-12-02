@@ -3757,3 +3757,6 @@ td.comparar-nos {
 /* Preguntas frecuentes dentro de una guía: una columna, al ancho del texto */
 .articulo-cuerpo .preguntas-guia { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
 .articulo-cuerpo .preguntas-guia > div { padding-top: 1.25rem; }
+
+/* Segunda línea dentro de una celda: el justificante de cada paso */
+.tabla-justifica { display: block; margin-top: 0.35rem; font-size: 0.9em; color: var(--grafito); }

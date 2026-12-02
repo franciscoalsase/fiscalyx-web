@@ -37,6 +37,10 @@ const calendario = [
 
 const preguntas = [
   {
+    p: "El banco me pide justificar el origen del dinero. ¿Me podéis ayudar?",
+    r: "Sí. Preparamos el informe de trazabilidad que siguen los bancos y los notarios: de dónde salieron los euros, qué compraste, cómo se movieron tus criptomonedas y qué has declarado. Te damos el precio cerrado antes de empezar.",
+  },
+  {
     p: "¿Tributa cambiar una criptomoneda por otra?",
     r: "Sí. Para Hacienda, cambiar bitcoin por ether es una permuta: hay ganancia o pérdida aunque no pases a euros. Por eso hay que calcular cada operación, no solo las retiradas al banco.",
   },
@@ -167,7 +171,9 @@ export default function Criptomonedas() {
               Si prefieres hacer números antes, tienes la <Link href="/calculadora-criptomonedas/">calculadora con
               FIFO</Link> para ver la ganancia de cada venta, la guía de{" "}
               <Link href="/guias/declarar-criptomonedas-renta/">cómo declarar criptomonedas en la Renta</Link> y la de{" "}
-              <Link href="/guias/dac8-criptomonedas/">qué sabrá Hacienda con DAC8</Link>.
+              <Link href="/guias/dac8-criptomonedas/">qué sabrá Hacienda con DAC8</Link>. Si el banco te pide
+              justificar tus fondos, mira <Link href="/guias/informe-origen-fondos-criptomonedas/">el informe de origen
+              de fondos</Link>.
             </p>
           </div>
         </section>
