@@ -66,6 +66,7 @@ export default function AltaAutonomo() {
   return (
     <Articulo
       slug="darse-de-alta-autonomo"
+      resumen="Primero el alta en Hacienda con el modelo 036 y después en la Seguridad Social, como tarde el día que empiezas. Pide la tarifa plana en ese momento: 80 € al mes más el Mecanismo de Equidad Intergeneracional, 88,64 € en 2026, durante doce meses. Si quieres capitalizar el paro, eso va antes."
       titulo="Cómo darse de alta como autónomo, paso a paso"
       entradilla="Darse de alta es gratis y se hace en una mañana. Lo difícil es hacerlo en el orden correcto: un paso fuera de sitio te puede costar el paro capitalizado o la tarifa plana."
       tema="Autónomos"

@@ -173,8 +173,10 @@ export default function Empezar() {
                     <input id="alta-nombre" name="nombre" autoComplete="name" required />
                   </div>
                   <div className="campo">
-                    <label htmlFor="alta-telefono">Teléfono</label>
-                    <input id="alta-telefono" name="telefono" type="tel" autoComplete="tel" required />
+                    <label htmlFor="alta-telefono">
+                      Teléfono <span className="ayuda">(opcional si prefieres correo)</span>
+                    </label>
+                    <input id="alta-telefono" name="telefono" type="tel" autoComplete="tel" />
                   </div>
                 </div>
                 <div className="campo">
@@ -184,9 +186,10 @@ export default function Empezar() {
                 <div className="campo">
                   <label htmlFor="franja">¿Cuándo te llamamos?</label>
                   <select id="franja" name="franja" defaultValue="manana">
-                    <option value="manana">Por la mañana (8:30 a 14:00)</option>
-                    <option value="tarde">Por la tarde (14:00 a 17:30)</option>
-                    <option value="whatsapp">Prefiero WhatsApp</option>
+                    <option value="manana">Por la mañana, de 8:30 a 14:00</option>
+                    <option value="tarde">Por la tarde, de 14:00 a 17:30</option>
+                    <option value="whatsapp">Prefiero que me escribáis por WhatsApp</option>
+                    <option value="correo">Prefiero que me escribáis por correo</option>
                   </select>
                 </div>
               </fieldset>

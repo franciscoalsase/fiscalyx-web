@@ -13,6 +13,7 @@ export default function BinanceHacienda() {
   return (
     <Articulo
       slug="binance-hacienda"
+      resumen="Sacar tus criptomonedas de Binance a tu propio monedero o a otra plataforma no tributa. Lo que tributa es venderlas o cambiarlas por otra, incluso por USDC: la ganancia va a la Renta de 2026, del 19 % al 30 %. Antes del cierre del 31 de diciembre, descarga el historial completo, porque lo vas a necesitar."
       titulo="Binance y Hacienda: qué declarar si cierras tu cuenta"
       entradilla="Binance no obtuvo la autorización europea para seguir operando en España y ha anunciado el cierre de las cuentas afectadas el 31 de diciembre de 2026. Antes de mover nada, conviene saber qué paga impuestos y qué no, y guardar los datos que te van a hacer falta para la Renta."
       tema="Criptomonedas"
@@ -25,10 +26,9 @@ export default function BinanceHacienda() {
       }}
       fuentes={[
         { nombre: "CNMV: MiCA, fin del periodo transitorio el 1 de julio de 2026", url: "https://www.cnmv.es/portal/mica/regulacion-criptoactivos?lang=es" },
-        { nombre: "The Paypers: Binance cerrará cuentas en varios países de la UE (noviembre de 2026)", url: "https://thepaypers.com/crypto-web3-and-cbdc/news/binance-to-close-accounts-in-some-eu-countries-amid-mica-licence-gap" },
+        { nombre: "crypto.news: Binance confirma el cierre de las cuentas afectadas el 31 de diciembre y las comisiones desde el 29 de noviembre", url: "https://crypto.news/binance-europe-account-closures-december-31-mica/" },
         { nombre: "Agencia Tributaria: preguntas frecuentes de los modelos 172 y 173", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-172-declaracion-informativa-sobre-virtuales/preguntas-frecuentes.html" },
         { nombre: "Ley 58/2003 General Tributaria, artículo 27 (recargos)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
-        { nombre: "Roams: comisión mensual de Binance a los saldos de las cuentas afectadas en España", url: "https://roams.es/actualidad/finanzas/binance-cobrara-10-usdc-0-025-espana-no-retire-saldo-29-noviembre/" },
       ]}
       preguntas={[
         {

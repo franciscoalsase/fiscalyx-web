@@ -34,7 +34,7 @@ export default function CuentasAnuales() {
       fuentes={[
         { nombre: "Ley de Sociedades de Capital, artículos 253, 279, 282 y 283", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },
         { nombre: "Ley 14/2013, artículo 18: legalización telemática de libros", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10074" },
-        { nombre: "Sage: consecuencias de no depositar las cuentas anuales", url: "https://www.sage.com/es-es/blog/siete-consecuencias-de-no-presentar-las-cuentas-anuales-o-hacerlo-tarde/" },
+        { nombre: "Ley de Sociedades de Capital, artículos 279 y 282: depósito de cuentas y cierre registral", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },
       ]}
     >
       <h2>Las fechas de 2027</h2>

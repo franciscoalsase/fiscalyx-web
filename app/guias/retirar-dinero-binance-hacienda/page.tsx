@@ -13,6 +13,7 @@ export default function RetirarBinance() {
   return (
     <Articulo
       slug="retirar-dinero-binance-hacienda"
+      resumen="Transferir euros de Binance a tu banco no paga impuestos. Lo que tributa es la venta de criptomonedas que generó ese dinero, por la diferencia con lo que te costaron. El banco puede pedirte que justifiques el origen de los fondos, así que guarda el historial y los justificantes de tus compras."
       titulo="Retirar dinero de Binance al banco: qué ve Hacienda"
       entradilla="Mover tus euros de un exchange a tu cuenta bancaria no es lo que paga impuestos. Lo que tributa es haber vendido tus criptomonedas, y eso hay que declararlo lo retires o no. Esto es lo que conviene saber antes de hacer la transferencia."
       tema="Criptomonedas"

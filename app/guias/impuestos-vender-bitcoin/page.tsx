@@ -23,6 +23,7 @@ export default function ImpuestosVenderBitcoin() {
   return (
     <Articulo
       slug="impuestos-vender-bitcoin"
+      resumen="No pagas por lo que vendes, sino por lo que ganas: el precio de venta menos lo que te costó, con el método FIFO. Esa ganancia tributa al 19 % los primeros 6.000 €, al 21 % hasta 50.000 €, al 23 % hasta 200.000 €, al 27 % hasta 300.000 € y al 30 % a partir de ahí."
       titulo="Cuánto pagas a Hacienda por vender bitcoin (con ejemplos)"
       entradilla="La primera duda de casi todos: si vendo bitcoin por 20.000 €, ¿cuánto se lleva Hacienda? La respuesta corta es que no pagas por lo que vendes, sino por lo que ganas, y en tramos que van del 19 % al 30 %. Aquí tienes la cuenta con ejemplos en euros."
       tema="Criptomonedas"

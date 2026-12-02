@@ -13,6 +13,7 @@ export default function VenderFinDeAno() {
   return (
     <Articulo
       slug="vender-criptomonedas-fin-de-ano"
+      resumen="Una venta del 31 de diciembre va a la Renta de 2026 y la del 2 de enero, a la de 2027. Antes de cerrar el año conviene compensar ganancias con pérdidas, aprovechar las pérdidas de años anteriores y, si te sale a cuenta, repartir las ventas grandes entre dos años para tributar en tramos más bajos."
       titulo="Vender criptomonedas antes del 31 de diciembre: lo que cambia en tu Renta"
       entradilla="Unos días de diferencia pueden cambiar mucho lo que pagas. Una venta del 31 de diciembre va a la Renta de 2026; la misma venta el 2 de enero, a la de 2027. Esto es lo que conviene revisar antes de fin de año, sin trucos y dentro de la ley."
       tema="Criptomonedas"

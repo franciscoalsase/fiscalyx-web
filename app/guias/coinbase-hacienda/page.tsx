@@ -13,6 +13,7 @@ export default function CoinbaseHacienda() {
   return (
     <Articulo
       slug="coinbase-hacienda"
+      resumen="Coinbase no presenta los modelos españoles 172 y 173, pero con la directiva DAC8 tus operaciones de 2026 llegarán a Hacienda en 2027. Tributas por cada venta o cambio de criptomoneda, calculado con el método FIFO, y si a 31 de diciembre tienes más de 50.000 € en plataformas extranjeras, presentas el Modelo 721."
       titulo="Coinbase y Hacienda: qué informa y cómo declararlo"
       entradilla="Coinbase no es una empresa española, pero eso ya no significa que Hacienda no vea tus operaciones. Esto es lo que llega a la Agencia Tributaria, lo que tienes que declarar tú y cómo sacar de Coinbase los datos para hacerlo bien."
       tema="Criptomonedas"

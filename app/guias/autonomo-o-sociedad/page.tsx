@@ -13,6 +13,7 @@ export default function AutonomoOSociedad() {
   return (
     <Articulo
       slug="autonomo-o-sociedad"
+      resumen="Una sociedad compensa cuando ganas bastante más de lo que necesitas para vivir y puedes dejar parte del beneficio dentro. En 2026, una microempresa paga el 19 % por los primeros 50.000 € y el 21 % por el resto, frente a un IRPF que llega al 53,85 % en la Comunitat Valenciana. Si lo sacas todo, la ventaja suele desaparecer."
       titulo="¿Autónomo o sociedad limitada? Cuándo compensa"
       entradilla="No hay una cifra mágica. Una SL empieza a compensar cuando ganas bastante más de lo que necesitas para vivir y puedes dejar parte del beneficio dentro de la sociedad. Te explicamos por qué, con los tipos de 2026."
       tema="Autónomos"

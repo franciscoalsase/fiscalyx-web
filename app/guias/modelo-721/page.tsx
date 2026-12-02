@@ -14,6 +14,7 @@ export default function Modelo721() {
   return (
     <Articulo
       slug="modelo-721"
+      resumen="Lo presentas si a 31 de diciembre tienes más de 50.000 € en criptomonedas custodiadas por plataformas extranjeras. Va del 1 de enero al 31 de marzo y no supone pagar nada. Los años siguientes, solo si el saldo sube más de 20.000 € o dejas de tenerlas. Lo que guardas en tu propio monedero no cuenta."
       titulo="Modelo 721: quién tiene que presentarlo y cuándo"
       entradilla="El Modelo 721 es una declaración informativa: no se paga nada, pero hay que presentarla si a 31 de diciembre tienes más de 50.000 € en criptomonedas custodiadas por plataformas en el extranjero."
       tema="Criptomonedas"
@@ -28,8 +29,7 @@ export default function Modelo721() {
         { nombre: "Agencia Tributaria: qué información debe suministrarse en el modelo 721", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-721-decla-sobre-monedas-extranjero/preguntas-frecuentes-sobre-modelo-721/que-informacion-debe-suministrarse-modelo-721.html" },
         { nombre: "Agencia Tributaria: diseño de registro del modelo 721 (Orden HFP/886/2023)", url: "https://www3.agenciatributaria.gob.es/static_files/Sede/Procedimiento_ayuda/GI55/Anexo721.pdf" },
         { nombre: "Agencia Tributaria: plazo de presentación del modelo 721", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-721-decla-sobre-monedas-extranjero/preguntas-frecuentes-sobre-modelo-721/plazo-presentacion-modelo-721.html" },
-        { nombre: "INEAF: umbral, plazo y sanciones del modelo 721", url: "https://www.ineaf.es/tribuna/modelo-721/" },
-        { nombre: "OCU: plazo de los modelos 720 y 721", url: "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/03/criptomonedas-en-el-extranjero-hasta-el-31-de-marzo-para-presentar-el-modelo-721" },
+        { nombre: "Ley 58/2003 General Tributaria, disposición adicional decimoctava: régimen sancionador", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
       ]}
     >
       <h2>Lo esencial</h2>

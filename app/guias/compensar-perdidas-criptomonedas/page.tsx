@@ -12,6 +12,7 @@ export default function CompensarPerdidas() {
   return (
     <Articulo
       slug="compensar-perdidas-criptomonedas"
+      resumen="Las pérdidas con criptomonedas se restan de tus ganancias del año, como las de acciones o fondos. Si sobran, compensan hasta el 25 % de tus intereses y dividendos, y lo que quede, las ganancias de los cuatro años siguientes. Solo si las declaras."
       titulo="Pérdidas con criptomonedas: cómo usarlas para pagar menos"
       entradilla="Si vendiste o cambiaste criptomonedas con pérdidas, esas pérdidas no se pierden: se restan de tus ganancias de este año y, si sobran, de las de los cuatro años siguientes. Pero solo si las declaras."
       tema="Criptomonedas"

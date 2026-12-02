@@ -26,6 +26,7 @@ export default function GastosDeducibles() {
   return (
     <Articulo
       slug="gastos-deducibles-autonomos"
+      resumen="Un gasto es deducible si está relacionado con tu actividad, tienes factura completa a tu nombre y está anotado en tus libros. Entran la cuota de autónomos, el alquiler del local, el material, los programas, los seguros y la asesoría. Si trabajas desde casa, solo una parte de los suministros."
       titulo="Gastos deducibles de autónomos en 2026: qué sí, qué no y con qué límites"
       entradilla="Un gasto es deducible si está relacionado con tu actividad, tienes factura a tu nombre y lo has anotado en tus libros. Esta es la lista práctica, con los límites que fija la norma."
       tema="Autónomos"

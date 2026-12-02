@@ -32,6 +32,7 @@ export default function DeclararCriptoRenta() {
   return (
     <Articulo
       slug="declarar-criptomonedas-renta"
+      resumen="Cada venta o cambio de una criptomoneda por otra se declara como ganancia o pérdida patrimonial, calculada con el método FIFO, y tributa en la base del ahorro, del 19 % al 30 %. Las recompensas de staking tributan cuando las recibes. Si ganaste más de 1.000 € con criptomonedas, tienes que presentar la Renta."
       titulo="Cómo declarar criptomonedas en la Renta"
       entradilla="Si en el año vendiste, cambiaste o recibiste criptomonedas, casi seguro tienes algo que declarar, aunque no hayas sacado ni un euro del exchange. Te explicamos qué tributa, cómo se calcula, cuánto se paga y cómo dejarlo todo justificado."
       tema="Criptomonedas"

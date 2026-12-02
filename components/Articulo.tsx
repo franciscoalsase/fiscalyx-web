@@ -34,6 +34,7 @@ export function Articulo({
   fuentes,
   cta,
   preguntas,
+  resumen,
   children,
 }: {
   slug?: string;
@@ -44,6 +45,7 @@ export function Articulo({
   fuentes: Fuente[];
   cta: { titulo: string; texto: string; href: string; boton: string };
   preguntas?: { p: string; r: string }[];
+  resumen?: string;
   children: React.ReactNode;
 }) {
   const schema = {
@@ -101,6 +103,10 @@ export function Articulo({
         mainEntity: preguntas.map((q) => ({ "@type": "Question", name: q.p, acceptedAnswer: { "@type": "Answer", text: q.r } })),
       }
     : null;
+  const f = ruta ? fechas[`/guias/${ruta}/`] : undefined;
+  const actualizado = f
+    ? `el ${new Date(f.m).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Madrid" })}`
+    : `en ${fecha}`;
   const minutos = Math.max(2, Math.round(texto(children).split(/\s+/).filter(Boolean).length / 220));
 
   return (
@@ -115,10 +121,16 @@ export function Articulo({
               </p>
               <h1>{titulo}</h1>
               <p className="entradilla">{entradilla}</p>
-              <p className="firma">
-                Revisado por <Link href="/quienes-somos/">{site.owner}</Link>, economista colegiado n.º {site.colegiado}.
-                Actualizado en {fecha}. {minutos} minutos de lectura.
-              </p>
+              <div className="sello">
+                <p className="sello-quien">
+                  Revisado por <Link href="/quienes-somos/">{site.owner}</Link>
+                  <span>Economista colegiado n.º {site.colegiado}, {site.colegio}</span>
+                </p>
+                <p className="sello-cuando">
+                  Actualizado {actualizado}
+                  <span>{minutos} minutos de lectura</span>
+                </p>
+              </div>
             </header>
 
             <div className="articulo-rejilla">
@@ -136,6 +148,12 @@ export function Articulo({
             )}
             <div className="articulo-principal">
             <div className="articulo-cuerpo">
+              {resumen ? (
+                <div className="respuesta-corta">
+                  <p className="respuesta-corta-titulo">La respuesta corta</p>
+                  <p>{resumen}</p>
+                </div>
+              ) : null}
               {cuerpo}
               {preguntas?.length ? (
                 <>

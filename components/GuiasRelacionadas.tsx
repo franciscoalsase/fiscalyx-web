@@ -6,10 +6,12 @@ export function GuiasRelacionadas({ slugs, titulo = "Guías relacionadas" }: { s
   return (
     <aside className="relacionadas" aria-label={titulo}>
       <h3>{titulo}</h3>
-      <ul>
+      <ul className="relacionadas-tarjetas">
         {lista.map((g) => (
           <li key={g!.slug}>
+            <span className="relacionadas-tema">{g!.tema}</span>
             <Link href={`/guias/${g!.slug}/`}>{g!.titulo}</Link>
+            <p>{g!.resumen}</p>
           </li>
         ))}
       </ul>

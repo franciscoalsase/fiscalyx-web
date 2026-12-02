@@ -13,6 +13,7 @@ export default function Modelo347() {
   return (
     <Articulo
       slug="modelo-347"
+      resumen="Lo presentan los autónomos y sociedades que en el año hayan hecho operaciones con un mismo cliente o proveedor por más de 3.005,06 €, IVA incluido. Es informativo, no se paga nada, y el de 2026 se presenta en febrero de 2027, hasta el 1 de marzo."
       titulo="Modelo 347: la declaración de operaciones con terceros"
       entradilla="Una vez al año le cuentas a Hacienda con quién has trabajado por más de 3.005,06 €. No se paga nada, pero Hacienda lo cruza con lo que declaran tus clientes y proveedores, y ahí empiezan muchas cartas."
       tema="Autónomos"

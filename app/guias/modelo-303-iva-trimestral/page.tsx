@@ -13,6 +13,7 @@ export default function Modelo303() {
   return (
     <Articulo
       slug="modelo-303-iva-trimestral"
+      resumen="Cada trimestre ingresas el IVA que has cobrado a tus clientes menos el que has pagado en los gastos de tu actividad. Se presenta del 1 al 20 de abril, julio y octubre, y hasta el 30 de enero el del cuarto trimestre. Si sale a devolver, lo pides en el último trimestre del año."
       titulo="Modelo 303: el IVA trimestral, explicado"
       entradilla="Cada trimestre le pagas a Hacienda el IVA que has cobrado a tus clientes menos el que has pagado en tus gastos. Así se calcula, qué IVA te puedes deducir y qué hacer si sale a devolver."
       tema="Autónomos"

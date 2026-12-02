@@ -13,6 +13,7 @@ export default function Dac8() {
   return (
     <Articulo
       slug="dac8-criptomonedas"
+      resumen="Desde el 1 de enero de 2026, las plataformas de criptomonedas que operan en la Unión Europea registran la residencia fiscal de sus clientes y sus operaciones. Las de 2026 llegan a Hacienda como tarde el 30 de septiembre de 2027, y podrá cruzarlas con lo que hayas declarado."
       titulo="DAC8: qué sabrá Hacienda de tus criptomonedas y desde cuándo"
       entradilla="Desde enero de 2026, los exchanges y custodios que operan en la Unión Europea registran los saldos y operaciones de sus clientes para enviarlos a las administraciones tributarias. La Renta de 2026 será la primera que Hacienda podrá comparar con esos datos."
       tema="Criptomonedas"

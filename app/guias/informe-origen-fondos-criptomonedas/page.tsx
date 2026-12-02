@@ -13,6 +13,7 @@ export default function InformeOrigenFondos() {
   return (
     <Articulo
       slug="informe-origen-fondos-criptomonedas"
+      resumen="Es un informe que sigue tu dinero desde las transferencias con las que compraste criptomonedas hasta la venta que llega a tu banco, con los justificantes de cada paso y lo que has declarado. Lo piden bancos y notarios por la normativa de prevención del blanqueo de capitales."
       titulo="Informe de origen de fondos de criptomonedas: qué pide el banco"
       entradilla="Cuando sacas una cantidad importante de un exchange o la usas para comprar una vivienda, el banco o el notario te van a preguntar de dónde sale ese dinero. La respuesta es un informe de trazabilidad que siga tus euros desde que entraron hasta que vuelven a tu cuenta. Te contamos qué debe llevar y cómo se prepara."
       tema="Criptomonedas"

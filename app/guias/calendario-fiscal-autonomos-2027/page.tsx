@@ -29,8 +29,8 @@ export default function Calendario2027() {
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: calendario del contribuyente", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente.html" },
-        { nombre: "Holded: calendario fiscal para autónomos y pymes", url: "https://www.holded.com/es/blog/calendario-fiscal" },
-        { nombre: "Sage: obligaciones fiscales de enero", url: "https://www.sage.com/es-es/blog/obligaciones-fiscales-enero/" },
+        { nombre: "Reglamento del IRPF, artículo 110: plazos de los pagos fraccionados", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" },
+        { nombre: "Reglamento del IVA, artículo 71: plazos de las autoliquidaciones", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925" },
       ]}
     >
       <h2>La regla general</h2>

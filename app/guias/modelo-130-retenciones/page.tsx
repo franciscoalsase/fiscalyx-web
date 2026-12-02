@@ -13,6 +13,7 @@ export default function Modelo130() {
   return (
     <Articulo
       slug="modelo-130-retenciones"
+      resumen="Si eres autónomo en estimación directa, adelantas tu IRPF cada trimestre con el modelo 130: el 20 % del beneficio acumulado del año, menos lo ya pagado y las retenciones. No lo presentas si el año anterior al menos el 70 % de tus ingresos llevó retención."
       titulo="Modelo 130 y retenciones: cómo adelanta el IRPF un autónomo"
       entradilla="Un autónomo no espera a la Renta para pagar su IRPF: lo va adelantando durante el año, con las retenciones de sus facturas o con el modelo 130 cada trimestre. Te explicamos cuál te toca y cómo se calcula."
       tema="Autónomos"

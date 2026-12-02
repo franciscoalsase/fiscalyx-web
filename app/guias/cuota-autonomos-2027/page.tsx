@@ -31,6 +31,7 @@ export default function CuotaAutonomos2027() {
   return (
     <Articulo
       slug="cuota-autonomos-2027"
+      resumen="Tu cuota depende de tu rendimiento neto: se suma lo que ganas en el año, se resta un 7 % de gastos genéricos (un 3 % si eres autónomo societario) y el resultado mensual te sitúa en uno de los 15 tramos. La tabla de 2027 aún no se ha publicado, y al año siguiente la Seguridad Social regulariza lo pagado."
       titulo="Cuota de autónomos en 2027: tramos y cómo se calcula"
       entradilla="Desde 2023 la cuota depende de tu rendimiento neto. Te explicamos qué tabla se aplica, cómo saber en qué tramo estás, cuánto pagan los autónomos societarios y qué pasa cuando la Seguridad Social regulariza el año."
       tema="Autónomos"

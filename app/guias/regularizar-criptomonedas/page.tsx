@@ -15,6 +15,7 @@ export default function RegularizarCripto() {
   return (
     <Articulo
       slug="regularizar-criptomonedas"
+      resumen="Si no declaraste ventas o cambios de criptomonedas, puedes presentar ahora por tu cuenta la declaración que falta. Antes de que Hacienda te escriba pagas un recargo, del 1 % más otro 1 % por mes de retraso y del 15 % pasado un año, más intereses; después de su carta, una sanción. Los ejercicios de 2022 a 2025 siguen abiertos."
       titulo="Regularizar criptomonedas no declaradas: cómo y cuánto cuesta"
       entradilla="Si vendiste o cambiaste criptomonedas y no lo declaraste, todavía puedes arreglarlo por tu cuenta, sin sanción. La diferencia entre hacerlo ahora o esperar a que Hacienda te escriba es grande, y con los datos de los exchanges llegando cada año, el margen se estrecha."
       tema="Criptomonedas"

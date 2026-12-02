@@ -3764,3 +3764,82 @@ td.comparar-nos {
 /* Información básica de protección de datos bajo los formularios */
 .primera-capa { margin: 0.75rem 0 0; font-size: 0.82rem; line-height: 1.5; color: var(--grafito); max-width: 38rem; }
 .primera-capa a { color: inherit; }
+
+/* ---------- Sello de revisión de las guías ---------- */
+.articulo-cabeza .sello {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  padding: 0.9rem 1.1rem 0.9rem 1rem;
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-left: 4px solid var(--subrayador);
+  border-radius: 4px;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  color: var(--tinta);
+  max-width: 44rem;
+}
+.sello p { margin: 0; line-height: 1.4; }
+.sello-quien { font-weight: 700; }
+.sello-quien a { color: var(--tinta); text-decoration-color: var(--subrayador); text-decoration-thickness: 2px; }
+.sello p span { display: block; font-weight: 400; color: var(--grafito); font-size: 0.86rem; margin-top: 0.15rem; }
+
+/* ---------- Respuesta corta al principio de cada guía ---------- */
+.respuesta-corta {
+  margin: 0 0 2.25rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--banda);
+  border-radius: 4px;
+  border-top: 3px solid var(--tinta);
+}
+.respuesta-corta p { margin: 0; }
+.respuesta-corta .respuesta-corta-titulo {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: var(--tinta);
+}
+
+/* ---------- Guías relacionadas, en tarjetas ---------- */
+.relacionadas { max-width: none; }
+.relacionadas .relacionadas-tarjetas {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 1rem;
+}
+.relacionadas-tarjetas li {
+  position: relative;
+  padding: 1rem 1.1rem 1.1rem;
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-radius: 4px;
+  transition: border-color 0.15s;
+}
+.relacionadas-tarjetas li:hover { border-color: var(--tinta); }
+.relacionadas-tarjetas a {
+  display: block;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.35;
+  color: var(--tinta);
+  text-decoration: none;
+}
+.relacionadas-tarjetas a::after { content: ""; position: absolute; inset: 0; }
+.relacionadas-tarjetas a:focus-visible { outline: none; }
+.relacionadas-tarjetas li:focus-within { outline: 3px solid var(--tinta); outline-offset: 2px; }
+.relacionadas-tarjetas p { margin: 0.45rem 0 0; font-size: 0.92rem; line-height: 1.5; color: var(--grafito); }
+.relacionadas-tema {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--verde);
+}
+@media (prefers-reduced-motion: reduce) { .relacionadas-tarjetas li { transition: none; } }

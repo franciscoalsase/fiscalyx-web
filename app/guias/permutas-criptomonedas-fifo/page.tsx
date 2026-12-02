@@ -12,6 +12,7 @@ export default function PermutasFifo() {
   return (
     <Articulo
       slug="permutas-criptomonedas-fifo"
+      resumen="Cambiar una criptomoneda por otra tributa aunque no pases por euros: para Hacienda es una venta. Y para saber cuánto ganaste se aplica el método FIFO, por cada criptomoneda: las primeras unidades que compraste son las primeras que se consideran vendidas."
       titulo="Permutas de criptomonedas y método FIFO: el error más caro"
       entradilla="Muchos inversores creen que solo se paga cuando pasan a euros. No es así: cada cambio de una criptomoneda por otra es una venta a efectos fiscales. Y para saber cuánto ganaste, hay que aplicar el método FIFO."
       tema="Criptomonedas"
