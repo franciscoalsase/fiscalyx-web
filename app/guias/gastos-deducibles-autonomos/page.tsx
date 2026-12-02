@@ -25,6 +25,7 @@ const gastos = [
 export default function GastosDeducibles() {
   return (
     <Articulo
+      slug="gastos-deducibles-autonomos"
       titulo="Gastos deducibles de autónomos en 2026: qué sí, qué no y con qué límites"
       entradilla="Un gasto es deducible si está relacionado con tu actividad, tienes factura a tu nombre y lo has anotado en tus libros. Esta es la lista práctica, con los límites que fija la norma."
       tema="Autónomos"

@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function BinanceHacienda() {
   return (
     <Articulo
+      slug="binance-hacienda"
       titulo="Binance y Hacienda: qué declarar si cierras tu cuenta"
       entradilla="Binance no obtuvo la autorización europea para seguir operando en España y ha anunciado el cierre de las cuentas afectadas el 31 de diciembre de 2026. Antes de mover nada, conviene saber qué paga impuestos y qué no, y guardar los datos que te van a hacer falta para la Renta."
       tema="Criptomonedas"

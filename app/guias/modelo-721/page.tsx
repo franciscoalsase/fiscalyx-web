@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 export default function Modelo721() {
   return (
     <Articulo
+      slug="modelo-721"
       titulo="Modelo 721: quién tiene que presentarlo y cuándo"
       entradilla="El Modelo 721 es una declaración informativa: no se paga nada, pero hay que presentarla si a 31 de diciembre tienes más de 50.000 € en criptomonedas custodiadas por plataformas en el extranjero."
       tema="Criptomonedas"

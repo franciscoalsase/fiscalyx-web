@@ -29,6 +29,7 @@ export default function CuantoCuestaGestoria() {
   const anualNuestra = prices.autonomoMes * 12;
   return (
     <Articulo
+      slug="cuanto-cuesta-una-gestoria"
       titulo="Cuánto cuesta una gestoría para autónomos y sociedades"
       entradilla="Las cuotas van de 20 a más de 150 euros al mes, pero la cuota es solo una parte. Te explicamos de qué depende el precio, qué suele ir aparte y cómo calcular lo que te costará de verdad al año."
       tema="Autónomos"

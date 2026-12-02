@@ -30,6 +30,7 @@ const filas: [string, string, string][] = [
 export default function DeduccionesValencianas() {
   return (
     <Articulo
+      slug="deducciones-comunitat-valenciana-renta"
       titulo="Deducciones de la Comunitat Valenciana en la Renta 2026"
       entradilla="La Comunitat Valenciana es la que más deducciones propias tiene en el IRPF, y muchas se quedan sin aplicar porque el borrador de Hacienda no tiene los datos para aplicarlas: hay que meterlos a mano. Estas son las del ejercicio 2026, el que declaras en la primavera de 2027, con sus importes y lo que piden."
       tema="Autónomos"

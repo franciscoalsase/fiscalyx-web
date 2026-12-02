@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function WalletPropia() {
   return (
     <Articulo
+      slug="wallet-propia-hacienda"
       titulo="Wallet propia (MetaMask, Ledger) y Hacienda: qué ve y qué declarar"
       entradilla="Guardar tus criptomonedas en tu propio monedero tiene una ventaja fiscal clara: no cuentan para el Modelo 721. Pero no las hace invisibles. Esto es lo que Hacienda puede saber, lo que tienes que declarar tú y cómo demostrar que lo que mueves sigue siendo tuyo."
       tema="Criptomonedas"

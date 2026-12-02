@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function RetirarBinance() {
   return (
     <Articulo
+      slug="retirar-dinero-binance-hacienda"
       titulo="Retirar dinero de Binance al banco: qué ve Hacienda"
       entradilla="Mover tus euros de un exchange a tu cuenta bancaria no es lo que paga impuestos. Lo que tributa es haber vendido tus criptomonedas, y eso hay que declararlo lo retires o no. Esto es lo que conviene saber antes de hacer la transferencia."
       tema="Criptomonedas"

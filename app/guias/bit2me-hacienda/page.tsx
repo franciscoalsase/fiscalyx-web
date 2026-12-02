@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function Bit2meHacienda() {
   return (
     <Articulo
+      slug="bit2me-hacienda"
       titulo="Bit2Me y Hacienda: qué informa y cómo declararlo"
       entradilla="Bit2Me es una plataforma española, y eso cambia las cosas: cada año envía a la Agencia Tributaria tus saldos y tus operaciones. Hacienda ya tiene los datos; lo que falta es que tu declaración cuadre con ellos."
       tema="Criptomonedas"

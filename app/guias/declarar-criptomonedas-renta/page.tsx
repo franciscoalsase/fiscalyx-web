@@ -31,6 +31,7 @@ const operaciones: [string, string, string][] = [
 export default function DeclararCriptoRenta() {
   return (
     <Articulo
+      slug="declarar-criptomonedas-renta"
       titulo="Cómo declarar criptomonedas en la Renta"
       entradilla="Si en el año vendiste, cambiaste o recibiste criptomonedas, casi seguro tienes algo que declarar, aunque no hayas sacado ni un euro del exchange. Te explicamos qué tributa, cómo se calcula, cuánto se paga y cómo dejarlo todo justificado."
       tema="Criptomonedas"

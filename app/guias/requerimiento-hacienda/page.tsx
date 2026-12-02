@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function RequerimientoHacienda() {
   return (
     <Articulo
+      slug="requerimiento-hacienda"
       titulo="Te ha llegado una carta de Hacienda: qué hacer"
       entradilla="La mayoría de cartas de la Agencia Tributaria no son una inspección: piden un papel o proponen corregir una cifra. Lo que no perdona es el plazo. Te explicamos cómo leer la carta, cuántos días tienes y cómo se contesta."
       tema="Autónomos"

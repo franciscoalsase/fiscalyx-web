@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function StakingDefi() {
   return (
     <Articulo
+      slug="staking-defi-impuestos"
       titulo="Staking y DeFi: cómo tributan las recompensas"
       entradilla="Las recompensas de staking tributan el día que las recibes, aunque no las vendas. Te explicamos el criterio de Hacienda, cómo se valoran y por qué cada recompensa abre una nueva compra a efectos de FIFO."
       tema="Criptomonedas"

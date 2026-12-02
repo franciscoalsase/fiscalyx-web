@@ -3,6 +3,9 @@ import { Children, cloneElement, isValidElement, type ReactElement, type ReactNo
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { site, whatsappLink } from "@/lib/site";
+import fechasJson from "@/lib/fechas.json";
+
+const fechas = fechasJson as Record<string, { m: string; p: string }>;
 
 type Fuente = { nombre: string; url: string };
 
@@ -23,6 +26,7 @@ const slug = (t: string) =>
     .replace(/^-|-$/g, "");
 
 export function Articulo({
+  slug: ruta,
   titulo,
   entradilla,
   tema,
@@ -32,6 +36,7 @@ export function Articulo({
   preguntas,
   children,
 }: {
+  slug?: string;
   titulo: string;
   entradilla: string;
   tema: string;
@@ -47,7 +52,9 @@ export function Articulo({
     headline: titulo,
     description: entradilla,
     inLanguage: "es-ES",
-    dateModified: "2026-11-25",
+    ...(ruta && fechas[`/guias/${ruta}/`]
+      ? { datePublished: fechas[`/guias/${ruta}/`].p, dateModified: fechas[`/guias/${ruta}/`].m }
+      : {}),
     author: {
       "@type": "Person",
       name: site.owner,

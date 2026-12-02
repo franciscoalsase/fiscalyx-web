@@ -11,7 +11,8 @@ function recorrer(dir, ruta) {
     if (statSync(p).isDirectory()) recorrer(p, `${ruta}${n}/`);
     else if (n === "page.tsx") {
       try {
-        const m = execSync(`git log -1 --format=%cI -- "${p}"`, { stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
+        // Los commits marcados con [técnico] (cambios de código sin tocar el contenido) no cuentan como actualización.
+        const m = execSync(`git log -1 --format=%cI --invert-grep --grep="\\[técnico\\]" -- "${p}"`, { stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
         const todas = execSync(`git log --format=%cI -- "${p}"`, { stdio: ["ignore", "pipe", "ignore"] }).toString().trim().split("\n");
         if (m) fechas[ruta] = { m, p: todas[todas.length - 1] || m };
       } catch {}

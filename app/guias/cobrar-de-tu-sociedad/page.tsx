@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function CobrarSociedad() {
   return (
     <Articulo
+      slug="cobrar-de-tu-sociedad"
       titulo="Cómo cobrar de tu sociedad limitada"
       entradilla="El dinero de la sociedad no es tuyo hasta que lo sacas de una forma válida: como administrador, como trabajador o como socio. Cada una tributa distinto y tiene sus requisitos. Te explicamos las tres."
       tema="Autónomos"

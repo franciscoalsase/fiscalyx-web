@@ -14,6 +14,7 @@ export default function RegularizarCripto() {
   const diagnostico = prices.cripto[2].tiers[0].price;
   return (
     <Articulo
+      slug="regularizar-criptomonedas"
       titulo="Regularizar criptomonedas no declaradas: cómo y cuánto cuesta"
       entradilla="Si vendiste o cambiaste criptomonedas y no lo declaraste, todavía puedes arreglarlo por tu cuenta, sin sanción. La diferencia entre hacerlo ahora o esperar a que Hacienda te escriba es grande, y con los datos de los exchanges llegando cada año, el margen se estrecha."
       tema="Criptomonedas"

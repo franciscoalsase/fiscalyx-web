@@ -65,6 +65,7 @@ const pasos: { t: string; d: React.ReactNode }[] = [
 export default function AltaAutonomo() {
   return (
     <Articulo
+      slug="darse-de-alta-autonomo"
       titulo="Cómo darse de alta como autónomo, paso a paso"
       entradilla="Darse de alta es gratis y se hace en una mañana. Lo difícil es hacerlo en el orden correcto: un paso fuera de sitio te puede costar el paro capitalizado o la tarifa plana."
       tema="Autónomos"

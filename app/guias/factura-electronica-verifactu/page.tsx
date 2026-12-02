@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 export default function FacturaElectronica() {
   return (
     <Articulo
+      slug="factura-electronica-verifactu"
       titulo="VeriFactu y factura electrónica: qué cambia y cuándo te toca"
       entradilla="Un real decreto-ley publicado el 25 de noviembre de 2026 retrasa VeriFactu al 6 de octubre de 2028. Ya está en vigor, pero tiene que convalidarse en los próximos 30 días: si no se convalida, vuelven las fechas de 2027. Te contamos las dos posibilidades y qué conviene hacer mientras tanto."
       tema="Autónomos"

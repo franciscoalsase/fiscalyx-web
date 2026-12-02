@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function VenderFinDeAno() {
   return (
     <Articulo
+      slug="vender-criptomonedas-fin-de-ano"
       titulo="Vender criptomonedas antes del 31 de diciembre: lo que cambia en tu Renta"
       entradilla="Unos días de diferencia pueden cambiar mucho lo que pagas. Una venta del 31 de diciembre va a la Renta de 2026; la misma venta el 2 de enero, a la de 2027. Esto es lo que conviene revisar antes de fin de año, sin trucos y dentro de la ley."
       tema="Criptomonedas"

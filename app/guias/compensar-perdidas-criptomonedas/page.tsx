@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 export default function CompensarPerdidas() {
   return (
     <Articulo
+      slug="compensar-perdidas-criptomonedas"
       titulo="Pérdidas con criptomonedas: cómo usarlas para pagar menos"
       entradilla="Si vendiste o cambiaste criptomonedas con pérdidas, esas pérdidas no se pierden: se restan de tus ganancias de este año y, si sobran, de las de los cuatro años siguientes. Pero solo si las declaras."
       tema="Criptomonedas"

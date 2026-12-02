@@ -19,6 +19,7 @@ const filas = [
 export default function IrpfComunidades() {
   return (
     <Articulo
+      slug="irpf-por-comunidades-2026"
       titulo="El IRPF por comunidades en 2026"
       entradilla="La mitad de tu IRPF depende de la comunidad en la que vives. Con los mismos ingresos, el tipo más alto va del 45 % en Madrid al 53,85 % en la Comunitat Valenciana. Aquí tienes la escala de cada comunidad de régimen común, ordenada de menor a mayor."
       tema="Autónomos"

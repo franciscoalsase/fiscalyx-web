@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function RentaAutonomos() {
   return (
     <Articulo
+      slug="renta-autonomos"
       titulo="La Renta del autónomo: qué cambia y qué revisar"
       entradilla="La declaración de un autónomo no se puede confirmar con el borrador: Hacienda no conoce tus ingresos y gastos de la actividad. Te explicamos cómo se calcula, qué se descuenta y lo que más se olvida."
       tema="Autónomos"

@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function Modelo303() {
   return (
     <Articulo
+      slug="modelo-303-iva-trimestral"
       titulo="Modelo 303: el IVA trimestral, explicado"
       entradilla="Cada trimestre le pagas a Hacienda el IVA que has cobrado a tus clientes menos el que has pagado en tus gastos. Así se calcula, qué IVA te puedes deducir y qué hacer si sale a devolver."
       tema="Autónomos"

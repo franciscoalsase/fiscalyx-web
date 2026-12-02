@@ -22,6 +22,7 @@ const ejemplos: [string, string, string][] = [
 export default function ImpuestosVenderBitcoin() {
   return (
     <Articulo
+      slug="impuestos-vender-bitcoin"
       titulo="Cuánto pagas a Hacienda por vender bitcoin (con ejemplos)"
       entradilla="La primera duda de casi todos: si vendo bitcoin por 20.000 €, ¿cuánto se lleva Hacienda? La respuesta corta es que no pagas por lo que vendes, sino por lo que ganas, y en tramos que van del 19 % al 30 %. Aquí tienes la cuenta con ejemplos en euros."
       tema="Criptomonedas"

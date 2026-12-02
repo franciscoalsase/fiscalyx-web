@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function Dac8() {
   return (
     <Articulo
+      slug="dac8-criptomonedas"
       titulo="DAC8: qué sabrá Hacienda de tus criptomonedas y desde cuándo"
       entradilla="Desde enero de 2026, los exchanges y custodios que operan en la Unión Europea registran los saldos y operaciones de sus clientes para enviarlos a las administraciones tributarias. La Renta de 2026 será la primera que Hacienda podrá comparar con esos datos."
       tema="Criptomonedas"

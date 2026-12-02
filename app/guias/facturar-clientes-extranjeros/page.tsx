@@ -19,6 +19,7 @@ const casos: [string, string, string][] = [
 export default function FacturarExtranjeros() {
   return (
     <Articulo
+      slug="facturar-clientes-extranjeros"
       titulo="Cómo facturar a clientes extranjeros siendo autónomo"
       entradilla="Una factura a un cliente de otro país casi nunca lleva IVA español, pero solo si se dan ciertas condiciones y la factura dice por qué. Te explicamos cada caso, el ROI, el modelo 349 y lo que cambia en tu IRPF."
       tema="Autónomos"

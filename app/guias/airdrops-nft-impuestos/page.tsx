@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function AirdropsNft() {
   return (
     <Articulo
+      slug="airdrops-nft-impuestos"
       titulo="Airdrops y NFT: cómo tributan en la Renta"
       entradilla="Son de lo más confuso de la fiscalidad cripto: algo que te llega gratis tributa, y un NFT no se declara igual si lo compraste para revenderlo que si lo has creado tú. Esto es lo que ha dicho Hacienda en sus consultas."
       tema="Criptomonedas"

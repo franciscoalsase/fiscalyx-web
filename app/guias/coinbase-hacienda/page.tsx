@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function CoinbaseHacienda() {
   return (
     <Articulo
+      slug="coinbase-hacienda"
       titulo="Coinbase y Hacienda: qué informa y cómo declararlo"
       entradilla="Coinbase no es una empresa española, pero eso ya no significa que Hacienda no vea tus operaciones. Esto es lo que llega a la Agencia Tributaria, lo que tienes que declarar tú y cómo sacar de Coinbase los datos para hacerlo bien."
       tema="Criptomonedas"

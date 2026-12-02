@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function BitpandaHacienda() {
   return (
     <Articulo
+      slug="bitpanda-hacienda"
       titulo="Bitpanda y Hacienda: qué informa y cómo declararlo"
       entradilla="Bitpanda es austriaca y, además de criptomonedas, vende acciones, ETF y metales. Eso la hace cómoda para invertir y algo más enrevesada para declarar: cada producto va por su lado en la Renta."
       tema="Criptomonedas"

@@ -16,6 +16,7 @@ const sociedad = plazos.filter((p) => p.para.includes("sociedad") && !p.para.inc
 export default function Calendario2027() {
   return (
     <Articulo
+      slug="calendario-fiscal-autonomos-2027"
       titulo="Calendario fiscal de 2027"
       entradilla="Todos los plazos de 2027 para autónomos y sociedades limitadas, mes a mes, y un calendario para descargar en el móvil con aviso cinco días antes de cada uno."
       tema="Autónomos"

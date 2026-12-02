@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function KrakenHacienda() {
   return (
     <Articulo
+      slug="kraken-hacienda"
       titulo="Kraken y Hacienda: qué informa y cómo declararlo"
       entradilla="Kraken da servicio a sus clientes europeos desde Irlanda. Desde 2026 tus operaciones llegan a Hacienda por la vía europea, y declararlas bien empieza por descargar los dos archivos correctos."
       tema="Criptomonedas"

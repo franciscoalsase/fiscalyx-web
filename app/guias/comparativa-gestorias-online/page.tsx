@@ -64,6 +64,7 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
 export default function ComparativaGestorias() {
   return (
     <Articulo
+      slug="comparativa-gestorias-online"
       titulo="Gestorías online para autónomos: comparativa de 2026"
       entradilla="Las cuotas van de unos 25 a 80 euros al mes, pero no se pueden comparar a pelo: unas incluyen la Renta y otras no, unas tienen permanencia y otras no, y algunas anuncian el precio de un plan que no presenta tus impuestos. Esta es la comparativa con lo que cada una publica en su web."
       tema="Autónomos"

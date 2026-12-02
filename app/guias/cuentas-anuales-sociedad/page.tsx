@@ -20,6 +20,7 @@ const pasos: [string, string, string][] = [
 export default function CuentasAnuales() {
   return (
     <Articulo
+      slug="cuentas-anuales-sociedad"
       titulo="Cuentas anuales de una sociedad limitada: plazos y depósito"
       entradilla="Toda SL tiene que formular, aprobar y depositar sus cuentas cada año, aunque no haya tenido actividad. Estas son las fechas de 2027 para una sociedad que cierra el 31 de diciembre y lo que pasa si te saltas el depósito."
       tema="Autónomos"
