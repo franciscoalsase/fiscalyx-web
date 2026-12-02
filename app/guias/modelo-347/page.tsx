@@ -28,6 +28,24 @@ export default function Modelo347() {
         { nombre: "Real Decreto 1065/2007, artículos 31 a 35", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984" },
         { nombre: "Guía Fiscal: modelo 347 para autónomos", url: "https://guiafiscal.es/iva/modelo-347-autonomo-guia/" },
       ]}
+      preguntas={[
+        {
+          p: "¿Quién tiene que presentar el modelo 347?",
+          r: "Los autónomos y las sociedades que en el año hayan hecho operaciones con un mismo cliente o proveedor por más de 3.005,06 €, IVA incluido. Si nadie pasa de esa cifra, o si llevas el IVA por el Suministro Inmediato de Información, no lo presentas.",
+        },
+        {
+          p: "¿Las ventas a particulares se declaran en el 347?",
+          r: "Sí, si a un mismo particular le has facturado más de 3.005,06 € en el año. El límite se mira cliente a cliente, sea empresa o persona física. Quedan fuera las ventas en las que no tienes que hacer factura o la haces simplificada sin los datos del cliente, como los tickets de una tienda.",
+        },
+        {
+          p: "¿Cuándo se presenta el modelo 347 de 2026?",
+          r: "En febrero de 2027. Como el 28 de febrero cae en domingo, el último día es el 1 de marzo de 2027.",
+        },
+        {
+          p: "¿Hay que pagar algo con el modelo 347?",
+          r: "No. Es una declaración informativa: no tiene cuota. Lo que puede costarte es presentarlo tarde o con datos que no cuadran con los de tus clientes y proveedores, porque Hacienda los cruza.",
+        },
+      ]}
     >
       <h2>Quién tiene que presentarlo</h2>
       <p>

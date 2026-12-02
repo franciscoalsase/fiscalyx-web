@@ -82,6 +82,24 @@ export default function AltaAutonomo() {
         { nombre: "Ley 20/2007 del Estatuto del Trabajo Autónomo, artículo 38 ter: tarifa plana", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409" },
         { nombre: "Declarando: tarifa plana para autónomos en 2026", url: "https://declarando.es/tarifa-plana-autonomos" },
       ]}
+      preguntas={[
+        {
+          p: "¿Cuánto cuesta darse de alta como autónomo?",
+          r: "El alta en sí es gratis, tanto en Hacienda como en la Seguridad Social. Lo que pagas es la cuota mensual: con la tarifa plana, 80 € más el Mecanismo de Equidad Intergeneracional, 88,64 € al mes en 2026, durante los primeros doce meses.",
+        },
+        {
+          p: "¿Qué va primero, el alta en Hacienda o en la Seguridad Social?",
+          r: "Primero Hacienda, con el modelo 036, y después la Seguridad Social, desde Import@ss, como tarde el mismo día en que empiezas. Si cobras el paro y quieres capitalizarlo, la solicitud va antes de las dos.",
+        },
+        {
+          p: "¿Puedo darme de alta como autónomo yo solo, por internet?",
+          r: "Sí. El 036 se presenta en la sede electrónica de la Agencia Tributaria y el alta en la Seguridad Social, en Import@ss, con certificado digital, Cl@ve o DNI electrónico. Lo difícil no es el trámite sino elegir bien el epígrafe, el régimen de IVA y la base de cotización.",
+        },
+        {
+          p: "¿Puedo darme de alta como autónomo si trabajo por cuenta ajena?",
+          r: "Sí. Cotizas en los dos regímenes a la vez y, si cumples los requisitos, también puedes pedir la tarifa plana. En tus primeras facturas a empresas puedes aplicar la retención reducida del 7 %.",
+        },
+      ]}
     >
       <h2>El orden correcto</h2>
       <ol className="pasos-guia">
