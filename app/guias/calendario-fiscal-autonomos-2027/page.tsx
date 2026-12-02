@@ -36,12 +36,13 @@ export default function Calendario2027() {
       <h2>La regla general</h2>
       <p>
         Los trimestrales se presentan del 1 al 20 del mes siguiente al trimestre: abril, julio y octubre. El cuarto
-        trimestre es la excepción: se presenta en enero y el plazo llega hasta el día 30.
+        trimestre es la excepción: se presenta en enero, el 111 y el 115 hasta el día 20, y el 303 y el 130 hasta el 30.
       </p>
       <p>
         Cuando el último día cae en sábado, domingo o festivo, el plazo se alarga al siguiente día hábil. En 2027 pasa
         justo en enero: el 30 es sábado y el 31 es domingo, así que los modelos 303, 130, 390, 190 y 180 pueden
-        presentarse hasta el lunes 1 de febrero.
+        presentarse hasta el lunes 1 de febrero. Lo que conviene revisar antes de que acabe el año está en{" "}
+        <Link href="/guias/cierre-del-ano-autonomos/">Cierre del año para autónomos</Link>.
       </p>
 
       <h2>Llévalo en tu calendario</h2>

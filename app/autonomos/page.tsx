@@ -382,7 +382,8 @@ export default function Autonomos() {
               <Link href="/calculadora-autonomos/">cuánto pagarás este trimestre</Link>,{" "}
               <Link href="/calculadora-cuota-autonomos/">tu cuota de autónomos</Link> o{" "}
               <Link href="/calculadora-autonomo-o-sociedad/">si te compensa una sociedad</Link>, y añadir{" "}
-              <Link href="/guias/calendario-fiscal-autonomos-2027/">los plazos de 2027 a tu calendario</Link>.
+              <Link href="/guias/calendario-fiscal-autonomos-2027/">los plazos de 2027 a tu calendario</Link>. Y antes de
+              fin de año, repasa <Link href="/guias/cierre-del-ano-autonomos/">qué conviene hacer antes del 31 de diciembre</Link>.
             </p>
           </div>
         </section>

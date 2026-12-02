@@ -117,6 +117,62 @@ export default function BinanceHacienda() {
         <Link href="/guias/vender-criptomonedas-fin-de-ano/">Vender criptomonedas antes del 31 de diciembre</Link>.
       </p>
 
+      <h2>Un caso con cifras</h2>
+      <p>
+        Ejemplo con datos inventados y sin contar comisiones. Laura compró en 2021 0,2 BTC por 8.000 €, en una sola
+        compra, y en 2023 3 ETH por 4.500 €. En diciembre de 2026, antes del cierre, hace tres cosas:
+      </p>
+      <div className="tabla-scroll">
+        <table className="tabla tabla-guia">
+          <thead>
+            <tr>
+              <th scope="col">Qué hace</th>
+              <th scope="col">Coste (FIFO)</th>
+              <th scope="col">Valor ese día</th>
+              <th scope="col">Resultado en la Renta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Vende 0,1 BTC por euros</th>
+              <td>4.000&nbsp;€</td>
+              <td>8.500&nbsp;€</td>
+              <td>Ganancia de 4.500&nbsp;€</td>
+            </tr>
+            <tr>
+              <th scope="row">Cambia los 3 ETH por USDC</th>
+              <td>4.500&nbsp;€</td>
+              <td>7.200&nbsp;€</td>
+              <td>Ganancia de 2.700&nbsp;€</td>
+            </tr>
+            <tr>
+              <th scope="row">Envía el otro 0,1 BTC a su wallet</th>
+              <td>4.000&nbsp;€</td>
+              <td>—</td>
+              <td>Nada: no tributa</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Laura declara 7.200 € de ganancia en la Renta de 2026. Si no tiene otras rentas del ahorro, paga el 19 % de los
+        primeros 6.000 € (1.140 €) y el 21 % de los 1.200 € restantes (252 €): 1.392 € en total. El BTC que se llevó a
+        su wallet conserva su coste de 4.000 €, y lo usará cuando lo venda. Por eso tiene que guardar el historial de
+        Binance aunque ya no tenga la cuenta.
+      </p>
+
+      <h2>Errores que vemos al salir de Binance</h2>
+      <ul>
+        <li>Pensar que pasar a USDC no tributa porque no has llegado a los euros. Es una permuta y sí tributa.</li>
+        <li>Presentar el informe fiscal de Binance tal cual, sin el resto de plataformas ni el FIFO de cada moneda.</li>
+        <li>Olvidar las recompensas de Earn o staking de todo el año, que tributan aparte.</li>
+        <li>
+          No guardar el justificante del envío a la wallet propia. Sin él, cuando vendas, no podrás demostrar cuánto te
+          costó.
+        </li>
+        <li>Dejar el saldo dentro: pagas las comisiones mensuales y la conversión que haga Binance también tributa.</li>
+      </ul>
+
       <h2>Qué sabe ya Hacienda de tu Binance</h2>
       <p>
         Las plataformas registradas en España presentan cada año los modelos 172 y 173, con tus saldos a 31 de

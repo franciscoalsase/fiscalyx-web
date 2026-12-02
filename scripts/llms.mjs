@@ -34,6 +34,7 @@ const CLAVE = [
   "modelo-130-retenciones",
   "cuanto-cuesta-una-gestoria",
   "autonomo-o-sociedad",
+  "cierre-del-ano-autonomos",
 ];
 const linea = (g) => `- [${g.titulo}](${U}/guias/${g.slug}/): ${g.resumen}`;
 const clave = CLAVE.map((s) => guias.find((g) => g.slug === s)).filter(Boolean);

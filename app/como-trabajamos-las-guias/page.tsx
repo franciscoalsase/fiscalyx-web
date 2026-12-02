@@ -15,6 +15,14 @@ const erratas: { fecha: string; iso: string; pagina: string; ruta: string; texto
   {
     fecha: "2 de diciembre de 2026",
     iso: "2026-12-02",
+    pagina: "Calendario fiscal de 2027",
+    ruta: "/guias/calendario-fiscal-autonomos-2027/",
+    texto:
+      "Cuarto trimestre: decíamos que todos los trimestrales de enero se presentan hasta el día 30. El 111 y el 115 se presentan hasta el 20; el 303 y el 130, hasta el 30 (en 2027, hasta el 1 de febrero). El calendario descargable ya tenía las fechas bien.",
+  },
+  {
+    fecha: "2 de diciembre de 2026",
+    iso: "2026-12-02",
     pagina: "Gestoría en Torrevieja",
     ruta: "/gestoria-torrevieja/",
     texto:

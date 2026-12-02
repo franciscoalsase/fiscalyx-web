@@ -130,6 +130,37 @@ export default function CoinbaseHacienda() {
         Lo contamos en <Link href="/guias/modelo-721/">Modelo 721: quién tiene que presentarlo y cuándo</Link>.
       </p>
 
+      <h2>Un caso con cifras</h2>
+      <p>
+        Ejemplo con datos inventados. Marta usa Coinbase y en 2026 hace esto:
+      </p>
+      <ul>
+        <li>
+          <strong>Recibe 0,12 ETH de staking</strong> a lo largo del año, que valían 400 € el día en que le llegaron.
+          Es un rendimiento del capital mobiliario de 400 €, en la base del ahorro: 76 € al 19 %.
+        </li>
+        <li>
+          <strong>Vende 0,05 BTC por 4.300 €</strong>. Por el método FIFO, esos 0,05 BTC son los primeros que compró,
+          en 2022, por 1.100 €. Ganancia patrimonial de 3.200 €: 608 € al 19 %.
+        </li>
+        <li>
+          <strong>A 31 de diciembre tiene en Coinbase</strong> 30.000 € en BTC y 25.000 € en ETH. Suman 55.000 €, más
+          de 50.000 €, así que presenta el Modelo 721 antes del 31 de marzo de 2027, con las dos monedas.
+        </li>
+      </ul>
+      <p>
+        En la Renta de 2026 declara 3.600 € en la base del ahorro y paga 684 € por ellos, si no tiene otras rentas del
+        ahorro. El 721 no cuesta nada: es una declaración informativa, pero no presentarlo tiene sanción.
+      </p>
+
+      <h2>Errores que vemos con Coinbase</h2>
+      <ul>
+        <li>Usar el informe de ganancias de Coinbase, que no sigue las reglas españolas, sin recalcularlo.</li>
+        <li>Olvidar el staking porque no se ha vendido nada: tributa al recibirlo.</li>
+        <li>Pensar que como Coinbase no informaba a Hacienda, no hace falta declarar. Con DAC8, tus datos de 2026 le llegan en 2027.</li>
+        <li>No sumar Coinbase con el resto de plataformas extranjeras para el límite de 50.000 € del 721.</li>
+      </ul>
+
       <h2>Si no declaraste años anteriores</h2>
       <p>
         Con DAC8 en marcha, lo más barato es regularizar antes de que llegue un requerimiento. Una declaración

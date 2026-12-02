@@ -120,6 +120,53 @@ export default function RegularizarCripto() {
         </li>
       </ol>
 
+      <h2>Un caso con cifras</h2>
+      <p>
+        Ejemplo con datos inventados. Pedro ganó 5.000 € vendiendo criptomonedas en 2023 y no lo declaró. El plazo de
+        aquella Renta terminó el 1 de julio de 2024. Decide corregirlo en enero de 2027, antes de recibir ninguna carta:
+      </p>
+      <div className="tabla-scroll">
+        <table className="tabla tabla-guia">
+          <thead>
+            <tr>
+              <th scope="col">Concepto</th>
+              <th scope="col">Importe</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Impuesto que faltó (19 % de 5.000 €)</th>
+              <td>950&nbsp;€</td>
+            </tr>
+            <tr>
+              <th scope="row">Recargo del 15 %, con la reducción del 25 % por pagar a tiempo</th>
+              <td>106,88&nbsp;€</td>
+            </tr>
+            <tr>
+              <th scope="row">Intereses de demora desde el 2 de julio de 2025 (aproximados)</th>
+              <td>unos 60&nbsp;€</td>
+            </tr>
+            <tr>
+              <th scope="row">Total</th>
+              <td>unos 1.117&nbsp;€</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Si en vez de eso le llega antes una comprobación, la sanción mínima es el 50 % de lo que dejó de pagar, 475 €
+        antes de reducciones, además de los 950 € y los intereses. Los intereses los hemos calculado con el tipo de
+        demora de 2025, el 4,0625 %; el importe exacto lo fija Hacienda en la liquidación.
+      </p>
+
+      <h2>Errores que vemos al regularizar</h2>
+      <ul>
+        <li>Corregir solo el último año y dejar los anteriores, que Hacienda también puede revisar mientras no prescriban.</li>
+        <li>Calcular sin las permutas entre criptomonedas, que también tributaban.</li>
+        <li>Olvidar las pérdidas de esos años, que rebajan lo que pagas ahora y en los cuatro años siguientes.</li>
+        <li>Esperar a ver si llega una carta: a partir de ahí ya no hay recargo, hay sanción.</li>
+      </ul>
+
       <h2>Las pérdidas también se regularizan</h2>
       <p>
         Si en algún año perdiste dinero y no lo declaraste, también puedes corregirlo. Las pérdidas declaradas se

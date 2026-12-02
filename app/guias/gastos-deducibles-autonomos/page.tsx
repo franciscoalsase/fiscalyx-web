@@ -108,6 +108,11 @@ export default function GastosDeducibles() {
         se aplica al calcular la declaración. En 2023 el porcentaje fue del 7 %; desde 2024 vuelve a ser del 5 %.
       </p>
 
+      <p>
+        Si estás cerrando el año, en <Link href="/guias/cierre-del-ano-autonomos/">Cierre del año para autónomos</Link>{" "}
+        repasamos qué gastos conviene adelantar a diciembre y cuáles no.
+      </p>
+
       <h2>Ordenadores, muebles y otros bienes que duran años</h2>
       <p>
         Lo que compras para usar varios años no se deduce de golpe: se amortiza, es decir, se reparte el gasto entre los

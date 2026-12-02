@@ -40,7 +40,7 @@ export default function VenderFinDeAno() {
         tienes sin realizar y qué pérdidas antiguas te quedan por aprovechar.
       </p>
 
-      <h2>1. Si este año has ganado, mira tus pérdidas</h2>
+      <h2>Si este año has ganado, mira tus pérdidas</h2>
       <p>
         Las pérdidas que realices antes del 31 de diciembre se restan de las ganancias del mismo año. Si llevas 8.000 €
         ganados con bitcoin y tienes una criptomoneda que vale 3.000 € menos de lo que te costó, venderla antes de fin
@@ -54,7 +54,7 @@ export default function VenderFinDeAno() {
         <Link href="/guias/compensar-perdidas-criptomonedas/">Pérdidas con criptomonedas: cómo compensarlas</Link>.
       </p>
 
-      <h2>2. Pérdidas de 2022: este es su último año</h2>
+      <h2>Pérdidas de 2022: este es su último año</h2>
       <p>
         Las pérdidas de la base del ahorro que no pudiste compensar se arrastran cuatro años. Las de 2022, el año de la
         gran caída de las criptomonedas, solo se pueden usar hasta la Renta de 2026. Si las declaraste y todavía te
@@ -65,7 +65,7 @@ export default function VenderFinDeAno() {
         <Link href="/guias/regularizar-criptomonedas/">Regularizar criptomonedas no declaradas</Link>.
       </p>
 
-      <h2>3. Si vas a ganar mucho, reparte entre dos años</h2>
+      <h2>Si vas a ganar mucho, reparte entre dos años</h2>
       <p>
         La escala del ahorro es progresiva: el 19 % hasta 6.000 €, el 21 % hasta 50.000 €, el 23 % hasta 200.000 €, el
         27 % hasta 300.000 € y el 30 % por encima. Partir una venta grande entre diciembre y enero mantiene más
@@ -80,13 +80,13 @@ export default function VenderFinDeAno() {
         en 2027 con otras inversiones, porque se suma.
       </p>
 
-      <h2>4. Si este año has perdido, no hay prisa por vender lo que gana</h2>
+      <h2>Si este año has perdido, no hay prisa por vender lo que gana</h2>
       <p>
         Al revés: si en 2026 tienes pérdidas, una ganancia realizada antes del 31 de diciembre se compensa con ellas y
         sale sin coste. Esperar a enero puede hacer que la pagues entera en 2027 si ese año no tienes pérdidas.
       </p>
 
-      <h2>5. Si tienes cuenta en Binance</h2>
+      <h2>Si tienes cuenta en Binance</h2>
       <p>
         Binance cierra las cuentas afectadas en España el 31 de diciembre de 2026. Convertir a euros o a USDC antes de
         esa fecha es una venta de 2026; enviar las criptomonedas a tu wallet o a otra plataforma no tributa y te deja

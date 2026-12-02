@@ -8,6 +8,13 @@ export type Guia = {
 
 export const guias: Guia[] = [
   {
+    slug: "cierre-del-ano-autonomos",
+    titulo: "Cierre del año para autónomos: qué hacer antes del 31 de diciembre",
+    resumen: "Facturas de diciembre, gastos y amortizaciones, plan de pensiones hasta 5.750 €, base de cotización, donativos y los plazos de enero.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
     slug: "gastos-deducibles-autonomos",
     titulo: "Gastos deducibles de autónomos en 2026",
     resumen: "Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 5 % sin factura.",
