@@ -45,6 +45,25 @@ export default function CuantoCuestaGestoria() {
         { nombre: "Trustlocal: precio medio de una gestoría para autónomos", url: "https://trustlocal.es/coste/asesores-fiscales-coste/gestoria-para-autonomos-precios/" },
         { nombre: "Quipu: precio de una gestoría para autónomos y pymes", url: "https://getquipu.com/blog/precios-gestoria/" },
         { nombre: "Ley General Tributaria, artículo 27: recargos por declaración extemporánea", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
+        { nombre: "Cuántomecuesta: precio de un gestor en España en 2026, Renta incluida", url: "https://cuantomecuesta.com/es/gestor/" },
+      ]}
+      preguntas={[
+        {
+          p: "¿Cuánto cobra un gestor a un autónomo al mes?",
+          r: "Una gestoría online cobra a un autónomo entre unos 20 y 65 € al mes sin IVA, según lo que incluya, y una tradicional suele moverse entre 60 y 150 €. Lo que más cambia el precio es si la Renta, los resúmenes anuales y la atención de una persona concreta van dentro.",
+        },
+        {
+          p: "¿Cuánto cuesta que una gestoría me haga la Renta?",
+          r: "Si no va incluida en la cuota, una declaración estándar suele costar entre 50 y 150 €, según la complejidad y la ciudad. Con criptomonedas, alquileres o ganancias de varios años, más. Nosotros la incluimos en la cuota de autónomo.",
+        },
+        {
+          p: "¿La cuota de la gestoría es un gasto deducible?",
+          r: "Sí. Es un gasto de tu actividad: reduce tu rendimiento y, con él, tu IRPF, y el IVA de la factura lo recuperas en el modelo 303 si tu actividad lleva IVA. Para un autónomo con un tipo marginal del 30 %, una cuota de 49 € al mes le cuesta en realidad unos 34 €.",
+        },
+        {
+          p: "¿Tienen permanencia las gestorías?",
+          r: "Algunas sí, a menudo de 12 meses, sobre todo en las ofertas de entrada. Pregúntalo antes de contratar y pide que te lo pongan por escrito. Nosotros no tenemos permanencia.",
+        },
       ]}
     >
       <h2>La respuesta corta</h2>

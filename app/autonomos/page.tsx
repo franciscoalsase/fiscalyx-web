@@ -253,7 +253,8 @@ export default function Autonomos() {
             </div>
             <p className="nota-fuente">
               Comparación con las tarifas y condiciones publicadas por gestorías online para autónomos en noviembre de
-              2026.
+              2026. Los rangos de precio del mercado, y cómo calcular lo que pagarás en un año, están en{" "}
+              <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría para autónomos</Link>.
             </p>
           </div>
         </section>
