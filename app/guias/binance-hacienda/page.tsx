@@ -65,9 +65,8 @@ export default function BinanceHacienda() {
         confirmó que las cuentas afectadas se cerrarán con efecto el 31 de diciembre de 2026. Desde el 29 de noviembre
         cobra una comisión mensual a los saldos que sigan dentro, el 0,025 % o 10 USDC, lo que sea mayor, con un segundo
         cobro después del 24 de diciembre. Y lo que quede tras el cierre, según sus condiciones, Binance podrá
-        convertirlo o transferirlo. Además, tras el ataque que sufrió el 29 de
-        octubre, Binance reabrió las retiradas por fases y red a red, así que comprueba que la red que vas a usar está
-        disponible antes de enviar.
+        convertirlo o transferirlo. Antes de enviar, comprueba en la aplicación que la red que vas a usar admite
+        retiradas en ese momento.
       </p>
       <p>
         Esto es lo publicado a finales de noviembre de 2026. Revisa siempre el aviso que te haya llegado a ti, desde la

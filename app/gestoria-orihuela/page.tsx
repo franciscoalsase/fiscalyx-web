@@ -32,7 +32,7 @@ export default function GestoriaOrihuela() {
             todo lo que gana, también lo que le llegue del Reino Unido.
           </p>
           <p>
-            Detrás de Fiscalyx hay economistas que llevan más de 25 años trabajando con negocios de la Vega Baja. La sede
+            Detrás de Fiscalyx hay economistas colegiados que conocen bien los negocios de la Vega Baja. La sede
             está en Alicante; trabajamos en remoto y, cuando hace falta, nos vemos.
           </p>
         </>

@@ -57,6 +57,7 @@ export function Articulo({
       : {}),
     author: {
       "@type": "Person",
+      "@id": `${site.url}/#francisco-seva`,
       name: site.owner,
       jobTitle: "Economista colegiado",
       url: `${site.url}/quienes-somos/`,
@@ -67,8 +68,8 @@ export function Articulo({
         recognizedBy: { "@type": "Organization", name: site.colegio },
       },
     },
-    reviewedBy: { "@type": "Person", name: site.owner, url: `${site.url}/quienes-somos/` },
-    publisher: { "@type": "Organization", name: "Fiscalyx", url: site.url, logo: `${site.url}/icon.svg` },
+    reviewedBy: { "@id": `${site.url}/#francisco-seva` },
+    publisher: { "@id": `${site.url}/#organizacion` },
     citation: fuentes.map((f) => f.url),
   };
   const migas = {
@@ -159,7 +160,7 @@ export function Articulo({
                   {cta.boton}
                   {cta.boton === "Empezar" && <span className="visualmente-oculto"> con Fiscalyx</span>}
                 </Link>
-                <a className="enlace-sencillo" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
+                <a className="enlace-sencillo" href={whatsappLink(`Hola, vengo de la guía «${titulo}» y tengo una duda.`)} target="_blank" rel="nofollow noopener noreferrer">
                   Escríbenos por WhatsApp
                 </a>
               </div>

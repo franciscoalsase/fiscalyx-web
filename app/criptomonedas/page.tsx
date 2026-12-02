@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const calendario = [
   {
     cuando: "Enero de 2026",
-    que: "Entra en vigor la directiva europea DAC8. Los exchanges de la UE empiezan a registrar saldos y operaciones de sus clientes.",
+    que: "Empieza a aplicarse la directiva europea DAC8: los exchanges de la UE registran los saldos y las operaciones de sus clientes para comunicarlos en 2027.",
   },
   {
     cuando: "Primavera de 2027",
@@ -50,11 +50,11 @@ const preguntas = [
   },
   {
     p: "¿Quién tiene que presentar el Modelo 721?",
-    r: "Quien a 31 de diciembre tenga más de 50.000 € en criptomonedas custodiadas por plataformas en el extranjero. Lo que guardas en tu propio monedero, sin custodio, no entra en este modelo.",
+    r: "Quien a 31 de diciembre tenga más de 50.000 € en criptomonedas custodiadas por plataformas en el extranjero. Los años siguientes solo vuelves a presentarlo si ese saldo sube más de 20.000 € o si dejas de tenerlas. Lo que guardas en tu propio monedero, sin custodio, no entra en este modelo.",
   },
   {
     p: "¿Sirven de algo las pérdidas?",
-    r: "Sí. Se compensan con las ganancias del mismo año y, si sobran, durante los cuatro años siguientes. Pero hay que declararlas para poder usarlas.",
+    r: "Sí. Se compensan con las ganancias del mismo año, como las de acciones o fondos; si sobran, con hasta el 25 % de los intereses y dividendos, y lo que quede, durante los cuatro años siguientes. Pero hay que declararlas para poder usarlas.",
   },
   {
     p: "No declaré bien años anteriores. ¿Qué hago?",
@@ -155,7 +155,7 @@ export default function Criptomonedas() {
               ))}
             </div>
             <p style={{ marginTop: "1.25rem", color: "var(--grafito)", fontSize: "1rem" }}>
-              Precios sin IVA. Si además eres cliente de nuestra gestoría de autónomos, te aplicamos un descuento.
+              Precios con el IVA incluido. Si además eres cliente de nuestra gestoría de autónomos, te aplicamos un descuento.
             </p>
           </div>
         </section>

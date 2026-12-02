@@ -100,7 +100,7 @@ const schema = {
   applicationCategory: "FinanceApplication",
   operatingSystem: "Web",
   offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
-  provider: { "@type": "AccountingService", name: "Fiscalyx", url: site.url },
+  provider: { "@id": `${site.url}/#organizacion` },
 };
 
 export default function CalculadoraCripto() {

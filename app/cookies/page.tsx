@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function Cookies() {
   return (
-    <PaginaTexto titulo="Política de cookies">
+    <PaginaTexto titulo="Política de cookies" actualizado="diciembre de 2026">
       <h2>Esta web no usa cookies</h2>
       <p>
         No instalamos cookies propias ni de terceros, ni usamos herramientas de publicidad. Por eso no te mostramos
@@ -28,7 +28,7 @@ export default function Cookies() {
 
       <h2>Enlaces a otros servicios</h2>
       <p>
-        Si pulsas un enlace a WhatsApp o a nuestra agenda de reservas, sales de esta web y se aplican las políticas de
+        Si pulsas un enlace a WhatsApp, sales de esta web y se aplican las políticas de
         cookies de esos servicios.
       </p>
 

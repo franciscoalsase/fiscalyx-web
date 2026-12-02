@@ -155,8 +155,8 @@ export default function Calculadora() {
               </table>
 
               <p className="aclaracion" id="n-130" hidden>
-                Si más del 70 % de lo que facturas lleva retención, no tienes que presentar el 130: tus clientes ya
-                adelantan el IRPF por ti.
+                Si el año anterior al menos el 70 % de lo que facturaste llevó retención, no tienes que presentar el 130:
+                tus clientes ya adelantan el IRPF por ti.
               </p>
               <p className="aclaracion" id="n-negativo" hidden>
                 Si el IVA de tus gastos supera al de tus facturas, ese saldo se compensa en los trimestres siguientes

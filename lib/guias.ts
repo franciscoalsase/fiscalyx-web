@@ -177,7 +177,7 @@ export const guias: Guia[] = [
   },
   {
     slug: "comparativa-gestorias-online",
-    titulo: "Gestorías online para autónomos: comparativa de 2026",
+    titulo: "Gestorías online para autónomos: comparativa de precios",
     resumen: "Precios publicados, Renta, permanencia y programa de seis gestorías online, y seis preguntas antes de contratar.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",

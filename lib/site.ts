@@ -24,6 +24,8 @@ export const whatsappDirecto = (text = "Hola, vengo de la web de Fiscalyx.") =>
   `https://wa.me/${site.phoneIntl}?text=${encodeURIComponent(text)}`;
 export const whatsappLink = (text = "Hola, vengo de la web de Fiscalyx.") => `/whatsapp/?t=${encodeURIComponent(text)}`;
 
+// Los precios de criptomonedas se muestran con el IVA incluido, porque los contratan sobre todo particulares,
+// a los que hay que anunciar el precio final (TRLGDCU). «total» es el importe con IVA, para los cálculos.
 export const prices = {
   autonomoMes: 49,
   sociedadMes: 129,
@@ -34,21 +36,21 @@ export const prices = {
       detail:
         "Informe de trazabilidad, cálculo de ganancias y pérdidas, presentación de la Renta y archivo para justificarlo.",
       tiers: [
-        { label: "Hasta 200 operaciones", price: "249 €" },
-        { label: "Hasta 2.000 operaciones", price: "549 €" },
-        { label: "Más volumen, DeFi o NFT", price: "desde 950 €" },
+        { label: "Hasta 200 operaciones", price: "301,29 €", total: 301.29 },
+        { label: "Hasta 2.000 operaciones", price: "664,29 €", total: 664.29 },
+        { label: "Más volumen, DeFi o NFT", price: "desde 1.149,50 €", total: 1149.5 },
       ],
     },
     {
       name: "Modelo 721",
       detail: "Declaración de criptomonedas custodiadas en el extranjero por más de 50.000 €.",
-      tiers: [{ label: "Por ejercicio", price: "desde 150 €" }],
+      tiers: [{ label: "Por ejercicio", price: "desde 181,50 €", total: 181.5 }],
     },
     {
       name: "Regularización o requerimiento",
       detail:
         "Revisión de años anteriores, declaraciones complementarias y respuesta a cartas de Hacienda.",
-      tiers: [{ label: "Diagnóstico, descontable si sigues", price: "60 €" }],
+      tiers: [{ label: "Diagnóstico, descontable si sigues", price: "72,60 €", total: 72.6 }],
     },
   ],
 };

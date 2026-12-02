@@ -157,7 +157,7 @@ export default function Modelo721() {
         equivocarte.
       </p>
       <p>
-        Si lo presentamos nosotros, el precio es desde {prices.cripto[1].tiers[0].price} por ejercicio, más IVA. Depende
+        Si lo presentamos nosotros, el precio es {prices.cripto[1].tiers[0].price} por ejercicio, IVA incluido. Depende
         de cuántos exchanges y monedas tengas. Si además te hacemos la{" "}
         <Link href="/guias/declarar-criptomonedas-renta/">Renta con criptomonedas</Link>, usamos los mismos datos para las
         dos declaraciones. Tienes todos los precios en la página de{" "}

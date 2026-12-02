@@ -46,13 +46,14 @@ export const metadata: Metadata = {
 const datosEstructurados = {
   "@context": "https://schema.org",
   "@type": "AccountingService",
+  "@id": `${site.url}/#organizacion`,
   name: "Fiscalyx",
   url: site.url,
   email: site.email,
   telephone: `+${site.phoneIntl}`,
   areaServed: { "@type": "Country", name: "España" },
   priceRange: "Desde 49 € al mes",
-  logo: `${site.url}/icon.svg`,
+  logo: `${site.url}/icon.png`,
   image: `${site.url}/og.png`,
   openingHoursSpecification: [
     {
@@ -70,6 +71,7 @@ const datosEstructurados = {
   },
   founder: {
     "@type": "Person",
+    "@id": `${site.url}/#francisco-seva`,
     name: site.owner,
     jobTitle: "Economista colegiado",
     url: `${site.url}/quienes-somos/`,

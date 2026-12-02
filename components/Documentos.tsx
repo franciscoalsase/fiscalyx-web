@@ -65,7 +65,9 @@ export function ResumenAnio() {
             <td>{eur(ingresos)}</td>
           </tr>
           <tr>
-            <th scope="row">Gastos deducibles</th>
+            <th scope="row">
+              Gastos deducibles<span>Sin contar la cuota de autónomos</span>
+            </th>
             <td>−{eur(gastos)}</td>
           </tr>
           <tr>
@@ -80,7 +82,7 @@ export function ResumenAnio() {
           </tr>
           <tr>
             <th scope="row">
-              Tu cuota de autónomos para 2027<span>Tramo General 9, según lo que has ganado</span>
+              Tu cuota de autónomos prevista para 2027<span>Tramo General 9 de la tabla de 2026, a falta de la de 2027</span>
             </th>
             <td>{eur(478.68)} al mes</td>
           </tr>
@@ -145,7 +147,7 @@ export function PrevisionSociedades() {
           </tr>
           <tr>
             <th scope="row">
-              Ya pagado a cuenta<span>Modelos 202 de abril y octubre</span>
+              Ya pagado a cuenta<span>Modelos 202 de abril, octubre y diciembre</span>
             </th>
             <td>−{eur(pagado)}</td>
           </tr>

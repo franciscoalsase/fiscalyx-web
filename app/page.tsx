@@ -53,7 +53,8 @@ export default function Inicio() {
               <h1>Tu gestoría online, llevada por economistas colegiados</h1>
               <p className="entradilla">
                 Llevamos los impuestos y la contabilidad de autónomos y sociedades de toda España por una cuota fija,
-                con un asesor asignado que te contesta en 24 horas laborables. Si inviertes en cripto, también tu Renta.
+                con un asesor asignado que te contesta en 24 horas laborables. Y si además inviertes en criptomonedas, tu Renta
+                con cripto la hace el mismo asesor.
               </p>
             </div>
             <AvisoTrimestre />
@@ -68,7 +69,7 @@ export default function Inicio() {
               </div>
               <p className="portada-condiciones">Pagas mes a mes y te puedes ir cuando quieras.</p>
               <p className="confianza">
-              Llevamos <strong>más de 25 años</strong> con los impuestos de autónomos y empresas. Somos{" "}
+              Francisco Seva, que dirige Fiscalyx, lleva <strong>más de 10 años</strong> con los impuestos de autónomos y empresas. Somos{" "}
               <strong>colaboradores sociales de la Agencia Tributaria</strong> y de varias haciendas autonómicas,
               estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
               cuesta un recargo, <strong>lo pagamos nosotros</strong>.
@@ -139,7 +140,7 @@ export default function Inicio() {
             <div className="honorarios">
               <div className="honorarios-cabeza">
                 <p className="honorarios-titulo">Honorarios</p>
-                <p>Cuotas mensuales, sin permanencia. IVA aparte.</p>
+                <p>Cuotas mensuales, sin permanencia. IVA aparte, salvo en criptomonedas.</p>
               </div>
               <ul className="honorarios-lista">
                 <li>
@@ -154,7 +155,7 @@ export default function Inicio() {
                   </div>
                   <p>
                     Trimestrales, resúmenes anuales y tu Renta, con un asesor que conoce tu actividad.{" "}
-                    <mark>La Renta va dentro de la cuota</mark>; en muchas gestorías se cobra aparte.
+                    <mark>La Renta va dentro de la cuota</mark>; en algunas gestorías se cobra aparte.
                   </p>
                 </li>
                 <li>
@@ -182,6 +183,7 @@ export default function Inicio() {
                     <p className="honorarios-importe">
                       <span>desde </span>
                       {prices.cripto[0].tiers[0].price}
+                      <small> IVA incluido</small>
                     </p>
                   </div>
                   <p>
@@ -245,12 +247,12 @@ export default function Inicio() {
                 inviertes, acabas con dos asesores que no se hablan.
               </p>
               <p>
-                Nosotros somos economistas colegiados, con más de 25 años llevando los impuestos de autónomos y empresas, y hacemos las dos cosas. Cada cliente tiene un asesor asignado,
+                Nosotros somos economistas colegiados y hacemos las dos cosas; quien dirige Fiscalyx lleva más de diez años con los impuestos de autónomos y empresas. Cada cliente tiene un asesor asignado,
                 de modo que quien te contesta es siempre la misma persona y no tienes que explicar tu caso dos veces.
               </p>
               <p className="firma-carta">{site.owner}</p>
               <p className="posdata">
-                <span>P. D.</span> Desde 2026 los exchanges europeos informan a Hacienda de tus operaciones. Si tienes
+                <span>P. D.</span> Desde enero de 2026 los exchanges de la Unión Europea registran tus operaciones para enviarlas a Hacienda en 2027. Si tienes
                 cripto sin declarar de otros años, <Link href="/criptomonedas/">mira cómo lo regularizamos</Link>.
               </p>
             </div>

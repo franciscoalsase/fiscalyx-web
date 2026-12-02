@@ -48,8 +48,8 @@ export default function QuienesSomos() {
               <h1 style={{ maxWidth: "16ch" }}>Una gestoría online con el oficio de un despacho</h1>
               <p className="entradilla">
                 Fiscalyx nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
-                despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados con más de 25 años
-                de oficio.
+                despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados, y quien lo dirige lleva más de diez años de
+                oficio.
               </p>
             </div>
             <FichaProfesional />

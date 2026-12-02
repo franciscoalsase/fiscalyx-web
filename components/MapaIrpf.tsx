@@ -36,7 +36,7 @@ function clase(v: number) {
 export function MapaIrpf({ actual, compacto = false }: { actual?: string; compacto?: boolean }) {
   return (
     <figure className={`mapa-irpf${compacto ? " mapa-compacto" : ""}`}>
-      <svg viewBox={`0 0 ${mapa.W} ${mapa.H}`} role="img" aria-labelledby="mapa-irpf-titulo">
+      <svg viewBox={`0 0 ${mapa.W} ${mapa.H}`} role="group" aria-labelledby="mapa-irpf-titulo">
         <title id="mapa-irpf-titulo">Tipo máximo del IRPF en 2026 por comunidad autónoma, sumando la escala estatal y la autonómica</title>
         <defs>
           <pattern id="rayado-foral" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -48,14 +48,14 @@ export function MapaIrpf({ actual, compacto = false }: { actual?: string; compac
           const d = datos[r.id];
           if (!d) {
             return (
-              <path key={r.id} d={r.d} className="mapa-foral" fill="url(#rayado-foral)">
+              <path key={r.id} d={r.d} className="mapa-foral" fill="url(#rayado-foral)" aria-hidden="true">
                 <title>{`${FORALES[r.id] ?? r.id}: hacienda foral, no la atendemos`}</title>
               </path>
             );
           }
           const k = clase(d.total);
           return (
-            <a key={r.id} href={d.href} className={`mapa-region${actual === r.id ? " mapa-actual" : ""}`}>
+            <a key={r.id} href={d.href} aria-label={`${d.nombre}: tipo máximo del ${pct(d.total)}`} className={`mapa-region${actual === r.id ? " mapa-actual" : ""}`}>
               <path d={r.d} fill={RAMPA[k]} />
               <title>{`${d.nombre}: tipo máximo del ${pct(d.total)}`}</title>
             </a>

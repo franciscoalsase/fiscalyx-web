@@ -96,7 +96,7 @@ export function PresupuestoCripto() {
           {renta[0].price}
         </p>
         <p className="aclaracion">
-          Sin IVA. Incluye el informe de trazabilidad, el cálculo de ganancias y pérdidas con FIFO, la presentación de la
+          IVA incluido. Incluye el informe de trazabilidad, el cálculo de ganancias y pérdidas con FIFO, la presentación de la
           Renta y el archivo para justificarlo ante Hacienda.
         </p>
         <div id="pc-extras-bloque" hidden>

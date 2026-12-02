@@ -20,7 +20,7 @@ const datos = {
   autonomo: prices.autonomoMes,
   sociedad: prices.sociedadMes,
   nomina: prices.nominaMes,
-  cripto: prices.cripto[0].tiers.map((t) => ({ l: t.label, p: parseInt(t.price.replace(/\D/g, ""), 10), desde: t.price.startsWith("desde") })),
+  cripto: prices.cripto[0].tiers.map((t) => ({ l: t.label, p: t.total, desde: t.price.startsWith("desde") })),
 };
 
 const script = `(function(){
@@ -53,8 +53,8 @@ const script = `(function(){
       if(muchas) notas.push("Con más de 100 facturas al trimestre te damos una cuota cerrada antes de empezar.");
     }
     if(cripto){
-      h+=fila("Renta con criptomonedas, "+tier.l.toLowerCase(),(tier.desde?"desde ":"")+eur(tier.p)+(periodico?" al año":""),periodico?"":"presu-total");
-      notas.push("La Renta con criptomonedas se paga una vez por ejercicio, más IVA.");
+      h+=fila("Renta con criptomonedas, "+tier.l.toLowerCase(),(tier.desde?"desde ":"")+eur(tier.p,true)+(periodico?" al año":""),periodico?"":"presu-total");
+      notas.push("La Renta con criptomonedas se paga una vez por ejercicio y su precio ya lleva el IVA.");
     }
     document.getElementById("presu-lineas").innerHTML=h;
     document.getElementById("presu-notas").textContent=notas.join(" ");
@@ -199,14 +199,6 @@ export default function Empezar() {
               <input type="hidden" name="tema" value="alta" />
               <input type="hidden" name="presupuesto" defaultValue="" />
 
-              <label className="consentimiento">
-                <input type="checkbox" name="acepto_privacidad" value="sí" required />
-                <span>
-                  He leído la <a href="/privacidad/">política de privacidad</a> y acepto que Fiscalyx use estos datos para
-                  prepararme un presupuesto.
-                </span>
-              </label>
-
               <p className="estado estado-error" role="alert" hidden>
                 No se ha podido enviar. Revisa tu conexión y vuelve a intentarlo, o escríbenos a{" "}
                 <a href={`mailto:${site.email}`}>{site.email}</a>.
@@ -217,6 +209,12 @@ export default function Empezar() {
                   Quiero este presupuesto
                 </button>
               </div>
+              <p className="primera-capa">
+                Responsable: {site.owner} (Fiscalyx). Finalidad: prepararte el presupuesto y contactarte. Base: tu solicitud. Puedes pedir acceso,
+                supresión y otros derechos en {site.email}. Más información en la{" "}
+                <a href="/privacidad/">política de privacidad</a>. Si aceptas el presupuesto, se aplican nuestras{" "}
+                <a href="/condiciones/">condiciones de contratación</a>.
+              </p>
             </form>
 
             <aside className="resultado calc-resultado presupuesto" aria-live="polite">

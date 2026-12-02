@@ -71,14 +71,6 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
         </div>
         <input type="hidden" name="_subject" value="Nueva consulta desde fiscalyx.com" />
 
-        <label className="consentimiento">
-          <input type="checkbox" name="acepto_privacidad" value="sí" required />
-          <span>
-            He leído la <a href="/privacidad/">política de privacidad</a> y acepto que Fiscalyx use estos datos para
-            contestar a mi consulta.
-          </span>
-        </label>
-
         <p className="estado estado-error" role="alert" hidden>
           No se ha podido enviar el mensaje. Revisa tu conexión y vuelve a intentarlo, o escríbenos a{" "}
           <a href={`mailto:${site.email}`}>{site.email}</a>.
@@ -89,6 +81,11 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
             Enviar mensaje
           </button>
         </div>
+        <p className="primera-capa">
+          Responsable: {site.owner} (Fiscalyx). Finalidad: contestar a tu consulta. Base: tu solicitud. Puedes pedir acceso,
+          supresión y otros derechos en {site.email}. Más información en la{" "}
+          <a href="/privacidad/">política de privacidad</a>.
+        </p>
       </form>
       <script id="formulario" dangerouslySetInnerHTML={{ __html: script }} />
     </>

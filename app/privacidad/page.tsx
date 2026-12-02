@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function Privacidad() {
   return (
-    <PaginaTexto titulo="Política de privacidad">
+    <PaginaTexto titulo="Política de privacidad" actualizado="diciembre de 2026">
       <h2>Responsable del tratamiento</h2>
       <p>
         {site.owner} (Fiscalyx), NIF {site.nif}, con sede en {site.city}. Puedes escribir a {site.email} para cualquier
@@ -31,9 +31,11 @@ export default function Privacidad() {
 
       <h2>Base legal</h2>
       <p>
-        Tu consentimiento, para contestar a las consultas. La relación contractual, cuando eres cliente. Las
-        obligaciones legales que nos afectan como asesores, por ejemplo en materia fiscal o de prevención del blanqueo
-        de capitales.
+        La aplicación de medidas precontractuales a petición tuya, para contestar a tus consultas y prepararte un
+        presupuesto. La relación contractual, cuando eres cliente. Las obligaciones legales que nos afectan como
+        asesores, por ejemplo en materia fiscal o de prevención del blanqueo de capitales. Y tu consentimiento, cuando
+        te lo pidamos para algo concreto: puedes retirarlo en cualquier momento escribiendo a {site.email}, sin que eso
+        afecte a lo que hayamos hecho antes.
       </p>
 
       <h2>Cuánto tiempo los conservamos</h2>
@@ -46,8 +48,11 @@ export default function Privacidad() {
       <p>
         Con la Agencia Tributaria y otras administraciones cuando presentamos algo en tu nombre. El formulario de
         contacto lo gestiona Formspree, Inc., un proveedor con sede en Estados Unidos que actúa como encargado del
-        tratamiento. La web se aloja en Vercel Inc., que también nos da estadísticas de visitas agregadas y sin cookies. Si
-        nos escribes por WhatsApp, se aplica también la política de privacidad de WhatsApp.
+        tratamiento. La web se aloja en Vercel Inc., que también nos da estadísticas de visitas agregadas y sin cookies, y
+        está adherida al Marco de Privacidad de Datos UE-EE. UU. Las transferencias a Estados Unidos se hacen con las
+        garantías del Reglamento General de Protección de Datos: ese marco, cuando el proveedor está adherido, o las
+        cláusulas contractuales tipo aprobadas por la Comisión Europea. Si nos escribes por WhatsApp, se aplica también
+        la política de privacidad de WhatsApp.
       </p>
 
       <h2>Tus derechos</h2>

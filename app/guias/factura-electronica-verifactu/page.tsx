@@ -91,7 +91,7 @@ export default function FacturaElectronica() {
 
       <h3>El retraso a 2028 está en vigor, pero pendiente de convalidación</h3>
       <p>
-        El calendario inicial preveía 2026. El Real Decreto-ley 15/2025 lo llevó al 1 de enero de 2027 para las
+        El calendario inicial preveía julio de 2025; el Real Decreto 254/2025 lo aplazó a 2026 y el Real Decreto-ley 15/2025 lo llevó al 1 de enero de 2027 para las
         sociedades y al 1 de julio de 2027 para los autónomos. El Real Decreto-ley 43/2026, de 24 de noviembre,
         publicado en el BOE el 25 de noviembre y en vigor desde el día siguiente, fija una sola fecha para todos: los
         programas de facturación tienen que cumplir el reglamento antes del 6 de octubre de 2028.

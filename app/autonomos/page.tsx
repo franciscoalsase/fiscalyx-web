@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 const modelos = [
   { t: "IVA trimestral (modelo 303)", d: "Lo preparamos con tus facturas, te enseñamos la cifra antes de presentarlo y lo presentamos en plazo." },
-  { t: "Pago fraccionado del IRPF (modelo 130)", d: "Si te toca. Si más del 70 % de tus ingresos ya llevan retención, no lo presentas y te lo decimos." },
+  { t: "Pago fraccionado del IRPF (modelo 130)", d: "Si te toca. Si el año anterior al menos el 70 % de los ingresos de tu actividad llevó retención, no lo presentas y te lo decimos." },
   { t: "Retenciones (modelos 111 y 115)", d: "Si tienes trabajadores, pagas a otros profesionales o alquilas un local." },
   { t: "Resúmenes anuales (390, 190, 180 y 347)", d: "En enero y febrero, con los datos de todo el año ya cuadrados." },
   { t: "Tu declaración de la Renta", d: "La del titular va en la cuota. La preparamos con el año revisado, no con el borrador." },
@@ -99,7 +99,7 @@ const schema = [
     "@type": "Service",
     name: "Gestoría online para autónomos",
     serviceType: "Asesoría fiscal y contable para autónomos",
-    provider: { "@type": "AccountingService", name: "Fiscalyx", url: site.url },
+    provider: { "@id": `${site.url}/#organizacion` },
     areaServed: { "@type": "Country", name: "España" },
     offers: {
       "@type": "Offer",
@@ -245,7 +245,7 @@ export default function Autonomos() {
                   </tr>
                   <tr>
                     <th scope="row">Precio</th>
-                    <td>De 20 a 65 € al mes, según lo que incluya</td>
+                    <td>De 25 a 80 € al mes, según lo que incluya</td>
                     <td className="comparar-nos">{prices.autonomoMes} € al mes, con todo lo anterior</td>
                   </tr>
                 </tbody>
@@ -324,7 +324,7 @@ export default function Autonomos() {
               </table>
             </div>
             <p style={{ marginTop: "1.25rem" }}>
-              No presenta el 130 porque más del 70 % de sus ingresos ya llevan retención: los 1.800 € los adelantan
+              No presenta el 130 porque el año anterior al menos el 70 % de sus ingresos llevó retención: los 1.800 € los adelantan
               sus clientes a Hacienda y cuentan como pagados en su Renta. Lo que sí tiene que tener apartado son los
               2.205 € del IVA, que se pagan el día 20 del mes siguiente al trimestre. Si se acaba de dar de alta, sus
               facturas pueden llevar el 7 % de retención ese año y los dos siguientes, y entonces le llega más dinero
@@ -419,7 +419,7 @@ export default function Autonomos() {
                   </tr>
                   <tr>
                     <th scope="row">Renta con criptomonedas</th>
-                    <td className="importe">Desde {prices.cripto[0].tiers[0].price}</td>
+                    <td className="importe">Desde {prices.cripto[0].tiers[0].price}, IVA incluido</td>
                   </tr>
                   <tr>
                     <th scope="row">Requerimientos e inspecciones</th>

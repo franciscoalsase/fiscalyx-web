@@ -3760,3 +3760,7 @@ td.comparar-nos {
 
 /* Segunda línea dentro de una celda: el justificante de cada paso */
 .tabla-justifica { display: block; margin-top: 0.35rem; font-size: 0.9em; color: var(--grafito); }
+
+/* Información básica de protección de datos bajo los formularios */
+.primera-capa { margin: 0.75rem 0 0; font-size: 0.82rem; line-height: 1.5; color: var(--grafito); max-width: 38rem; }
+.primera-capa a { color: inherit; }

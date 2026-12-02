@@ -4,7 +4,7 @@ import { Articulo } from "@/components/Articulo";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Cuánto cuesta una gestoría en 2027",
+  title: "Cuánto cuesta una gestoría para autónomos y sociedades",
   description:
     "Precios reales de gestorías online y tradicionales para autónomos y sociedades, lo que va aparte y una calculadora del coste anual completo.",
   alternates: { canonical: "/guias/cuanto-cuesta-una-gestoria/" },
@@ -50,7 +50,7 @@ export default function CuantoCuestaGestoria() {
       preguntas={[
         {
           p: "¿Cuánto cobra un gestor a un autónomo al mes?",
-          r: "Una gestoría online cobra a un autónomo entre unos 20 y 65 € al mes sin IVA, según lo que incluya, y una tradicional suele moverse entre 60 y 150 €. Lo que más cambia el precio es si la Renta, los resúmenes anuales y la atención de una persona concreta van dentro.",
+          r: "Una gestoría online cobra a un autónomo entre unos 25 y 80 € al mes sin IVA, según lo que incluya, y una tradicional suele moverse entre 60 y 150 €. Lo que más cambia el precio es si la Renta, los resúmenes anuales y la atención de una persona concreta van dentro.",
         },
         {
           p: "¿Cuánto cuesta que una gestoría me haga la Renta?",
@@ -78,7 +78,7 @@ export default function CuantoCuestaGestoria() {
           <tbody>
             <tr>
               <th scope="row">Autónomo, gestoría online</th>
-              <td>De 20 a 65 € al mes</td>
+              <td>De 25 a 80 € al mes</td>
             </tr>
             <tr>
               <th scope="row">Autónomo, despacho tradicional</th>

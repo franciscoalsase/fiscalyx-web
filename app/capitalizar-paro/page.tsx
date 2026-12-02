@@ -63,7 +63,7 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Capitalización del paro (pago único) para autónomos",
-    provider: { "@type": "AccountingService", name: "Fiscalyx", url: site.url },
+    provider: { "@id": `${site.url}/#organizacion` },
     areaServed: { "@type": "Country", name: "España" },
   },
   {

@@ -42,7 +42,7 @@ export default function GestoriaTorrevieja() {
       fiscalFilas={[
         ["Residencia fiscal", "Si pasas más de 183 días al año en España, o aquí está tu actividad o tu familia, tributas en España por todo lo que ganas en el mundo"],
         ["Alta como autónomo", "Necesitas NIE y, si no eres de la UE, una autorización que te permita trabajar por cuenta propia. Con ellos, el alta en Hacienda y en la Seguridad Social es igual que la de un español"],
-        ["Cuentas e inmuebles en tu país", "Si pasan de 50.000 €, se informan cada año en el modelo 720, del 1 de enero al 31 de marzo"],
+        ["Cuentas e inmuebles en tu país", "Si las cuentas, los valores o los inmuebles que tienes fuera pasan, cada bloque por separado, de 50.000 €, se declaran en el modelo 720, del 1 de enero al 31 de marzo. Los años siguientes, solo si ese bloque sube más de 20.000 € o si vendes o cancelas algo"],
         ["Criptomonedas en exchanges extranjeros", "Modelo 721, con el mismo umbral de 50.000 € y el mismo plazo"],
         ["Pensiones o alquileres del extranjero", "Se declaran en tu Renta española. El convenio de doble imposición con tu país dice dónde se pagan y cómo se evita pagar dos veces"],
       ]}
@@ -103,7 +103,7 @@ export default function GestoriaTorrevieja() {
         },
         {
           p: "Tengo una cuenta en mi país con más de 50.000 €. ¿Tengo que declararla?",
-          r: "Si eres residente fiscal en España, sí: se informa en el modelo 720, que no supone pagar nada por sí mismo. Los intereses o rendimientos de esa cuenta, en cambio, sí van a tu Renta española.",
+          r: "Si eres residente fiscal en España, sí: se informa en el modelo 720, que no supone pagar nada por sí mismo, y después solo vuelves a presentarlo si el saldo sube más de 20.000 € o cancelas la cuenta. Los intereses o rendimientos de esa cuenta, en cambio, sí van a tu Renta española.",
         },
         {
           p: "Mi negocio factura casi todo en verano. ¿Cómo lo hacemos con los trimestres?",

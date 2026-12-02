@@ -78,7 +78,7 @@ export default function Precios() {
             <div>
               <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, por escrito y sin permanencia</h1>
               <p className="entradilla">
-                Cuota fija mensual para autónomos y sociedades, y un precio por caso para criptomonedas, que te damos antes de empezar. Precios sin IVA.
+                Cuota fija mensual para autónomos y sociedades, y un precio por caso para criptomonedas, que te damos antes de empezar. Las cuotas de autónomos y sociedades, sin IVA; las de criptomonedas, con el IVA incluido.
               </p>
             </div>
             <ol className="precio-pasos">
@@ -109,7 +109,7 @@ export default function Precios() {
             <div className="honorarios">
               <div className="honorarios-cabeza">
                 <p className="honorarios-titulo">Honorarios</p>
-                <p>Cuotas sin permanencia. IVA aparte.</p>
+                <p>Cuotas sin permanencia. IVA aparte, salvo en criptomonedas.</p>
               </div>
               <ul className="honorarios-lista">
                 <li>
@@ -121,7 +121,7 @@ export default function Precios() {
                     </p>
                   </div>
                   <p>
-                    <mark>La Renta va dentro.</mark> En muchas gestorías online se cobra aparte, desde unos 40 €.
+                    <mark>La Renta va dentro.</mark> En algunas gestorías online se cobra aparte, por ejemplo desde 40 €.
                   </p>
                   <ul className="honorarios-incluye">
                     <li>Modelos 303, 130, 111 y 115</li>
@@ -160,7 +160,7 @@ export default function Precios() {
                     <p className="honorarios-importe">
                       <span>desde </span>
                       {prices.cripto[0].tiers[0].price}
-                      <small> por ejercicio</small>
+                      <small> por ejercicio, IVA incluido</small>
                     </p>
                   </div>
                   <p>
@@ -309,7 +309,7 @@ export default function Precios() {
               <Link className="boton boton-principal" href="/empezar/">
                 Calcular mi presupuesto
               </Link>
-              <a className="enlace-sencillo" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
+              <a className="enlace-sencillo" href={whatsappLink("Hola, he visto los precios y quería un presupuesto.")} target="_blank" rel="nofollow noopener noreferrer">
                 Escríbenos por WhatsApp
               </a>
             </div>

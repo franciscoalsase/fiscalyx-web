@@ -4,7 +4,7 @@ import { Articulo } from "@/components/Articulo";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestorías online para autónomos: comparativa 2026",
+  title: "Gestorías online para autónomos: comparativa de precios",
   description:
     "Precios publicados, Renta, permanencia y software de las gestorías online para autónomos más conocidas, con lo que conviene preguntar antes de contratar.",
   alternates: { canonical: "/guias/comparativa-gestorias-online/" },
@@ -29,7 +29,7 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
   },
   {
     nombre: "Taxfix",
-    precio: "Pack Pro, 39,90 € al mes; Premium, 59,90 €",
+    precio: "Pack Pro, 39,90 € al mes (33,25 € en pago anual); Premium, 59,90 €",
     renta: "Incluida desde el año en que te suscribes",
     permanencia: "No",
     software: "Programa propio de facturación y contabilidad",
@@ -37,9 +37,9 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
   },
   {
     nombre: "Declarando",
-    precio: "Con presentación de impuestos, desde 49,90 € al mes en plan anual",
+    precio: "Con presentación de impuestos, desde 29,90 € al mes en plan anual; 49,90 € pagando mes a mes",
     renta: "Según plan",
-    permanencia: "Plan anual en los precios más bajos",
+    permanencia: "Plan anual en los precios más bajos; garantía de reembolso",
     software: "App propia de facturación y contabilidad",
     fuente: "https://declarando.es/precios",
   },
@@ -65,10 +65,10 @@ export default function ComparativaGestorias() {
   return (
     <Articulo
       slug="comparativa-gestorias-online"
-      titulo="Gestorías online para autónomos: comparativa de 2026"
+      titulo="Gestorías online para autónomos: comparativa de precios"
       entradilla="Las cuotas van de unos 25 a 80 euros al mes, pero no se pueden comparar a pelo: unas incluyen la Renta y otras no, unas tienen permanencia y otras no, y algunas anuncian el precio de un plan que no presenta tus impuestos. Esta es la comparativa con lo que cada una publica en su web."
       tema="Autónomos"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Compara también con nosotros",
         texto: "Te decimos por escrito qué incluye tu cuota y qué va aparte, antes de que decidas.",
@@ -79,7 +79,7 @@ export default function ComparativaGestorias() {
     >
       <h2>Lo que publica cada una</h2>
       <p>
-        Precios sin IVA, tal como aparecen en sus webs en noviembre de 2026, sin contar promociones de los primeros meses.
+        Precios sin IVA, tal como aparecen en sus webs, revisados el 2 de diciembre de 2026, sin contar promociones de los primeros meses.
         Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las seis, así que tómalo como
         lo que es, una comparativa hecha por un competidor, pero con las fuentes a la vista.
       </p>

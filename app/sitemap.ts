@@ -55,6 +55,7 @@ const rutas = [
   "/quienes-somos/",
   "/aviso-legal/",
   "/privacidad/",
+  "/condiciones/",
   "/cookies/",
 ];
 

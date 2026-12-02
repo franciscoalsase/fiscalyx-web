@@ -51,7 +51,7 @@ export function PaginaLocal({
       telephone: `+${site.phoneIntl}`,
       email: site.email,
       areaServed: areaServida.map((n) => ({ "@type": "AdministrativeArea", name: n })),
-      parentOrganization: { "@type": "AccountingService", name: "Fiscalyx", url: site.url },
+      parentOrganization: { "@id": `${site.url}/#organizacion` },
     },
     {
       "@context": "https://schema.org",
@@ -183,6 +183,7 @@ export function PaginaLocal({
                 <p className="carta-precio">
                   <span>desde </span>
                   {prices.cripto[0].tiers[0].price}
+                  <small>IVA incluido</small>
                 </p>
                 <Link className="carta-enlace" href="/criptomonedas/">
                   Ver el servicio

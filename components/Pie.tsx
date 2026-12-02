@@ -132,6 +132,9 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
             <li>
               <Link href="/cookies/">Cookies</Link>
             </li>
+            <li>
+              <Link href="/condiciones/">Condiciones de contratación</Link>
+            </li>
           </ul>
         </div>
 

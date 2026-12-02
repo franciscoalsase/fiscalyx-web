@@ -5,7 +5,7 @@ import { Pie } from "@/components/Pie";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "¿Autónomo o sociedad limitada? Calculadora 2026",
+  title: "Calculadora autónomo o SL: impuestos y cuota en cada caso",
   description:
     "Compara cuánto pagarías de IRPF, Impuesto sobre Sociedades y Seguridad Social como autónomo o con una SL, con las cifras de 2026. Gratis y sin registrarte.",
   alternates: { canonical: "/calculadora-autonomo-o-sociedad/" },
@@ -52,7 +52,7 @@ const script = `(function(){
     var dif=totA-totS, v=document.getElementById("veredicto"), d=document.getElementById("veredicto-detalle");
     if(benef<=0){v.textContent="Escribe tu beneficio anual";d.textContent="";return}
     if(Math.abs(dif)<600){v.textContent="Prácticamente lo mismo";d.textContent="La diferencia es de "+eur(Math.abs(dif))+" al año. Con estos números, el resto de factores pesan más que el impuesto."}
-    else if(dif>0){v.textContent="La sociedad te ahorra "+eur(dif)+" al año";d.textContent=reparte?"Aun repartiendo todo el beneficio como dividendos.":"Siempre que dejes "+eur(enSL)+" dentro de la sociedad. Si lo repartes, cambia el resultado: prueba la otra opción."}
+    else if(dif>0){v.textContent=reparte?"La sociedad te ahorra "+eur(dif)+" al año":"Con la sociedad pagas "+eur(dif)+" menos este año";d.textContent=reparte?"Aun repartiendo todo el beneficio como dividendos.":"Mientras dejes "+eur(enSL)+" dentro de la sociedad. Es un aplazamiento: si un día lo repartes, tributará como dividendo. Prueba la otra opción para verlo."}
     else{v.textContent="Como autónomo pagas "+eur(-dif)+" menos al año";d.textContent="Con este beneficio, el coste de la sociedad y la cuota del autónomo societario pesan más que el ahorro en impuestos."}
   }
   function en(e){if(e.target&&e.target.closest&&e.target.closest("#calc-forma"))calc()}
@@ -77,7 +77,7 @@ export default function CalculadoraForma() {
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "22ch" }}>¿Autónomo o sociedad limitada?</h1>
+              <h1 style={{ maxWidth: "22ch" }}>Calculadora: ¿autónomo o sociedad limitada?</h1>
               <p className="entradilla">
                 Escribe lo que gana tu negocio en un año y el sueldo que te pagarías. Te enseñamos cuánto se va en
                 impuestos y cotizaciones en cada caso, con las cifras de 2026.
@@ -121,10 +121,10 @@ export default function CalculadoraForma() {
 
             <div className="resultado calc-resultado" aria-live="polite">
               <p className="veredicto" id="veredicto">
-                La sociedad te ahorra 4.474 € al año
+                Con la sociedad pagas 4.474 € menos este año
               </p>
               <p className="aclaracion" id="veredicto-detalle" style={{ marginTop: "0.4rem" }}>
-                Siempre que dejes 23.522 € dentro de la sociedad.
+                Mientras dejes 23.522 € dentro de la sociedad. Es un aplazamiento: si un día lo repartes, tributará como dividendo. Prueba la otra opción para verlo.
               </p>
 
               <div className="tabla-scroll">
