@@ -70,9 +70,9 @@ export default function Inicio() {
               </div>
               <p className="portada-condiciones">Pagas mes a mes y te puedes ir cuando quieras.</p>
               <p className="confianza">
-              Francisco Seva, que dirige Fiscalyx, lleva <strong>más de 10 años</strong> con los impuestos de autónomos y empresas. Somos{" "}
-              <strong>colaboradores sociales de la Agencia Tributaria</strong> y de varias haciendas autonómicas,
-              estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
+              Francisco Seva, graduado en Economía y director de Fiscalyx, lleva <strong>10 años</strong> con los impuestos de
+              autónomos y empresas. Somos <strong>colaboradores sociales de la Agencia Tributaria</strong>, presentamos
+              ante las haciendas autonómicas con certificado digital, estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
               cuesta un recargo, <strong>lo pagamos nosotros</strong> (está en nuestras{" "}
               <Link href="/condiciones/">condiciones</Link>).
             </p>
@@ -249,7 +249,7 @@ export default function Inicio() {
                 inviertes, acabas con dos asesores que no se hablan.
               </p>
               <p>
-                Nosotros somos economistas colegiados y hacemos las dos cosas; quien dirige Fiscalyx lleva más de diez años con los impuestos de autónomos y empresas. Cada cliente tiene un asesor asignado,
+                Nosotros somos economistas colegiados y hacemos las dos cosas; quien dirige Fiscalyx lleva diez años con los impuestos de autónomos y empresas. Cada cliente tiene un asesor asignado,
                 de modo que quien te contesta es siempre la misma persona y no tienes que explicar tu caso dos veces.
               </p>
               <p className="firma-carta">{site.owner}</p>

@@ -48,8 +48,8 @@ export default function QuienesSomos() {
               <h1 style={{ maxWidth: "16ch" }}>Una gestoría online con el oficio de un despacho</h1>
               <p className="entradilla">
                 Fiscalyx nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
-                despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados, y quien lo dirige lleva más de diez años de
-                oficio.
+                despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados, y quien lo dirige, graduado en Economía,
+                lleva diez años de oficio.
               </p>
             </div>
             <FichaProfesional />
@@ -110,8 +110,13 @@ export default function QuienesSomos() {
               <div>
                 <dt>La colaboración con Hacienda</dt>
                 <dd>
-                  Somos colaboradores sociales de la Agencia Tributaria y de varias haciendas autonómicas, y autorizados
-                  del Sistema RED de la Seguridad Social. Con tu autorización, presentamos en tu nombre impuestos, altas y
+                  Somos colaboradores sociales de la Agencia Tributaria a través del convenio del {site.colegio}, que
+                  figura en la{" "}
+                  <a href="https://sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/colaboracion-social-presentacion-declaraciones/relacion-entidades-acuerdo/tipo-1-colegios-asociaciones-profesionales-tributaria/colegios-economistas/valencia.html" target="_blank" rel="noopener noreferrer">
+                    lista de convenios de colaboración social de la Agencia Tributaria
+                  </a>
+                  , y autorizados del Sistema RED de la Seguridad Social. Ante las haciendas autonómicas presentamos con
+                  certificado digital. Con tu autorización, presentamos en tu nombre impuestos, altas y
                   cotizaciones sin que tengas que hacer nada.
                 </dd>
               </div>

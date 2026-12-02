@@ -75,12 +75,15 @@ const datosEstructurados = {
     name: site.owner,
     jobTitle: "Economista colegiado",
     url: `${site.url}/quienes-somos/`,
-    hasCredential: {
-      "@type": "EducationalOccupationalCredential",
-      credentialCategory: "Colegiación profesional",
-      name: `Economista colegiado n.º ${site.colegiado}`,
-      recognizedBy: { "@type": "Organization", name: site.colegio },
-    },
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "Colegiación profesional",
+        name: `Economista colegiado n.º ${site.colegiado}`,
+        recognizedBy: { "@type": "Organization", name: site.colegio },
+      },
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "Grado en Economía" },
+    ],
   },
   knowsAbout: [
     "Gestoría para autónomos",

@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export function FichaProfesional() {
   return (
     <div className="ficha">
-      <p className="ficha-rol">Economista colegiado, director de Fiscalyx</p>
+      <p className="ficha-rol">Graduado en Economía y economista colegiado, director de Fiscalyx</p>
       <p className="ficha-nombre">{site.owner}</p>
       <p className="ficha-colegio">
         <mark>N.º {site.colegiado}</mark> del {site.colegio}
@@ -22,7 +22,7 @@ export function FichaProfesional() {
         </li>
         <li>
           <strong>Haciendas autonómicas</strong>
-          <span>Colaborador en varias comunidades</span>
+          <span>Con certificado digital</span>
         </li>
       </ul>
       <p className="ficha-pie">
