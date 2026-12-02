@@ -16,6 +16,7 @@ const autonomo = num(/autonomoMes:\s*(\d+)/);
 const sociedad = num(/sociedadMes:\s*(\d+)/);
 const precios = [...siteTs.matchAll(/price:\s*"([^"]+)"/g)].map((m) => m[1]);
 const colegiado = num(/colegiado:\s*"(\d+)"/);
+const descuento = num(/descuentoCripto:\s*(\d+)/);
 
 const CLAVE = [
   "binance-hacienda",
@@ -64,9 +65,9 @@ const txt = `# Fiscalyx
 
 ## Servicios y precios
 
-- [Gestoría para autónomos](${U}/autonomos/): ${autonomo} € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado y sin permanencia.
+- [Gestoría para autónomos](${U}/autonomos/): ${autonomo} € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado y sin permanencia. Si el primer mes no te convence, no lo pagas.
 - [Gestoría para sociedades](${U}/sociedades/): desde ${sociedad} € al mes + IVA. Contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales incluidos en la cuota.
-- [Criptomonedas](${U}/criptomonedas/): Renta con criptomonedas ${precios[0]} con IVA incluido (hasta 200 operaciones), ${precios[1]} (hasta 2.000), ${precios[2]} con DeFi o NFT; Modelo 721 ${precios[3]}; diagnóstico de regularización ${precios[4]}, descontable.
+- [Criptomonedas](${U}/criptomonedas/): Renta con criptomonedas con IVA incluido: ${precios[0]} (hasta 50 operaciones en 1 o 2 plataformas), ${precios[1]} (hasta 200), ${precios[2]} (hasta 2.000), ${precios[3]} con DeFi o NFT; ${descuento} % de descuento para clientes del plan de autónomos. Modelo 721 ${precios[4]}; diagnóstico de regularización ${precios[5]}, descontable. Atendemos a toda España salvo País Vasco y Navarra; en cripto, también Canarias.
 - [Todos los precios](${U}/precios/) y [condiciones de contratación](${U}/condiciones/)
 
 ## Guías clave

@@ -20,6 +20,7 @@ const datos = {
   autonomo: prices.autonomoMes,
   sociedad: prices.sociedadMes,
   nomina: prices.nominaMes,
+  dto: prices.descuentoCripto,
   cripto: prices.cripto[0].tiers.map((t) => ({ l: t.label, p: t.total, desde: t.price.startsWith("desde") })),
 };
 
@@ -53,7 +54,8 @@ const script = `(function(){
       if(muchas) notas.push("Con más de 100 facturas al trimestre te damos una cuota cerrada antes de empezar.");
     }
     if(cripto){
-      h+=fila("Renta con criptomonedas, "+tier.l.toLowerCase(),(tier.desde?"desde ":"")+eur(tier.p,true)+(periodico?" al año":""),periodico?"":"presu-total");
+      var dto=plan==="autonomo"?D.dto:0, pc=Math.round(tier.p*(100-dto))/100;
+      h+=fila("Renta con criptomonedas, "+tier.l.charAt(0).toLowerCase()+tier.l.slice(1)+(dto?", con un "+dto+" % de descuento":""),(tier.desde?"desde ":"")+eur(pc,true)+(periodico?" al año":""),periodico?"":"presu-total");
       notas.push("La Renta con criptomonedas se paga una vez por ejercicio y su precio ya lleva el IVA.");
     }
     document.getElementById("presu-lineas").innerHTML=h;

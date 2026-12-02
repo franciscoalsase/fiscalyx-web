@@ -189,7 +189,7 @@ export default function Inicio() {
                     </p>
                   </div>
                   <p>
-                    Renta con cripto hasta 200 operaciones, Modelo 721 y regularizaciones.{" "}
+                    Renta con cripto, Modelo 721 y regularizaciones; el precio va por número de operaciones.{" "}
                     <mark>Con el informe que justifica cada operación si Hacienda pregunta.</mark>
                   </p>
                 </li>

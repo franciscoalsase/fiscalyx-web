@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia } from "@/components/Garantia";
+import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
 import { prices, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const preguntas = [
   {
     p: "¿Trabajáis con clientes de cualquier comunidad?",
-    r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí.",
+    r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
   },
   {
     p: "¿Por qué no sois la gestoría más barata?",
@@ -130,6 +130,7 @@ export default function Precios() {
                     <li>Alta en Hacienda y Seguridad Social</li>
                     <li>Asesor asignado, WhatsApp y llamada trimestral</li>
                     <li>Hasta 100 facturas al trimestre</li>
+                    <li>Si el primer mes no te convence, no lo pagas (solo el alta, {prices.altaSiBajaPrimerMes} € + IVA, si ya la hicimos)</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=autonomo">Calcular y empezar como autónomo</Link>
                 </li>
@@ -175,6 +176,7 @@ export default function Precios() {
                       </li>
                     ))}
                     <li>Modelo 721: {prices.cripto[1].tiers[0].price}</li>
+                    <li>Un {prices.descuentoCripto} % menos en la Renta si eres cliente del plan de autónomos</li>
                     <li>Regularización: diagnóstico de {prices.cripto[2].tiers[0].price}, descontable</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=cripto">Calcular y empezar con cripto</Link>
@@ -194,6 +196,7 @@ export default function Precios() {
                 Los requerimientos e inspecciones van aparte, con el precio por escrito antes de empezar.
               </p>
             </div>
+            <GarantiaPrimerMes clase="garantia-destacada" />
             <Garantia clase="garantia-destacada" />
             </div>
           </div>

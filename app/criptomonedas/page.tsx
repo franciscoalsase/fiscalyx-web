@@ -158,7 +158,7 @@ export default function Criptomonedas() {
               ))}
             </div>
             <p style={{ marginTop: "1.25rem", color: "var(--grafito)", fontSize: "1rem" }}>
-              Precios con el IVA incluido. Si además eres cliente de nuestra gestoría de autónomos, te aplicamos un descuento.
+              Precios con el IVA incluido. Si además eres cliente de nuestro plan de autónomos, tu Renta con cripto lleva un {prices.descuentoCripto} % de descuento. Atendemos a residentes de toda España, también de Canarias; solo quedan fuera el País Vasco y Navarra, que tienen su propio IRPF.
             </p>
           </div>
         </section>

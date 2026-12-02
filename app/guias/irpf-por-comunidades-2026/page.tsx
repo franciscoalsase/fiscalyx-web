@@ -80,7 +80,8 @@ export default function IrpfComunidades() {
       </div>
       <p>
         Ordenadas por tipo máximo. Quedan fuera el País Vasco y Navarra, que tienen su propio IRPF foral, y Canarias, Ceuta
-        y Melilla, con un sistema de impuestos indirectos distinto; con ellas no trabajamos.
+        y Melilla, donde no llevamos la gestoría porque tienen otro sistema de impuestos indirectos. En Canarias sí
+        hacemos la Renta con criptomonedas: su IRPF es el común.
       </p>
 
       <h2>Qué comunidad te toca</h2>

@@ -12,11 +12,11 @@ const script = `(function(){
   var set=function(id,t){var e=document.getElementById(id);if(e)e.textContent=t};
   function calc(){
     var f=document.getElementById("presupuesto-cripto"); if(!f) return;
-    var ops=(f.querySelector("input[name=ops]:checked")||{}).value||"200";
+    var ops=(f.querySelector("input[name=ops]:checked")||{}).value||"50";
     var staking=f.elements.staking.checked, avanzado=f.elements.defi.checked||f.elements.nft.checked||f.elements.futuros.checked;
-    var nivel=ops==="200"?0:ops==="2000"?1:2;
-    if(staking&&nivel<1)nivel=1;
-    if(avanzado)nivel=2;
+    var nivel=ops==="50"?0:ops==="200"?1:ops==="2000"?2:3;
+    if(staking&&nivel<2)nivel=2;
+    if(avanzado)nivel=3;
     var t=T[nivel];
     set("pc-precio",t.p); set("pc-plan","Renta con criptomonedas. Tu tramo: "+t.l);
     var extras=[];
@@ -41,7 +41,10 @@ export function PresupuestoCripto() {
           <p className="ayuda-campo">Compras, ventas, permutas y recompensas, sumando todos los exchanges y monederos.</p>
           <div className="opciones">
             <label className="opcion">
-              <input type="radio" name="ops" value="200" defaultChecked /> Hasta 200
+              <input type="radio" name="ops" value="50" defaultChecked /> Hasta 50, en 1 o 2 plataformas
+            </label>
+            <label className="opcion">
+              <input type="radio" name="ops" value="200" /> De 50 a 200
             </label>
             <label className="opcion">
               <input type="radio" name="ops" value="2000" /> De 200 a 2.000
@@ -97,7 +100,8 @@ export function PresupuestoCripto() {
         </p>
         <p className="aclaracion">
           IVA incluido. Incluye el informe de trazabilidad, el cálculo de ganancias y pérdidas con FIFO, la presentación de la
-          Renta y el archivo para justificarlo ante Hacienda.
+          Renta y el archivo para justificarlo ante Hacienda. Si eres cliente de nuestro plan de autónomos, un{" "}
+          {prices.descuentoCripto} % menos.
         </p>
         <div id="pc-extras-bloque" hidden>
           <p className="etiqueta" style={{ marginTop: "1.25rem" }}>

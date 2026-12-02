@@ -97,7 +97,7 @@ export function MapaIrpf({ actual, compacto = false }: { actual?: string; compac
         {!compacto && (
           <p>
             Tipo marginal máximo del IRPF en 2026, sumando la escala estatal y la autonómica. Canarias, Ceuta y Melilla no
-            aparecen: tienen otro sistema de impuestos indirectos y no trabajamos con ellas. Fuente: Ministerio de
+            aparecen: tienen otro sistema de impuestos indirectos y no llevamos allí la gestoría. Fuente: Ministerio de
             Hacienda, Tributación Autonómica 2026.
           </p>
         )}

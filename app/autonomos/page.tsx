@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia } from "@/components/Garantia";
+import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
 import { ProximoPlazo } from "@/components/ProximoPlazo";
@@ -57,7 +57,7 @@ const preguntas = [
   },
   {
     p: "¿Tengo que estar en Alicante o en Murcia?",
-    r: "No. Todo se hace en remoto, por WhatsApp, teléfono, correo y videollamada, y atendemos a toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Para presentar en tu nombre basta con que nos autorices ante Hacienda y la Seguridad Social, y te guiamos para hacerlo.",
+    r: "No. Todo se hace en remoto, por WhatsApp, teléfono, correo y videollamada, y atendemos a toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos (en Canarias sí hacemos la Renta con criptomonedas). Para presentar en tu nombre basta con que nos autorices ante Hacienda y la Seguridad Social, y te guiamos para hacerlo.",
   },
   {
     p: "Me he retrasado con un trimestre. ¿Qué hago?",
@@ -176,7 +176,7 @@ export default function Autonomos() {
                   Escríbenos por WhatsApp
                 </a>
               </div>
-              <p className="portada-condiciones">La Renta va dentro de la cuota, no hay permanencia y trabajamos con autónomos de toda España.</p>
+              <p className="portada-condiciones">La Renta va dentro de la cuota, no hay permanencia y, si el primer mes no te convence, no lo pagas.</p>
             </div>
             <ProximoPlazo />
           </div>
@@ -395,6 +395,7 @@ export default function Autonomos() {
                 {prices.autonomoMes} €<small>al mes + IVA</small>
               </p>
               <p className="precio-nota">Sin permanencia. Si te vas, te entregamos toda tu documentación.</p>
+              <GarantiaPrimerMes clase="garantia-destacada" />
               <Garantia clase="garantia-destacada" />
               <p style={{ marginTop: "1.5rem" }}>
                 <Link className="boton boton-claro" href="/empezar/?plan=autonomo">

@@ -30,12 +30,17 @@ export const prices = {
   autonomoMes: 49,
   sociedadMes: 129,
   nominaMes: 15,
+  // Descuento en la Renta con criptomonedas para clientes del plan de autónomos, en %.
+  descuentoCripto: 20,
+  // Si se da de baja en el primer mes, no paga la cuota; solo el alta en Hacienda y Seguridad Social si la hicimos.
+  altaSiBajaPrimerMes: 60,
   cripto: [
     {
       name: "Renta con criptomonedas",
       detail:
         "Informe de trazabilidad, cálculo de ganancias y pérdidas, presentación de la Renta y archivo para justificarlo.",
       tiers: [
+        { label: "Hasta 50 operaciones en 1 o 2 plataformas, sin staking ni DeFi", price: "180,29 €", total: 180.29 },
         { label: "Hasta 200 operaciones", price: "301,29 €", total: 301.29 },
         { label: "Hasta 2.000 operaciones", price: "664,29 €", total: 664.29 },
         { label: "Más de 2.000 operaciones, DeFi o NFT", price: "desde 1.149,50 €", total: 1149.5, criterio: "Depende de los protocolos y monederos; te damos el precio cerrado por escrito antes de empezar." },

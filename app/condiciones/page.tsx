@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PaginaTexto } from "@/components/PaginaTexto";
-import { site } from "@/lib/site";
+import { prices, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Condiciones de contratación",
@@ -40,6 +40,12 @@ export default function Condiciones() {
         avisándonos por escrito, y dejamos de cobrarte desde el mes siguiente. Al terminar, te entregamos toda tu
         documentación. Los encargos puntuales, como la Renta con criptomonedas o una regularización, terminan cuando
         entregamos el trabajo presupuestado.
+      </p>
+      <p>
+        Garantía del primer mes en el plan de autónomos: si te das de baja avisándonos por escrito dentro del primer mes,
+        no te cobramos la cuota de ese mes. Si en ese tiempo ya te habíamos dado de alta en Hacienda y en la Seguridad
+        Social, solo te cobramos ese trámite, {prices.altaSiBajaPrimerMes} € + IVA. Los modelos que hayamos presentado por
+        ti quedan presentados.
       </p>
 
       <h2>Qué necesitamos de ti</h2>
