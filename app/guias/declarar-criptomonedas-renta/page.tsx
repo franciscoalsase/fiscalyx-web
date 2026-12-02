@@ -44,7 +44,8 @@ export default function DeclararCriptoRenta() {
         boton: "Calcular mi precio",
       }}
       fuentes={[
-        { nombre: "Agencia Tributaria: Manual práctico de Renta, ganancias y pérdidas patrimoniales", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos.html" },
+        { nombre: "Agencia Tributaria: Manual práctico de Renta 2025, compra y venta de monedas virtuales", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/monedas-virtuales/compra-venta-monedas-virtuales-tributacion-inversor.html" },
+        { nombre: "Agencia Tributaria: ayuda del modelo 100 de 2025, ganancias y pérdidas por transmisión o permuta de monedas virtuales", url: "https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Presentacion/100/7_6_6_2/ganancias_perdidas_monedas_virtuales.html" },
         { nombre: "Ley 35/2006 del IRPF (escala del ahorro, artículos 66 y 76)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
         { nombre: "Ley 35/2006 del IRPF, artículo 33.5, letras f y g: pérdidas que no se computan si recompras (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
         { nombre: "Dirección General de Tributos: consulta V1766-22 sobre staking", url: "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1766-22" },
@@ -158,6 +159,84 @@ export default function DeclararCriptoRenta() {
         tratamiento: son ganancias que no vienen de una venta y van a la base general, donde el tipo puede ser más alto.
         Lo contamos en <Link href="/guias/staking-defi-impuestos/">Staking y DeFi: cómo tributan las recompensas</Link>.
       </p>
+
+      <h2>Dónde va cada cosa en Renta Web</h2>
+      <p>
+        Las ventas y los cambios entre criptomonedas tienen su propio apartado dentro de las ganancias y pérdidas
+        patrimoniales (epígrafe F2): «Ganancias y pérdidas patrimoniales derivadas de la transmisión o permuta de monedas
+        virtuales», casillas 1800 a 1814. Se rellena una entrada por cada moneda distinta, con estos datos:
+      </p>
+      <ul>
+        <li>Qué moneda transmites y a cambio de qué: euros u otra moneda, otra criptomoneda, o bienes y servicios.</li>
+        <li>
+          El valor de transmisión: lo que recibiste en euros o, en un cambio entre criptomonedas, el valor de mercado de
+          lo que recibiste ese día.
+        </li>
+        <li>El valor de adquisición, calculado con FIFO, y las comisiones de compra y de venta.</li>
+      </ul>
+      <p>
+        El staking, los préstamos y las recompensas no van ahí: son rendimientos del capital mobiliario y se declaran en
+        el apartado de «Otros rendimientos del capital mobiliario», también en la base del ahorro. Los airdrops gratuitos
+        van como ganancia patrimonial que no deriva de una transmisión, en la base general.
+      </p>
+      <p>
+        Si Hacienda tiene datos tuyos de alguna plataforma, Renta Web te avisa con un mensaje de monedas virtuales
+        informadas. Que no salga ese aviso no significa que no tengas que declarar.
+      </p>
+
+      <h2>Un caso con cifras, de principio a fin</h2>
+      <p>Ejemplo con datos inventados y sin comisiones. Ana hizo esto en 2026:</p>
+      <div className="tabla-scroll">
+        <table className="tabla tabla-guia">
+          <thead>
+            <tr>
+              <th scope="col">Operación</th>
+              <th scope="col">Transmisión</th>
+              <th scope="col">Adquisición</th>
+              <th scope="col">Resultado</th>
+              <th scope="col">Dónde va</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Marzo: cambia 1 ETH, comprado en 2024 por 2.000 €, por USDC que valen 3.000 €</th>
+              <td>3.000&nbsp;€</td>
+              <td>2.000&nbsp;€</td>
+              <td>+1.000&nbsp;€</td>
+              <td>Monedas virtuales, ETH a cambio de otra moneda virtual</td>
+            </tr>
+            <tr>
+              <th scope="row">Julio: vende esos USDC por 3.000 €</th>
+              <td>3.000&nbsp;€</td>
+              <td>3.000&nbsp;€</td>
+              <td>0&nbsp;€</td>
+              <td>Monedas virtuales, USDC a cambio de euros</td>
+            </tr>
+            <tr>
+              <th scope="row">Todo el año: recompensas de staking por valor de 200 €</th>
+              <td>—</td>
+              <td>—</td>
+              <td>+200&nbsp;€</td>
+              <td>Otros rendimientos del capital mobiliario</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Ana declara 1.200 € en la base del ahorro y paga el 19 %: 228 €, si no tiene otras rentas del ahorro. Fíjate en dos
+        cosas. La ganancia está en el cambio de ETH a USDC, aunque no tocara los euros hasta julio. Y la venta de los USDC
+        se declara aunque dé cero, porque es una transmisión. Los ETH que recibió por staking ya tienen coste: los 200 €
+        que declaró, que usará cuando los venda.
+      </p>
+
+      <h2>Errores que vemos en las Rentas con cripto</h2>
+      <ul>
+        <li>Declarar solo las ventas a euros y olvidar los cambios entre criptomonedas.</li>
+        <li>Meter el staking como ganancia patrimonial, o no meterlo porque «no se ha vendido».</li>
+        <li>Calcular el coste con la media de compra en vez de con FIFO.</li>
+        <li>Usar el informe de una sola plataforma cuando has movido monedas entre varias: el FIFO es por moneda, sumando todas.</li>
+        <li>No declarar las pérdidas, que se pueden compensar este año y en los cuatro siguientes.</li>
+      </ul>
 
       <h2>Si has perdido dinero</h2>
       <p>

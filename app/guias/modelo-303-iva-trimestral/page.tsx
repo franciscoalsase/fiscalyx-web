@@ -26,6 +26,7 @@ export default function Modelo303() {
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: modelo 303, autoliquidación del IVA", url: "https://sede.agenciatributaria.gob.es/Sede/iva.html" },
+        { nombre: "Agencia Tributaria: correspondencia de las casillas del 303 con los libros registro", url: "https://sede.agenciatributaria.gob.es/Sede/iva/pre-303/2020/iva-devengado.html" },
         { nombre: "Ley 37/1992 del IVA, artículos 92 a 114: deducciones", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
       ]}
     >
@@ -76,6 +77,76 @@ export default function Modelo303() {
         Ese IVA nunca fue tuyo: lo cobraste por cuenta de Hacienda. Por eso conviene apartarlo cada vez que te pagan una
         factura, y no gastarlo. Puedes calcular el tuyo con la{" "}
         <Link href="/calculadora-autonomos/">calculadora trimestral</Link>.
+      </p>
+
+      <h2>Las casillas que vas a usar</h2>
+      <p>
+        El 303 tiene más de cien casillas, pero un autónomo con clientes y proveedores en España usa casi siempre las
+        mismas:
+      </p>
+      <div className="tabla-scroll">
+        <table className="tabla tabla-guia">
+          <thead>
+            <tr>
+              <th scope="col">Casillas</th>
+              <th scope="col">Qué va en ellas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">01 a 09</th>
+              <td>Tus ventas en España: base, tipo y cuota, al 4 %, al 10 % y al 21 %. Es el IVA que has cobrado.</td>
+            </tr>
+            <tr>
+              <th scope="row">10 y 11</th>
+              <td>
+                Compras de bienes y servicios a empresas de otros países de la UE. Te autorepercutes el IVA aquí y te lo
+                deduces abajo: no pagas nada, pero tiene que aparecer.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">12 y 13</th>
+              <td>
+                Otras operaciones con inversión del sujeto pasivo, como servicios de empresas de fuera de la UE (publicidad,
+                software).
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">27</th>
+              <td>Total del IVA devengado: la suma de lo anterior.</td>
+            </tr>
+            <tr>
+              <th scope="row">28 a 31</th>
+              <td>
+                El IVA de tus gastos en España: 28 y 29 para los gastos corrientes, 30 y 31 para los bienes de inversión
+                (ordenador, maquinaria, vehículo).
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">45</th>
+              <td>Total a deducir.</td>
+            </tr>
+            <tr>
+              <th scope="row">46</th>
+              <td>Resultado: IVA devengado menos IVA deducible.</td>
+            </tr>
+            <tr>
+              <th scope="row">59 y 60</th>
+              <td>
+                Ventas sin IVA a empresas de la UE (59) y exportaciones fuera de la UE (60). Solo informativas, pero
+                Hacienda las cruza con otros países.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">71</th>
+              <td>Lo que pagas, compensas o pides que te devuelvan.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Si un trimestre te sale a compensar, el saldo se arrastra a los siguientes en las casillas de cuotas a compensar de
+        periodos anteriores. Hay que ir restándolo; si se olvida, se pierde de vista y acabas pagando de más.
       </p>
 
       <h2>Qué IVA te puedes deducir</h2>
@@ -161,6 +232,12 @@ export default function Modelo303() {
         <li>Olvidar las facturas de proveedores extranjeros, como la publicidad en redes o el software.</li>
         <li>Facturar sin IVA a un cliente de otro país sin cumplir los requisitos.</li>
         <li>Dejar de presentarlo un trimestre sin actividad.</li>
+        <li>
+          Comprar a un proveedor de otro país de la UE sin estar dado de alta en el registro de operadores
+          intracomunitarios (ROI): te cobrará el IVA de su país y no podrás deducirlo en el 303.
+        </li>
+        <li>No llevar al 303 el IVA de las facturas de Google, Meta o similares, que llegan sin IVA español.</li>
+        <li>Olvidar restar el saldo a compensar de trimestres anteriores.</li>
       </ul>
       <p>
         Si tienes clientes fuera de España, lee también <Link href="/guias/facturar-clientes-extranjeros/">cómo
