@@ -84,7 +84,7 @@ export default function Criptomonedas() {
         <section className="portada portada-cripto portada-oscura">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "18ch" }}>Tus criptomonedas, declaradas operación por operación</h1>
+              <h1 style={{ maxWidth: "18ch" }}>Tus criptomonedas, declaradas <span className="trazo">operación por operación</span></h1>
               <p className="entradilla">
                 Calculamos tus ganancias y pérdidas, presentamos tu Renta y el Modelo 721 y te entregamos el archivo
                 para justificarlo si Hacienda pregunta. El precio, antes de empezar y por escrito.

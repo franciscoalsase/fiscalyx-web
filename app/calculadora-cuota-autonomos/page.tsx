@@ -65,7 +65,7 @@ export default function CalculadoraCuota() {
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>¿Cuánto pagarás de cuota de autónomos?</h1>
+              <h1 style={{ maxWidth: "20ch" }}>¿Cuánto pagarás de <span className="trazo">cuota de autónomos</span>?</h1>
               <p className="entradilla">
                 Escribe lo que facturas y lo que gastas en un año. Te decimos en qué tramo estás y cuál es tu cuota mínima
                 con la tabla vigente, la de 2026.

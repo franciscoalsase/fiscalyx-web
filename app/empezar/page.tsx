@@ -92,7 +92,7 @@ export default function Empezar() {
         <section className="portada portada-corta">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "18ch" }}>Calcula tu cuota y empieza</h1>
+              <h1 style={{ maxWidth: "18ch" }}>Calcula tu cuota <span className="trazo">y empieza</span></h1>
               <p className="entradilla">
                 Contesta tres preguntas y verás al momento lo que pagarías, al mes y al año. Si te encaja, nos dejas
                 tus datos y te llamamos en 24 horas laborables. No pagas nada hasta que aceptes.

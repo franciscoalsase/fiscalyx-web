@@ -110,7 +110,7 @@ export default function CalculadoraCripto() {
       <main id="contenido">
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ display: "block" }}>
-            <h1 style={{ maxWidth: "20ch" }}>Calcula tus impuestos de criptomonedas con FIFO</h1>
+            <h1 style={{ maxWidth: "20ch" }}>Calcula tus impuestos de criptomonedas <span className="trazo">con FIFO</span></h1>
             <p className="entradilla">
               Apunta tus compras y ventas en euros. Te calculamos la ganancia o la pérdida de cada venta como lo hace
               Hacienda: lo primero que compraste es lo primero que vendes. Todo se queda en tu navegador.

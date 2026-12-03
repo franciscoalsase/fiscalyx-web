@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia } from "@/components/Garantia";
+import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
+import { Ticket } from "@/components/Ticket";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
 import { FichaProfesional } from "@/components/FichaProfesional";
@@ -50,7 +51,7 @@ export default function Inicio() {
         <section className="portada portada-inicio">
           <div className="contenedor">
             <div className="portada-texto">
-              <h1>Tu gestoría online, llevada por economistas colegiados</h1>
+              <h1>Tu gestoría online: sabrás lo que pagas <span className="trazo">antes</span> de que llegue el trimestre</h1>
               <p className="entradilla">
                 Llevamos los impuestos y la contabilidad de autónomos y sociedades de toda España. Te decimos cuánto vas a
                 pagar antes de cada trimestre y presentamos con tu visto bueno. Para autónomos, {prices.autonomoMes} € al mes
@@ -76,6 +77,35 @@ export default function Inicio() {
               cuesta un recargo, <strong>lo pagamos nosotros</strong> (está en nuestras{" "}
               <Link href="/condiciones/">condiciones</Link>).
             </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="franja-puntos" aria-label="Lo que incluye trabajar con nosotros">
+          <div className="contenedor puntos-fuertes">
+            <div>
+              <h3>
+                <span className="trazo">La Renta</span>, dentro
+              </h3>
+              <p>Va en la cuota del autónomo. No te la cobramos aparte en mayo.</p>
+            </div>
+            <div>
+              <h3>
+                Un asesor, <span className="trazo">siempre el mismo</span>
+              </h3>
+              <p>Economistas colegiados. Te contesta en 24 horas laborables.</p>
+            </div>
+            <div>
+              <h3>
+                El primer mes, <span className="trazo">a prueba</span>
+              </h3>
+              <p>Si no te convence, no lo pagas. Y te vas cuando quieras.</p>
+            </div>
+            <div>
+              <h3>
+                ¿Inviertes en <span className="trazo">cripto</span>?
+              </h3>
+              <p>Tu Renta con cripto la hace el mismo asesor, con un {prices.descuentoCripto}&nbsp;% menos.</p>
             </div>
           </div>
         </section>
@@ -133,7 +163,23 @@ export default function Inicio() {
           </div>
         </section>
 
-        <section className="seccion" aria-labelledby="lineas-titulo">
+        <section className="seccion" aria-labelledby="ticket-titulo">
+          <div className="contenedor ticket-bloque">
+            <div>
+              <h2 id="ticket-titulo">
+                Un precio. <span className="trazo">Todo dentro.</span>
+              </h2>
+              <p className="trimestre-intro">
+                Trimestres, resúmenes del año y tu Renta, por una cuota fija de {prices.autonomoMes} € al mes + IVA. Sin
+                «esto va aparte» en mayo y sin permanencia.
+              </p>
+              <GarantiaPrimerMes />
+            </div>
+            <Ticket />
+          </div>
+        </section>
+
+        <section className="seccion seccion-banda" aria-labelledby="lineas-titulo">
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="lineas-titulo">Servicios y precios</h2>
@@ -261,7 +307,22 @@ export default function Inicio() {
           </div>
         </section>
 
-        <section className="seccion" aria-labelledby="preguntas-titulo">
+        <section className="seccion" aria-labelledby="no-pasara-titulo">
+          <div className="contenedor no-pasara">
+            <h2 id="no-pasara-titulo">Lo que no te va a pasar con nosotros</h2>
+            <ul>
+              <li>Enterarte de lo que pagas el mismo día del cargo.</li>
+              <li>Explicar tu caso a una persona distinta cada vez.</li>
+              <li>Una factura extra por la Renta o por un modelo «que no entraba».</li>
+              <li>
+                Un recargo por un error nuestro: si pasa, lo pagamos nosotros. Está en nuestras{" "}
+                <Link href="/condiciones/">condiciones</Link>.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section className="seccion seccion-banda" aria-labelledby="preguntas-titulo">
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="preguntas-titulo">Preguntas antes de empezar</h2>

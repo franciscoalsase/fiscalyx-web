@@ -91,7 +91,7 @@ export default function CambiarDeGestoria() {
         <section className="portada portada-corta">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>Cambiar de gestoría, sin dejar nada a medias</h1>
+              <h1 style={{ maxWidth: "20ch" }}>Cambiar de gestoría, <span className="trazo">sin dejar nada a medias</span></h1>
               <p className="entradilla">
                 Si tu gestoría no contesta, te avisa tarde o no entiende tu negocio, cambiarse es más sencillo de lo que
                 parece. Tú nos autorizas; del resto nos encargamos nosotros, también de pedir tu documentación.

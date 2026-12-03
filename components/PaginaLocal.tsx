@@ -9,6 +9,19 @@ type Pregunta = { p: string; r: string };
 
 // Plantilla de las páginas locales. Cada página aporta su propio contenido: zona, particularidades
 // fiscales de su comunidad, municipios y preguntas. Nada de copias con el nombre de la ciudad cambiado.
+// Subraya el lugar en el titular: «Gestoría en <Torrevieja> para…».
+function conTrazo(titulo: string) {
+  const m = /^(.*?\ben (?:la |el )?)(.+?)((?:,| para | de la ).*)?$/.exec(titulo);
+  if (!m) return titulo;
+  return (
+    <>
+      {m[1]}
+      <span className="trazo">{m[2]}</span>
+      {m[3] ?? ""}
+    </>
+  );
+}
+
 export function PaginaLocal({
   zona,
   titulo,
@@ -67,7 +80,7 @@ export function PaginaLocal({
         <section className="portada portada-corta">
           <div className="contenedor portada-local">
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>{titulo}</h1>
+              <h1 style={{ maxWidth: "20ch" }}>{conTrazo(titulo)}</h1>
               <p className="entradilla">{entradilla}</p>
               <div className="acciones">
                 <a className="boton boton-principal" href="/empezar/">

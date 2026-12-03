@@ -54,7 +54,7 @@ export default function ConstituirSociedad() {
         <section className="portada portada-corta">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "19ch" }}>Crea tu sociedad limitada sin perderte en trámites</h1>
+              <h1 style={{ maxWidth: "19ch" }}>Crea tu sociedad limitada <span className="trazo">sin perderte</span> en trámites</h1>
               <p className="entradilla">
                 Desde comprobar si te conviene hasta el NIF definitivo y las altas. Nos ocupamos de todo con un
                 precio por escrito, y seguimos contigo después si quieres.

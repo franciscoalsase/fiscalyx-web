@@ -77,7 +77,7 @@ export default function CalculadoraForma() {
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "22ch" }}>Calculadora: ¿autónomo o sociedad limitada?</h1>
+              <h1 style={{ maxWidth: "22ch" }}>Calculadora: ¿autónomo o <span className="trazo">sociedad limitada</span>?</h1>
               <p className="entradilla">
                 Escribe lo que gana tu negocio en un año y el sueldo que te pagarías. Te enseñamos cuánto se va en
                 impuestos y cotizaciones en cada caso, con las cifras de 2026.

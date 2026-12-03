@@ -158,7 +158,7 @@ export default function Autonomos() {
         <section className="portada portada-oscura">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "16ch" }}>Tus impuestos de autónomo, presentados y explicados</h1>
+              <h1 style={{ maxWidth: "16ch" }}>Tus impuestos de autónomo, presentados y <span className="trazo">explicados</span></h1>
               <p className="entradilla">
                 Trimestrales, resúmenes anuales y tu declaración de la Renta por {prices.autonomoMes} € al mes. Con un
                 economista colegiado que conoce tu actividad y te dice cuánto vas a pagar antes de pagarlo.

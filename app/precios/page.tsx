@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
+import { Ticket } from "@/components/Ticket";
 import { prices, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -76,7 +77,7 @@ export default function Precios() {
         <section className="portada portada-corta">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, por escrito y sin permanencia</h1>
+              <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, <span className="trazo">por escrito</span> y sin permanencia</h1>
               <p className="entradilla">
                 Cuota fija mensual para autónomos y sociedades, y un precio por caso para criptomonedas, que te damos antes de empezar. Las cuotas de autónomos y sociedades, sin IVA; las de criptomonedas, con el IVA incluido.
               </p>
@@ -199,6 +200,21 @@ export default function Precios() {
             <GarantiaPrimerMes clase="garantia-destacada" />
             <Garantia clase="garantia-destacada" />
             </div>
+          </div>
+        </section>
+
+        <section className="seccion" aria-labelledby="ticket-precios">
+          <div className="contenedor ticket-bloque">
+            <div>
+              <h2 id="ticket-precios">
+                Lo que entra en los {prices.autonomoMes} €, <span className="trazo">en un ticket</span>
+              </h2>
+              <p className="trimestre-intro">
+                Para que compares con otras gestorías: todos los modelos del año y tu Renta van dentro de la cuota del
+                autónomo. Lo único aparte son las nóminas, si tienes trabajadores, y los requerimientos e inspecciones.
+              </p>
+            </div>
+            <Ticket />
           </div>
         </section>
 

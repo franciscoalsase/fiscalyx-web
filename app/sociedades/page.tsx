@@ -98,7 +98,7 @@ export default function Sociedades() {
         <section className="portada portada-cripto portada-oscura">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "17ch" }}>La gestoría de tu sociedad, con un economista que la conoce</h1>
+              <h1 style={{ maxWidth: "17ch" }}>La gestoría de tu sociedad, con un economista <span className="trazo">que la conoce</span></h1>
               <p className="entradilla">
                 Contabilidad, impuestos, Impuesto sobre Sociedades y cuentas anuales de tu SL, desde{" "}
                 {prices.sociedadMes} € al mes. Todo incluido en la cuota y siempre con el mismo asesor.

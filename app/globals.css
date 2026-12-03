@@ -3845,7 +3845,7 @@ td.comparar-nos {
 @media (prefers-reduced-motion: reduce) { .relacionadas-tarjetas li { transition: none; } }
 
 /* ---------- Plan 10: cifras alineadas y objetivos táctiles ---------- */
-table, .precio, .cifra, .documento, .respuesta-corta, .calc-resultado, .resultado { font-variant-numeric: tabular-nums; }
+td, .cifra, .calc-resultado, .resultado { font-variant-numeric: tabular-nums; }
 .pie li a { display: inline-block; padding-block: 3px; }
 .visualmente-oculto { clip-path: inset(50%); }
 caption.visualmente-oculto { position: absolute; }
@@ -3859,4 +3859,109 @@ caption.visualmente-oculto { position: absolute; }
 }
 @media (max-width: 720px) {
   .barra-movil .boton { padding-inline: 0.5rem; font-size: 0.95rem; white-space: nowrap; min-height: 44px; }
+}
+
+/* =====================================================================
+   Versión 2 (diciembre de 2026): «El subrayador».
+   Más carácter sin perder la seriedad: titulares más rotundos, el amarillo
+   de subrayador como hilo de toda la web, botones en tinta y documentos de
+   ejemplo como papeles reales, con notas a mano al margen.
+   ===================================================================== */
+:root { --papel: #fbfaf6; --tinta-oscura: #0f1a2b; --mano: var(--fuente-mano), "Comic Sans MS", cursive; }
+
+h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.03; font-size: clamp(2.4rem, 5.2vw, 4.1rem); }
+h2 { font-weight: 800; letter-spacing: -0.028em; line-height: 1.08; }
+h3 { font-weight: 700; }
+
+/* El trazo de subrayador: para la frase que importa de un titular o una cifra. */
+.trazo {
+  background: linear-gradient(transparent 54%, var(--subrayador) 54%, var(--subrayador) 92%, transparent 92%);
+  padding: 0 0.08em;
+  margin: 0 -0.04em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  color: inherit;
+}
+@media (forced-colors: active) { .trazo { background: none; text-decoration: underline; } }
+
+/* Logotipo: «fiscal» en tinta y «yx» subrayado. */
+.logo-texto { padding: 0; }
+.logo-yx { position: relative; z-index: 0; display: inline-block; }
+.logo .logo-yx .logo-trazo { left: -0.12em; width: calc(100% + 0.24em); bottom: 0.02em; height: 0.6em; }
+
+/* Botones principales en tinta; el verde queda para enlaces y confirmaciones. */
+.boton-principal { background: var(--tinta); color: #fff; }
+.boton-principal:hover { background: var(--tinta-oscura); color: #fff; }
+.boton { border-radius: var(--radio); }
+
+/* Documentos de ejemplo: papel real, ligeramente torcido sobre la mesa. */
+@media (min-width: 861px) {
+  .portada .documento, .seccion .documento { transform: rotate(-1deg); }
+  .seccion .documento:nth-of-type(even) { transform: rotate(0.8deg); }
+}
+.documento { border-radius: 2px; box-shadow: 0 1px 0 var(--linea), 0 22px 44px -26px rgba(27, 42, 65, 0.42); }
+.nota-mano {
+  font-family: var(--mano);
+  font-size: 1.3rem;
+  line-height: 1.2;
+  color: var(--verde);
+  transform: rotate(-2.5deg);
+  display: block;
+  text-align: right;
+  margin-top: 0.9rem;
+}
+
+/* Puntos fuertes con la frase clave subrayada. */
+.puntos-fuertes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
+.puntos-fuertes h3 { font-size: 1.2rem; margin-bottom: 0.45rem; }
+.puntos-fuertes p { color: var(--grafito); font-size: 1.02rem; line-height: 1.5; }
+@media (max-width: 900px) { .puntos-fuertes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .puntos-fuertes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Lo que no te va a pasar. */
+.no-pasara { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.no-pasara ul { list-style: none; margin: 0; padding: 0; font-size: 1.15rem; }
+.no-pasara li { padding: 0.9rem 0; border-bottom: 1px solid var(--linea); }
+.no-pasara li:last-child { border-bottom: 0; }
+@media (max-width: 860px) { .no-pasara { grid-template-columns: minmax(0, 1fr); } }
+
+/* El ticket: todo lo que entra en la cuota. */
+.ticket-bloque { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.ticket {
+  margin: 0;
+  justify-self: center;
+  width: min(100%, 24rem);
+  background: #fff;
+  color: var(--tinta);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  padding: 1.6rem 1.6rem 1.2rem;
+  box-shadow: 0 24px 48px -28px rgba(27, 42, 65, 0.45);
+  position: relative;
+}
+@media (min-width: 861px) { .ticket { transform: rotate(1.2deg); } }
+.ticket::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -10px; height: 10px;
+  background: radial-gradient(circle at 8px 0, transparent 7px, #fff 8px) repeat-x;
+  background-size: 16px 10px;
+}
+.ticket-titulo { text-align: center; font-weight: 700; letter-spacing: 0.04em; }
+.ticket-sub { text-align: center; color: var(--grafito); margin-bottom: 0.9rem; }
+.ticket table { width: 100%; border-collapse: collapse; border-top: 2px dashed #b9bfca; }
+.ticket th { text-align: left; font-weight: 400; padding: 0.1rem 0; }
+.ticket td { text-align: right; padding: 0.1rem 0; white-space: nowrap; }
+.ticket tbody tr:first-child th, .ticket tbody tr:first-child td { padding-top: 0.7rem; }
+.ticket tfoot th, .ticket tfoot td { border-top: 2px dashed #b9bfca; padding-top: 0.6rem; font-weight: 700; font-size: 1.25rem; }
+.ticket-pie { text-align: center; color: var(--grafito); margin-top: 0.9rem; font-size: 0.85rem; }
+@media (max-width: 860px) { .ticket-bloque { grid-template-columns: minmax(0, 1fr); } }
+.franja-puntos { background: #fff; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding: clamp(2rem, 4vw, 3rem) 0; }
+.portada-inicio h1 { max-width: 19ch; }
+/* Sobre fondo oscuro, el texto subrayado pasa a tinta para que se lea. */
+.portada:not(.portada-clara) .trazo, .seccion-verde .trazo, .seccion-tinta .trazo, .articulo-cta .trazo {
+  color: var(--tinta);
+  background: linear-gradient(transparent 8%, var(--subrayador) 8%, var(--subrayador) 94%, transparent 94%);
+  padding: 0 0.12em;
+  margin: 0 0.02em;
 }

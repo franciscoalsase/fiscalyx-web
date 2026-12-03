@@ -41,6 +41,7 @@ export function AvisoTrimestre() {
       <p className="documento-nota">
         Si nos pasas antes del día 15 la factura de la impresora (290 € más IVA), el 303 baja {eur(290 * 0.21)}.
       </p>
+      <span className="nota-mano" aria-hidden="true">sin sorpresas el día 20</span>
       <figcaption className="nota-ejemplo">
         Así es el aviso que mandamos antes de cada trimestre, con datos ficticios. Lo presentamos con tu visto bueno.
       </figcaption>

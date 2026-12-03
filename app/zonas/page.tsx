@@ -48,7 +48,7 @@ export default function Zonas() {
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "22ch" }}>Dónde trabajamos y qué cambia en tu zona</h1>
+              <h1 style={{ maxWidth: "22ch" }}>Dónde trabajamos y <span className="trazo">qué cambia</span> en tu zona</h1>
               <p className="entradilla">
                 Somos una gestoría online: llevamos autónomos y sociedades de toda España por WhatsApp, correo y
                 videollamada, con la sede en Alicante. Lo que cambia de un sitio a otro son los impuestos autonómicos y

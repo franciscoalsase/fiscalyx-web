@@ -18,10 +18,13 @@ export function Logo() {
   return (
     <span className="logo">
       <span className="logo-texto">
-        Fiscalyx
-        <svg className="logo-trazo" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <path d="M1.2 4.6C18 3.1 41 4.2 63 3.3S92 3.6 99 4.4l-.6 6.3C79 11.6 52 10.2 31 11.1S7 11.4 1.6 10.9Z" fill="#ffe86e" />
-        </svg>
+        fiscal
+        <span className="logo-yx">
+          yx
+          <svg className="logo-trazo" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M1.2 4.6C18 3.1 41 4.2 63 3.3S92 3.6 99 4.4l-.6 6.3C79 11.6 52 10.2 31 11.1S7 11.4 1.6 10.9Z" fill="#ffe86e" />
+          </svg>
+        </span>
       </span>
     </span>
   );

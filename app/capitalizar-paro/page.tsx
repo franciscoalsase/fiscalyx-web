@@ -81,7 +81,7 @@ export default function CapitalizarParo() {
         <section className="portada portada-corta">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "18ch" }}>Capitaliza tu paro y empieza bien desde el primer día</h1>
+              <h1 style={{ maxWidth: "18ch" }}>Capitaliza tu paro y empieza bien <span className="trazo">desde el primer día</span></h1>
               <p className="entradilla">
                 El pago único te adelanta la prestación que te queda para invertirla en tu negocio. Te preparamos la
                 memoria, te decimos en qué orden hacer cada trámite y te damos de alta a tiempo.

@@ -19,6 +19,15 @@ const serif = localFont({
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
+// Letra de mano, solo para las notas al margen de los documentos de ejemplo.
+const mano = localFont({
+  src: "./fuentes/kalam.woff2",
+  weight: "400",
+  variable: "--fuente-mano",
+  display: "swap",
+  fallback: ["Comic Sans MS", "cursive"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   authors: [{ name: site.owner, url: `${site.url}/quienes-somos/` }],
@@ -115,7 +124,7 @@ const analitica = `window.va=window.va||function(){(window.vaq=window.vaq||[]).p
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${sans.variable} ${serif.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`${sans.variable} ${serif.variable} ${mano.variable}`} suppressHydrationWarning>
       <head>
         <script id="efectos" dangerouslySetInnerHTML={{ __html: efectos }} />
         <script id="analitica" dangerouslySetInnerHTML={{ __html: analitica }} />

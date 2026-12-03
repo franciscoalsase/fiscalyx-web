@@ -45,7 +45,7 @@ export default function Calculadora() {
         <section className="portada portada-corta portada-clara">
           <div className="contenedor" style={{ gridTemplateColumns: "1fr" }}>
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>¿Cuánto pagarás este trimestre?</h1>
+              <h1 style={{ maxWidth: "20ch" }}>¿Cuánto pagarás <span className="trazo">este trimestre</span>?</h1>
               <p className="entradilla">
                 Una estimación del IVA (Modelo 303) y del pago a cuenta del IRPF (Modelo 130) para autónomos en
                 estimación directa. Sin registrarte y sin guardar nada de lo que escribas.
