@@ -148,7 +148,7 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
         </div>
 
         <p className="legal">
-          © {new Date().getFullYear()} Fiscalyx. Titular: {site.owner}, economista colegiado n.º {site.colegiado}.
+          © {new Date().getFullYear()} Fiscalyx. Despacho de economista colegiado n.º {site.colegiado}. Titular y datos legales en el <Link href="/aviso-legal/">aviso legal</Link>.
         </p>
       </div>
     </footer>

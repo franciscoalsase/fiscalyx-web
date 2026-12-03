@@ -82,7 +82,7 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
           </button>
         </div>
         <p className="primera-capa">
-          Responsable: {site.owner} (Fiscalyx). Finalidad: contestar a tu consulta. Base: tu solicitud. Puedes pedir acceso,
+          Responsable: el titular de Fiscalyx, identificado en el <a href="/aviso-legal/">aviso legal</a>. Finalidad: contestar a tu consulta. Base: tu solicitud. Puedes pedir acceso,
           supresión y otros derechos en {site.email}. Más información en la{" "}
           <a href="/privacidad/">política de privacidad</a>.
         </p>

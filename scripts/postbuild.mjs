@@ -92,7 +92,9 @@ function fechaYAutor(html, ruta) {
   };
   html = html.replace("</head>", `<script type="application/ld+json">${JSON.stringify(webpage)}</script></head>`);
   if (/Revisado por/.test(html) || /^\/(aviso-legal|privacidad|cookies)\/$/.test(pagina)) return html;
-  const linea = `<div class="contenedor revisado"><p>Revisado por <a rel="author" href="/quienes-somos/">Francisco Seva Soriano</a>, economista colegiado n.º 4174 del Colegio de Economistas de Alicante. Última actualización: <time datetime="${dia}">${legible}</time>.</p></div>`;
+  // En la portada no sale el nombre del titular (decisión de Francisco): solo la colegiación.
+  const quien = pagina === "/" ? `un <a rel="author" href="/quienes-somos/">economista colegiado</a>, n.º 4174` : `<a rel="author" href="/quienes-somos/">Francisco Seva Soriano</a>, economista colegiado n.º 4174`;
+  const linea = `<div class="contenedor revisado"><p>Revisado por ${quien} del Colegio de Economistas de Alicante. Última actualización: <time datetime="${dia}">${legible}</time>.</p></div>`;
   html = html.replace(/<\/main>/, `${linea}</main>`);
   return html;
 }

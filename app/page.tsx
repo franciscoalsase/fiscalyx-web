@@ -70,8 +70,8 @@ export default function Inicio() {
               </div>
               <p className="portada-condiciones">Pagas mes a mes y te puedes ir cuando quieras.</p>
               <p className="confianza">
-              Francisco Seva, graduado en Economía y director de Fiscalyx, lleva <strong>10 años</strong> con los impuestos de
-              autónomos y empresas. Somos <strong>colaboradores sociales de la Agencia Tributaria</strong>, presentamos
+              Quien dirige Fiscalyx, graduado en Economía, lleva <strong>10 años</strong> con los impuestos de autónomos y
+              empresas. Somos <strong>colaboradores sociales de la Agencia Tributaria</strong>, presentamos
               ante las haciendas autonómicas con certificado digital, estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
               cuesta un recargo, <strong>lo pagamos nosotros</strong> (está en nuestras{" "}
               <Link href="/condiciones/">condiciones</Link>).
@@ -240,7 +240,7 @@ export default function Inicio() {
 
         <section className="seccion" aria-labelledby="equipo-titulo">
           <div className="contenedor equipo equipo-ficha">
-            <FichaProfesional />
+            <FichaProfesional conNombre={false} />
             <div className="carta-texto">
               <h2 id="equipo-titulo">Por qué existe Fiscalyx</h2>
               <p>
@@ -252,7 +252,7 @@ export default function Inicio() {
                 Nosotros somos economistas colegiados y hacemos las dos cosas; quien dirige Fiscalyx lleva diez años con los impuestos de autónomos y empresas. Cada cliente tiene un asesor asignado,
                 de modo que quien te contesta es siempre la misma persona y no tienes que explicar tu caso dos veces.
               </p>
-              <p className="firma-carta">{site.owner}</p>
+              <p className="firma-carta">El equipo de Fiscalyx</p>
               <p className="posdata">
                 <span>P. D.</span> Desde enero de 2026 los exchanges de la Unión Europea registran tus operaciones para enviarlas a Hacienda en 2027. Si tienes
                 cripto sin declarar de otros años, <Link href="/criptomonedas/">mira cómo lo regularizamos</Link>.
