@@ -13,6 +13,25 @@ export default function KrakenHacienda() {
   return (
     <Articulo
       slug="kraken-hacienda"
+      resumen="Kraken atiende a Europa desde Irlanda, así que no presenta los modelos 172 y 173 españoles: tus datos llegan a Hacienda por DAC8, los de 2026 en 2027. En la Renta declaras ventas, cambios entre criptomonedas, staking y futuros, y para calcularlo necesitas dos archivos de Kraken: Operaciones y Libro mayor. Si con otras plataformas extranjeras pasas de 50.000 € a 31 de diciembre, presentas además el Modelo 721."
+      preguntas={[
+        {
+          p: "¿Kraken informa a Hacienda?",
+          r: "Sí, desde 2026, a través de la directiva europea DAC8: Kraken comunica tus datos a Irlanda, e Irlanda a la Agencia Tributaria. Los de 2026 llegan, como tarde, el 30 de septiembre de 2027. Antes de 2026 no informaba directamente a Hacienda, pero eso no te eximía de declarar.",
+        },
+        {
+          p: "¿Qué archivo de Kraken necesito para la Renta?",
+          r: "Dos: el de Operaciones (Trades) y el de Libro mayor (Ledgers), en CSV y desde el día en que abriste la cuenta. Con uno solo falta información: el staking y las transferencias están en el libro mayor, y el detalle de cada venta, en las operaciones.",
+        },
+        {
+          p: "¿El staking de Kraken tributa aunque no venda nada?",
+          r: "Sí. Cada recompensa es un rendimiento del capital mobiliario por su valor en euros el día en que la recibes, en la base del ahorro. Ese valor es también su coste cuando más adelante la vendas.",
+        },
+        {
+          p: "¿Tengo que presentar el Modelo 721 por Kraken?",
+          r: "Solo si a 31 de diciembre la suma de lo que tienes en Kraken y en el resto de plataformas extranjeras pasa de 50.000 €. Se presenta del 1 de enero al 31 de marzo y no se paga nada.",
+        },
+      ]}
       titulo="Kraken y Hacienda: qué informa y cómo declararlo"
       entradilla="Kraken da servicio a sus clientes europeos desde Irlanda. Desde 2026 tus operaciones llegan a Hacienda por la vía europea, y declararlas bien empieza por descargar los dos archivos correctos."
       tema="Criptomonedas"
@@ -91,6 +110,35 @@ export default function KrakenHacienda() {
         </li>
         <li>Descarga los archivos cuando estén listos y guárdalos junto con los de otras plataformas.</li>
       </ol>
+
+      <h2>Un caso con cifras</h2>
+      <p>Ejemplo con datos inventados y sin comisiones. Javier usa Kraken y en 2026 hace esto:</p>
+      <ul>
+        <li>
+          <strong>Cobra staking de DOT</strong> a lo largo del año por un valor total de 300 €, el día en que le llega
+          cada recompensa. Es rendimiento del capital mobiliario.
+        </li>
+        <li>
+          <strong>Vende 1 ETH por 3.200 €</strong>, que compró en 2023 por 1.700 €. Ganancia patrimonial de 1.500 €.
+        </li>
+        <li>
+          <strong>A 31 de diciembre tiene en Kraken 18.000 €</strong> y no usa otras plataformas extranjeras: no presenta
+          el 721.
+        </li>
+      </ul>
+      <p>
+        Declara 1.800 € en la base del ahorro y paga el 19 %: 342 €, si no tiene otras rentas del ahorro. El staking
+        aparece en el libro mayor y la venta en el archivo de operaciones: si solo hubiera descargado uno, le faltaría la
+        mitad.
+      </p>
+
+      <h2>Errores que vemos con Kraken</h2>
+      <ul>
+        <li>Descargar solo el archivo de operaciones y olvidar el staking, que está en el libro mayor.</li>
+        <li>Exportar solo el año de la Renta: el FIFO necesita las compras desde que abriste la cuenta.</li>
+        <li>Contar como venta una transferencia entre tus cuentas o a tu wallet, que no tributa.</li>
+        <li>Tomar los importes en dólares sin pasarlos a euros con el cambio de cada día.</li>
+      </ul>
 
       <h2>¿Tienes que presentar el Modelo 721?</h2>
       <p>

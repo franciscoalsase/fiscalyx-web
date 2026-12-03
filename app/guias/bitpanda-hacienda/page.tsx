@@ -13,6 +13,21 @@ export default function BitpandaHacienda() {
   return (
     <Articulo
       slug="bitpanda-hacienda"
+      resumen="Bitpanda está autorizada en Austria, así que tus datos llegan a Hacienda por la directiva europea DAC8, los de 2026 en 2027. En la Renta, las criptomonedas van al apartado de monedas virtuales, y las acciones, los ETF y los metales, a otros apartados con sus propias reglas. Si con otras plataformas extranjeras pasas de 50.000 € en criptomonedas a 31 de diciembre, presentas el Modelo 721."
+      preguntas={[
+        {
+          p: "¿Bitpanda informa a Hacienda?",
+          r: "Sí, desde 2026, por la directiva DAC8: Bitpanda comunica tus datos a Austria y Austria a la Agencia Tributaria. Los de 2026 llegan, como tarde, el 30 de septiembre de 2027.",
+        },
+        {
+          p: "¿Cómo declaro un plan de ahorro de Bitpanda?",
+          r: "Cada compra periódica es una compra distinta con su propio precio. Cuando vendes, el método FIFO toma primero las más antiguas, así que hace falta el historial completo desde la primera compra, no solo el del año.",
+        },
+        {
+          p: "¿Las acciones y los metales de Bitpanda se declaran como cripto?",
+          r: "No. Las criptomonedas van en el apartado de monedas virtuales. Las acciones, los ETF y los metales van en otros apartados de ganancias y pérdidas patrimoniales, con sus propias reglas, y los dividendos como rendimientos del capital mobiliario. Conviene mirar en el documento de Bitpanda qué tipo de producto compraste exactamente.",
+        },
+      ]}
       titulo="Bitpanda y Hacienda: qué informa y cómo declararlo"
       entradilla="Bitpanda es austriaca y, además de criptomonedas, vende acciones, ETF y metales. Eso la hace cómoda para invertir y algo más enrevesada para declarar: cada producto va por su lado en la Renta."
       tema="Criptomonedas"

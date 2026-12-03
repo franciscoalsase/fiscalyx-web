@@ -13,6 +13,21 @@ export default function Bit2meHacienda() {
   return (
     <Articulo
       slug="bit2me-hacienda"
+      resumen="Bit2Me es española y cada año informa a Hacienda: en el modelo 172, tu saldo a 31 de diciembre, y en el 173, tus operaciones del año. Hacienda ya tiene esos datos, pero no tu ganancia: la calculas tú con el método FIFO y la declaras en la Renta. Lo que tienes en Bit2Me no cuenta para el Modelo 721."
+      preguntas={[
+        {
+          p: "¿Bit2Me informa a Hacienda?",
+          r: "Sí. Como plataforma española, presenta cada año el modelo 172 con el saldo de cada cliente a 31 de diciembre y el modelo 173 con sus operaciones. Hacienda tiene esos datos antes de que hagas la Renta.",
+        },
+        {
+          p: "Si Hacienda ya tiene mis datos de Bit2Me, ¿la Renta sale hecha?",
+          r: "No. El modelo 173 informa de cada operación y de su valor, pero no de cuánto te costó lo que vendiste. La ganancia o la pérdida la calculas tú con el método FIFO y la declaras en el apartado de monedas virtuales.",
+        },
+        {
+          p: "¿Tengo que presentar el Modelo 721 por lo que tengo en Bit2Me?",
+          r: "No. El 721 es para criptomonedas custodiadas en el extranjero, y lo que tienes en Bit2Me ya lo informa la plataforma en el 172. Solo cuentan para el límite de 50.000 € las plataformas extranjeras.",
+        },
+      ]}
       titulo="Bit2Me y Hacienda: qué informa y cómo declararlo"
       entradilla="Bit2Me es una plataforma española, y eso cambia las cosas: cada año envía a la Agencia Tributaria tus saldos y tus operaciones. Hacienda ya tiene los datos; lo que falta es que tu declaración cuadre con ellos."
       tema="Criptomonedas"
