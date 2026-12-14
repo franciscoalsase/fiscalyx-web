@@ -33,7 +33,7 @@ export default function Modelo721() {
       ]}
     >
       <h2>Lo esencial</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <tbody>
             <tr>
@@ -173,7 +173,7 @@ export default function Modelo721() {
       </ul>
 
       <h2>Sanciones</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

@@ -47,7 +47,7 @@ export default function AyudasAutonomos() {
       ]}
     >
       <h2>Las ayudas, de un vistazo</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

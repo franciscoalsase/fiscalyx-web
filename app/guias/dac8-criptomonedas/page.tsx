@@ -72,7 +72,7 @@ export default function Dac8() {
       </p>
 
       <h2>El calendario</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <tbody>
             <tr>

@@ -47,7 +47,7 @@ export default function PermutasFifo() {
       </p>
 
       <h2>Un ejemplo</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

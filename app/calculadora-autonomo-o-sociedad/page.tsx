@@ -127,7 +127,7 @@ export default function CalculadoraForma() {
                 Mientras dejes 23.522 € dentro de la sociedad. Es un aplazamiento: si un día lo repartes, tributará como dividendo. Prueba la otra opción para verlo.
               </p>
 
-              <div className="tabla-scroll">
+              <div className="tabla-scroll" tabIndex={0}>
                 <table className="tabla desglose comparativa">
                   <thead>
                     <tr>

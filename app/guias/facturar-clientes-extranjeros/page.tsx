@@ -37,7 +37,7 @@ export default function FacturarExtranjeros() {
       ]}
     >
       <h2>El cuadro rápido, para servicios</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

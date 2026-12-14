@@ -52,7 +52,7 @@ export default function IrpfComunidades() {
       <h2>La escala de cada comunidad</h2>
       <p>Pasa el ratón o toca una comunidad para ver su tipo máximo y entrar en su página.</p>
       <MapaIrpf />
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

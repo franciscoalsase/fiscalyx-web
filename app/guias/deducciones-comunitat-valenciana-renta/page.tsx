@@ -62,7 +62,7 @@ export default function DeduccionesValencianas() {
       </p>
 
       <h2>Las más habituales, con sus importes</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

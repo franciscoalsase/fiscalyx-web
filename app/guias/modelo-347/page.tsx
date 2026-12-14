@@ -59,7 +59,7 @@ export default function Modelo347() {
       </p>
 
       <h2>Qué se declara y qué no</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

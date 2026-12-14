@@ -62,7 +62,7 @@ export default function ImpuestosVenderBitcoin() {
         La ganancia va a la base del ahorro, que en 2026 tributa por tramos, igual que el resto del IRPF: cada tramo de
         ganancia paga su porcentaje, no toda la ganancia al más alto.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -86,7 +86,7 @@ export default function ImpuestosVenderBitcoin() {
         Lo que pagarías por la ganancia de vender, suponiendo que en el año no tienes otras ganancias, intereses ni
         dividendos que se sumen:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

@@ -64,7 +64,7 @@ export default function Calendario2027() {
       </p>
 
       <h2>Todos los plazos de 2027 para autónomos</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -94,7 +94,7 @@ export default function Calendario2027() {
         La sociedad presenta el IVA y las retenciones en los mismos plazos que un autónomo, pero no el modelo 130. A
         cambio, tiene sus propias fechas:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

@@ -55,7 +55,7 @@ export default function RegularizarCripto() {
         Si corriges antes de que Hacienda te requiera, no hay sanción. Pagas el impuesto que faltó más un recargo que
         depende del retraso:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -125,7 +125,7 @@ export default function RegularizarCripto() {
         Ejemplo con datos inventados. Pedro ganó 5.000 € vendiendo criptomonedas en 2023 y no lo declaró. El plazo de
         aquella Renta terminó el 1 de julio de 2024. Decide corregirlo en enero de 2027, antes de recibir ninguna carta:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

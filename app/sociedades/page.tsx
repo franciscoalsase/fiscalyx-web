@@ -188,7 +188,7 @@ export default function Sociedades() {
                 gestorías pasan una factura aparte. Con nosotros, el cierre del año va dentro de la cuota.
               </p>
             </div>
-            <div className="tabla-scroll">
+            <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla comparar">
                 <thead>
                   <tr>

@@ -74,7 +74,7 @@ export default function DeclararCriptoRenta() {
         La regla de fondo es sencilla: tributa cada vez que una criptomoneda sale de tu patrimonio a cambio de otra cosa,
         y cada vez que recibes una nueva sin haberla comprado. Comprar y mantener no tributa.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -124,7 +124,7 @@ export default function DeclararCriptoRenta() {
         Las ganancias por vender o permutar criptomonedas van a la base del ahorro, junto con los intereses, los
         dividendos y las ganancias de acciones o fondos. Tributan por tramos:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -186,7 +186,7 @@ export default function DeclararCriptoRenta() {
 
       <h2>Un caso con cifras, de principio a fin</h2>
       <p>Ejemplo con datos inventados y sin comisiones. Ana hizo esto en 2026:</p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

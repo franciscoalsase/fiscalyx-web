@@ -42,7 +42,7 @@ export default function Modelo130() {
       </p>
 
       <h2>La retención en tus facturas: 15 % o 7 %</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -94,7 +94,7 @@ export default function Modelo130() {
         Es el 20 % del rendimiento neto acumulado desde el 1 de enero, menos lo que ya pagaste en los 130 anteriores del
         año y las retenciones que te practicaron. Un ejemplo de segundo trimestre:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -147,7 +147,7 @@ export default function Modelo130() {
         Si tus rendimientos netos del año anterior fueron bajos, puedes restar una cantidad fija en cada 130. Se aplica
         también el primer año, porque el año anterior cuentan como cero:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

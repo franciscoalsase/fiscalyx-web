@@ -225,7 +225,7 @@ export default function Precios() {
               <h2 id="detalle-precios">Qué entra en cada cuota, línea a línea</h2>
               <p>Para que compares con cualquier otro presupuesto sin letra pequeña.</p>
             </div>
-            <div className="tabla-scroll">
+            <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla comparar tabla-planes">
                 <thead>
                   <tr>
@@ -284,7 +284,7 @@ export default function Precios() {
               <h2 id="puntuales-precios">Trámites sueltos</h2>
               <p>Si no necesitas una cuota mensual, o además de ella.</p>
             </div>
-            <div className="tabla-scroll">
+            <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla tabla-guia">
                 <thead>
                   <tr>

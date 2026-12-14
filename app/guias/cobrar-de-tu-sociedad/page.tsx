@@ -31,7 +31,7 @@ export default function CobrarSociedad() {
       ]}
     >
       <h2>Las tres formas, de un vistazo</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

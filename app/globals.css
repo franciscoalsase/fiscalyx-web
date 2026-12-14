@@ -4225,3 +4225,11 @@ h3 { font-weight: 700; }
 .wa-fecha { font-weight: 500; }
 .iphone-antena { display: none; }
 .wa-barra, .wa-barra .wa-icono, .wa-mas, .wa-mic { color: #0b141a; }
+
+/* Accesibilidad: títulos de los puntos fuertes como h2 (mismo aspecto), índice de guías con zona de toque de 24 px,
+   foco visible en tablas desplazables y etiquetas de guías relacionadas a 13 px. */
+.puntos-fuertes h2 { font-size: 1.2rem; margin-bottom: 0.45rem; line-height: 1.25; }
+.indice a { display: inline-block; min-height: 24px; padding: 0.1rem 0; }
+.tabla-scroll:focus-visible { outline: 2px solid var(--verde); outline-offset: 3px; }
+.relacionadas-tema { font-size: 0.8125rem; }
+.garantia-destacada strong { margin-bottom: 0.35rem; }

@@ -218,7 +218,7 @@ export default function CalculadoraCripto() {
             <p id="fifo-vacio" className="ayuda-campo" hidden>
               No hay ventas en este ejercicio. Las compras solas no tributan.
             </p>
-            <div className="tabla-scroll" id="fifo-tabla-ventas">
+            <div className="tabla-scroll" id="fifo-tabla-ventas" tabIndex={0}>
               <table className="tabla tabla-guia fifo-ventas">
                 <caption className="visualmente-oculto">Resultado de cada venta</caption>
                 <thead>

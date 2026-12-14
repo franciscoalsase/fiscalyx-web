@@ -216,7 +216,7 @@ export default function Autonomos() {
                 está lo que entra en la nuestra.
               </p>
             </div>
-            <div className="tabla-scroll">
+            <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla comparar">
                 <thead>
                   <tr>
@@ -294,7 +294,7 @@ export default function Autonomos() {
               material y formación. Sus clientes le retienen el 15 %. Es un ejemplo con cifras inventadas, pero así
               es la cuenta que le hacemos:
             </p>
-            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }}>
+            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }} tabIndex={0}>
               <table className="tabla tabla-guia">
                 <caption className="visualmente-oculto">Ejemplo de un trimestre de una autónoma que factura con retención</caption>
                 <tbody>

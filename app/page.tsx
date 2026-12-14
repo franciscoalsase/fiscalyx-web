@@ -118,27 +118,27 @@ export default function Inicio() {
         <section className="franja-puntos" aria-label="Lo que incluye trabajar con nosotros">
           <div className="contenedor puntos-fuertes">
             <div>
-              <h3>
+              <h2>
                 <span className="trazo">La Renta</span>, dentro
-              </h3>
+              </h2>
               <p>Va en la cuota del autónomo. No te la cobramos aparte en mayo.</p>
             </div>
             <div>
-              <h3>
+              <h2>
                 Un asesor, <span className="trazo">siempre el mismo</span>
-              </h3>
+              </h2>
               <p>Economistas colegiados. Te contesta en 24 horas laborables.</p>
             </div>
             <div>
-              <h3>
+              <h2>
                 Una reunión <span className="trazo">al mes</span>
-              </h3>
+              </h2>
               <p>Si la pides, vemos tus números por videollamada. Y te vas cuando quieras.</p>
             </div>
             <div>
-              <h3>
+              <h2>
                 ¿Inviertes en <span className="trazo">cripto</span>?
-              </h3>
+              </h2>
               <p>Tu Renta con cripto la hace el mismo asesor, con un {prices.descuentoCripto}&nbsp;% menos.</p>
             </div>
           </div>

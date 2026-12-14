@@ -88,7 +88,7 @@ export default function CuotaAutonomos2027() {
         contingencias comunes, un 1,30 % de contingencias profesionales, un 0,90 % de cese de actividad, un 0,10 % de
         formación profesional y un 0,90 % del mecanismo de equidad intergeneracional.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

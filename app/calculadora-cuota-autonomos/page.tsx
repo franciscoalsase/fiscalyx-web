@@ -162,7 +162,7 @@ export default function CalculadoraCuota() {
               rendimiento mensual, y según en qué tramo caiga te corresponde una base mínima de cotización. Tu cuota es
               el 31,5&nbsp;% de esa base.
             </p>
-            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }}>
+            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }} tabIndex={0}>
               <table className="tabla">
                 <caption>Tramos de 2026: rendimiento neto mensual, base mínima y cuota mínima</caption>
                 <thead>

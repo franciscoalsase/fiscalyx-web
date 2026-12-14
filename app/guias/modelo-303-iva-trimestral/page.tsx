@@ -43,7 +43,7 @@ export default function Modelo303() {
 
       <h2>Cómo se calcula, con un ejemplo</h2>
       <p>La cuenta es sencilla: el IVA que cobras menos el IVA que pagas.</p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -84,7 +84,7 @@ export default function Modelo303() {
         El 303 tiene más de cien casillas, pero un autónomo con clientes y proveedores en España usa casi siempre las
         mismas:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -170,7 +170,7 @@ export default function Modelo303() {
       </p>
 
       <h2>Plazos de 2027</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

@@ -158,7 +158,7 @@ export default function CalculadoraFactura() {
               la retención se resta. En una factura de 1.000&nbsp;€ a una empresa, con el 21&nbsp;% de IVA y el 15&nbsp;% de
               retención:
             </p>
-            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }}>
+            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }} tabIndex={0}>
               <table className="tabla">
                 <caption>Ejemplo: factura de 1.000 € a una empresa</caption>
                 <tbody>

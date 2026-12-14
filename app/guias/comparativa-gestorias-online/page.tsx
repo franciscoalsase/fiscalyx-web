@@ -83,7 +83,7 @@ export default function ComparativaGestorias() {
         Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las seis, así que tómalo como
         lo que es, una comparativa hecha por un competidor, pero con las fuentes a la vista.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

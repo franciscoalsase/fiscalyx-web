@@ -59,7 +59,7 @@ export default function GastosDeducibles() {
       </ol>
 
       <h2>La lista, con sus límites</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
@@ -118,7 +118,7 @@ export default function GastosDeducibles() {
         Lo que compras para usar varios años no se deduce de golpe: se amortiza, es decir, se reparte el gasto entre los
         años de vida útil. En estimación directa simplificada se usa una tabla con coeficientes máximos fijos:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

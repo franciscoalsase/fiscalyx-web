@@ -124,7 +124,7 @@ export function PaginaLocal({
         <section className="seccion" aria-labelledby="local-fiscal">
           <div className="contenedor texto-estrecho">
             <h2 id="local-fiscal">{fiscalTitulo}</h2>
-            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }}>
+            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }} tabIndex={0}>
               <table className="tabla">
                 <tbody>
                   {fiscalFilas.map(([c, d]) => (

@@ -33,7 +33,7 @@ export default function RequerimientoHacienda() {
       <p>
         El nombre está arriba, debajo del membrete. De él depende lo que tienes que hacer y cuánto tiempo tienes.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

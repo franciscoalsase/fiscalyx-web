@@ -122,7 +122,7 @@ export default function BinanceHacienda() {
         Ejemplo con datos inventados y sin contar comisiones. Laura compró en 2021 0,2 BTC por 8.000 €, en una sola
         compra, y en 2023 3 ETH por 4.500 €. En diciembre de 2026, antes del cierre, hace tres cosas:
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

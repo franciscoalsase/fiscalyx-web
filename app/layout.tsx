@@ -35,6 +35,7 @@ const mano = localFont({
   weight: "400",
   variable: "--fuente-mano",
   display: "swap",
+  preload: false,
   fallback: ["Comic Sans MS", "cursive"],
 });
 

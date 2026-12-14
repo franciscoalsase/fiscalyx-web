@@ -5,7 +5,7 @@ export function TablaAlternativas({ sin }: { sin: Competidor["id"] }) {
   const filas = competidores.filter((c) => c.id !== sin);
   return (
     <>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>

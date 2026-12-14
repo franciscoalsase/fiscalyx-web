@@ -68,7 +68,7 @@ export default function CuantoCuestaGestoria() {
       ]}
     >
       <h2>La respuesta corta</h2>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
             <tr>
