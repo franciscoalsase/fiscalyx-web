@@ -163,16 +163,8 @@ export default function Sociedades() {
             <div>
               <h2 id="prevision-sl">Tu Impuesto sobre Sociedades, calculado en noviembre</h2>
               <p style={{ marginTop: "1.25rem" }}>
-                En noviembre, antes de cerrar el año, te mandamos una previsión del Impuesto sobre Sociedades con lo
-                que llevas facturado y gastado. Así sabes cuánto pagarás en julio y aún hay tiempo de hacer algo.
-              </p>
-              <p style={{ marginTop: "1rem" }}>
-                Revisamos lo que suele quedarse fuera: facturas de proveedores que no nos han llegado, gastos que no
-                son deducibles o un pago a cuenta que conviene ajustar.
-              </p>
-              <p style={{ marginTop: "1rem" }}>
-                Y te decimos si te compensa repartir dividendos, subirte el sueldo de administrador o dejar el
-                beneficio en la sociedad.
+                En noviembre te mandamos lo que pagarás en julio, con tiempo para hacer algo: pasar facturas que faltan,
+                ajustar un pago a cuenta o decidir entre dividendos y sueldo de administrador.
               </p>
             </div>
             <PrevisionSociedades />

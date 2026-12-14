@@ -4307,3 +4307,11 @@ main .portada-inicio h1 .trazo.trazo.trazo.trazo {
   padding: 0 0.06em; margin: 0 -0.02em;
 }
 .presu-whatsapp { margin-top: 1rem; }
+
+/* Guías relacionadas: solo los títulos, en una lista compacta */
+.relacionadas-lista { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 2rem; border-top: 1px solid var(--linea); }
+.relacionadas-lista li { border-bottom: 1px solid var(--linea); }
+.relacionadas-lista a { display: block; padding: 0.7rem 1.4rem 0.7rem 0; font-family: var(--sans); font-weight: 600; font-size: 0.98rem; color: var(--tinta); text-decoration: none; position: relative; }
+.relacionadas-lista a::after { content: "›"; position: absolute; right: 0.2rem; top: 0.65rem; color: var(--grafito); }
+.relacionadas-lista a:hover { color: var(--verde); }
+.relacionadas ul.relacionadas-lista { padding-left: 0; gap: 0 2rem; } .relacionadas:has(.relacionadas-lista) { border-top: 0; }
