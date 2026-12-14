@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Elda y Petrer: gestoría online para autónomos",
@@ -61,7 +62,38 @@ export default function GestoriaEldaPetrer() {
         { nombre: "AEC alerta del deterioro del sector del calzado (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/elcheplaza/aec-alerta-del-deterioro-del-sector-del-calzado-y-sus-componentes-y-exige-un-plan-industrial-urgente" },
         { nombre: "Ley General de la Seguridad Social (artículos 327 a 350, cese de actividad)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="elda-ayudas"
+          titulo="Ayudas municipales para tu local en Elda y Petrer"
+          filas={[
+            ["Elda Centro Histórico: comercios nuevos", "Quien abre un comercio en el casco antiguo de Elda", "Hasta el 100 % del gasto: 20.000 €, o 30.000 € si es calzado o marroquinería", "Cerró el 31 de octubre"],
+            ["Elda Centro Histórico: comercios abiertos", "Negocios de las calles afectadas por las obras de reurbanización", "Hasta 4.000 € para gastos corrientes y mejoras", "Cerrado"],
+            ["Petrer: locales del casco histórico", "Autónomos y pymes de hasta 10 trabajadores", "35 % de obras y equipos (máx. 10.000 €) y 75 % del alquiler de 12 meses (máx. 5.000 €)", "Cerró el 30 de septiembre"],
+          ]}
+          fuentes={[
+            { nombre: "Elda presenta el plan Elda Centro Histórico (El Periòdic, mayo de 2026)", url: "https://www.elperiodic.com/elda/elda-presenta-plan-elda-centro-historico-ayudas-hasta-30000-euros-para-comerciantes-emprendedores_1075203" },
+            { nombre: "Comercios del Centro Histórico piden las ayudas de 4.000 € (El Periòdic, junio de 2026)", url: "https://www.elperiodic.com/val/elda/prop-comercos-centre-historic-demanen-ajudes-municipals-fins-4000-euros-modernitzar_1081348" },
+            { nombre: "Ayuntamiento de Petrer: bases de las ayudas a usos terciarios 2026", url: "https://petrer.es/wp-content/uploads/2026/06/BASES-AYUDAS-USOS-TERCIARIOS-2026.pdf" },
+          ]}
+        >
+          <p>
+            Las de 2026 ya han cerrado. Petrer tiene esta línea presupuestada hasta 2028, así que lo normal es que vuelva a
+            salir en 2027. Si vas a abrir o a reformar un local, avísanos y te decimos cuándo se abre el plazo.
+          </p>
+          <p>
+            <strong>Cómo tributan.</strong> La ayuda es un ingreso de tu actividad. La que paga alquiler o gastos del año
+            cuenta ese mismo año; la que paga obras o equipos se reparte en los años en que los amortizas, así que no te
+            sube el IRPF de golpe. Y cuidado con los compromisos: Petrer exige mantener la actividad 24 meses; si cierras
+            antes, te pueden pedir que la devuelvas.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Me han dado la ayuda de Elda Centro Histórico. ¿Tengo que declararla?",
+          r: "Sí. Es un ingreso de tu actividad. La parte que paga gastos del año cuenta ese año; la que paga obras o equipos se reparte según su amortización. La metemos en tus números para que el pago trimestral y la Renta salgan bien.",
+        },
         {
           p: "Mi taller lleva un año perdiendo dinero. ¿Puedo pedir el paro de autónomos?",
           r: "Si has cotizado por cese de actividad los últimos 12 meses seguidos y tus pérdidas superan el 10 % de los ingresos de un año completo, puedes. Lo que más se mira es que las pérdidas estén bien documentadas en tu contabilidad y tus declaraciones; lo revisamos antes de pedirlo para que no te lo denieguen.",

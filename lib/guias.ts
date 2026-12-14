@@ -240,7 +240,7 @@ export const guias: Guia[] = [
   },
   {
     slug: "modelo-303-iva-trimestral",
-    titulo: "Modelo 303: el IVA trimestral, explicado",
+    titulo: "IVA trimestral: el modelo 303, explicado con un ejemplo",
     resumen: "Cómo se calcula con un ejemplo, qué IVA puedes deducir, los plazos de 2027 y qué pasa si sale a devolver o a cero.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",

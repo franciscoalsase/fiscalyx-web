@@ -34,6 +34,7 @@ export function PaginaLocal({
   fiscalNota,
   fuentes,
   extra,
+  ayudas,
   preguntas,
   areaServida,
   foto,
@@ -50,6 +51,7 @@ export function PaginaLocal({
   fiscalNota: React.ReactNode;
   fuentes: { nombre: string; url: string }[];
   extra?: React.ReactNode;
+  ayudas?: React.ReactNode;
   preguntas: Pregunta[];
   areaServida: string[];
   servicios?: boolean;
@@ -156,6 +158,8 @@ export function PaginaLocal({
         </section>
 
         {extra}
+
+        {ayudas}
 
         {servicios && (
         <section className="seccion seccion-banda" aria-labelledby="local-servicios">

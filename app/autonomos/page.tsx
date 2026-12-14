@@ -17,19 +17,19 @@ export const metadata: Metadata = {
 };
 
 const modelos = [
-  { t: "IVA trimestral (modelo 303)", d: "Lo preparamos con tus facturas, te enseñamos la cifra antes de presentarlo y lo presentamos en plazo." },
-  { t: "Pago fraccionado del IRPF (modelo 130)", d: "Si te toca. Si el año anterior al menos el 70 % de los ingresos de tu actividad llevó retención, no lo presentas y te lo decimos." },
-  { t: "Retenciones (modelos 111 y 115)", d: "Si tienes trabajadores, pagas a otros profesionales o alquilas un local." },
-  { t: "Resúmenes anuales (390, 190, 180 y 347)", d: "En enero y febrero, con los datos de todo el año ya cuadrados." },
-  { t: "Tu declaración de la Renta", d: "La del titular va en la cuota. La preparamos con el año revisado, no con el borrador." },
-  { t: "Alta, cambios y baja", d: "Alta en Hacienda (modelo 036) y en la Seguridad Social, cambios de actividad o de domicilio, y la baja si llega el día." },
+  { t: "IVA trimestral (modelo 303)", d: "Te enseñamos la cifra antes y lo presentamos en plazo." },
+  { t: "Pago fraccionado del IRPF (modelo 130)", d: "Solo si te toca: con retenciones en el 70 % de tus ingresos, no." },
+  { t: "Retenciones (modelos 111 y 115)", d: "Si tienes trabajadores, pagas a profesionales o alquilas un local." },
+  { t: "Resúmenes anuales (390, 190, 180 y 347)", d: "En enero y febrero, con el año ya cuadrado." },
+  { t: "Tu declaración de la Renta", d: "La del titular, incluida. Con el año revisado, no con el borrador." },
+  { t: "Alta, cambios y baja", d: "En Hacienda y en la Seguridad Social." },
 ];
 
 const trato = [
-  { t: "Revisamos tu cuota de autónomo", d: "Con tu rendimiento real, para que no pagues de más ni te llegue una regularización de golpe." },
-  { t: "Una llamada antes de cada trimestre", d: "Quince minutos para revisar gastos y saber cuánto vas a pagar antes de pagarlo." },
-  { t: "WhatsApp con tu asesor", d: "La misma persona todo el año. Respuesta en 24 horas laborables." },
-  { t: "Cartas de Hacienda explicadas", d: "Nos reenvías la notificación y te decimos qué piden y qué hay que hacer." },
+  { t: "Revisamos tu cuota de autónomo", d: "Para que no te llegue una regularización de golpe." },
+  { t: "Una llamada antes de cada trimestre", d: "Quince minutos para saber cuánto vas a pagar." },
+  { t: "WhatsApp con tu asesor", d: "La misma persona, en 24 horas laborables." },
+  { t: "Cartas de Hacienda explicadas", d: "Nos la reenvías y te decimos qué hacer." },
 ];
 
 const perfiles = [

@@ -32,7 +32,7 @@ export function PaginaComunidad({ slug }: { slug: string }) {
     <PaginaLocal
       zona={c.corto}
       titulo={`Gestoría en ${c.corto}, online y sin desplazarte`}
-      entradilla={`Llevamos los impuestos y la contabilidad de autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y el resto de la comunidad, online y con cuota fija. Aquí el tipo máximo del IRPF es del ${pct(maxTotal)}, y en tu Renta aplicamos las deducciones autonómicas, como la de ${destacada.charAt(0).toLowerCase() + destacada.slice(1)}.`}
+      entradilla={`Impuestos y contabilidad de autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda la comunidad. Online, con cuota fija y con las deducciones de tu comunidad en la Renta.`}
       municipios={c.ciudades}
       servicios={false}
       areaServida={[c.nombre, ...c.ciudades.slice(0, 3)]}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -88,7 +89,30 @@ export default function GestoriaTorrevieja() {
           </div>
         </section>
       }
+      ayudas={
+        <SeccionAyudas
+          id="torrevieja-ayudas"
+          titulo="Las ayudas por las obras de La Plasa, y cómo se declaran"
+          filas={[
+            ["Ayudas directas a los comerciantes de La Plasa", "8 negocios del Mercado Municipal de Abastos afectados por la reforma", "128.000 € en total: 22.000 € a dos negocios y 14.000 € a seis, con un anticipo del 50 %", "Aprobadas en mayo"],
+          ]}
+          fuentes={[
+            { nombre: "Torrevieja destina 128.000 euros en ayudas directas a comerciantes de La Plasa (Alicante Plaza, mayo de 2026)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-destina-128000-euros-en-ayudas-directas-a-comerciantes-de-la-plasa-por-las-obras-de-reforma" },
+          ]}
+        >
+          <p>
+            Una ayuda que compensa lo que dejas de vender durante unas obras es un ingreso de tu actividad del año en que
+            te la conceden, aunque cobres la mitad por adelantado y el resto después. Si estás en estimación directa, suma
+            a tu rendimiento y entra en el pago fraccionado (modelo 130) de ese trimestre. Si estás en módulos, el
+            cálculo es otro y lo revisamos contigo.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Tengo un puesto en La Plasa y me han concedido la ayuda por las obras. ¿Cuánto pagaré por ella?",
+          r: "Depende de tu rendimiento del año y de si estás en estimación directa o en módulos. En directa, se suma a lo que ganas ese año y tributa a tu tipo del IRPF; lo calculamos antes de presentar el trimestre para que no te pille de sorpresa en la Renta.",
+        },
         {
           p: `¿Cuánto cuesta una gestoría para autónomos en Torrevieja?`,
           r: `Con nosotros, ${prices.autonomoMes} € al mes más IVA, con los trimestrales, los resúmenes anuales y tu declaración de la Renta incluidos, y sin permanencia. Las sociedades, desde ${prices.sociedadMes} € al mes. Te damos la cuota cerrada por escrito antes de empezar.`,

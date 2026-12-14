@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Orihuela: gestoría online para autónomos",
@@ -101,7 +102,34 @@ export default function GestoriaOrihuela() {
         </section>
         </>
       }
+      ayudas={
+        <SeccionAyudas
+          id="orihuela-ayudas"
+          titulo="Pyme Sostenible de la Cámara de Comercio de Orihuela"
+          filas={[
+            ["Pyme Sostenible 2026, fase de implantación", "Empresas de la demarcación de la Cámara de Orihuela, dadas de alta en el IAE", "60 % de un gasto de hasta 7.490 €: máximo 4.494 €, más un diagnóstico gratuito", "Cerró el 30 de octubre"],
+          ]}
+          fuentes={[
+            { nombre: "Cámara de Comercio de Orihuela: convocatoria Pyme Sostenible 2026 (BOP de Alicante n.º 110, 12 de junio de 2026)", url: "https://sede.camara.es/sede/orihuela/tramites/TR0000006635/documento/003000053440" },
+          ]}
+        >
+          <p>
+            La empresa adelanta el gasto y la ayuda, cofinanciada con fondos europeos, llega después. Por eso conviene
+            mirar la tesorería antes de pedirla. Si eres autónomo, pregunta a la Cámara si entras: el anuncio habla de
+            pymes.
+          </p>
+          <p>
+            <strong>IVA e impuestos.</strong> El IVA de las facturas de la inversión te lo deduces en el trimestre en que
+            las recibes, como siempre; la ayuda no lleva IVA. En el IRPF o en Sociedades, como paga una inversión, se
+            reparte en los años en que amortizas lo comprado.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "¿La Cámara de Comercio de Orihuela da ayudas a autónomos?",
+          r: "Saca programas cada año, casi siempre cofinanciados con fondos europeos. El de Pyme Sostenible de 2026 iba dirigido a pymes de su demarcación dadas de alta en el IAE. Si tu caso encaja, te ayudamos a encajar el gasto y la ayuda en tus impuestos.",
+        },
         {
           p: "¿Sigo necesitando el número de registro único para anunciar mi casa en Airbnb?",
           r: "El número del registro estatal ya no es obligatorio: el Tribunal Supremo anuló ese registro en mayo de 2026. Lo que sí necesitas es la inscripción en el Registro de Turismo de la Comunitat Valenciana, y su número tiene que aparecer en el anuncio.",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en la Vega Baja: gestoría online para autónomos",
@@ -106,7 +107,32 @@ export default function GestoriaVegaBaja() {
         </section>
         </>
       }
+      ayudas={
+        <SeccionAyudas
+          id="vega-baja-ayudas"
+          titulo="Ayudas para negocios de la Vega Baja en 2026"
+          filas={[
+            ["Pyme Sostenible, Cámara de Comercio de Orihuela", "Empresas de la demarcación de la Cámara, dadas de alta en el IAE", "60 % de hasta 7.490 € de gasto: máximo 4.494 €", "Cerró el 30 de octubre"],
+            ["Ayudas por las obras de La Plasa, Torrevieja", "Los 8 negocios del mercado municipal afectados por la reforma", "128.000 € en total, entre 14.000 € y 22.000 € por negocio", "Aprobadas en mayo"],
+          ]}
+          fuentes={[
+            { nombre: "Cámara de Comercio de Orihuela: Pyme Sostenible 2026", url: "https://sede.camara.es/sede/orihuela/tramites/TR0000006635/documento/003000053440" },
+            { nombre: "Ayudas a los comerciantes de La Plasa (Alicante Plaza, mayo de 2026)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-destina-128000-euros-en-ayudas-directas-a-comerciantes-de-la-plasa-por-las-obras-de-reforma" },
+          ]}
+        >
+          <p>
+            En la comarca, las ayudas a negocios llegan sobre todo de los ayuntamientos y de la Cámara de Comercio de
+            Orihuela, y salen en momentos distintos cada año. Cualquier ayuda es un ingreso de tu actividad: te contamos
+            cómo afecta a tu trimestre en las páginas de <Link href="/gestoria-orihuela/">Orihuela</Link> y{" "}
+            <Link href="/gestoria-torrevieja/">Torrevieja</Link>.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "¿Hay ayudas para abrir un negocio en la Vega Baja?",
+          r: "Depende del municipio y del año: las sacan los ayuntamientos y la Cámara de Comercio de Orihuela, con plazos cortos. Si nos cuentas qué vas a abrir y dónde, te decimos qué hay abierto y cómo encaja en tus impuestos.",
+        },
         {
           p: "¿Puedo ir a veros en persona?",
           r: "Trabajamos sobre todo en remoto, pero estamos en la comarca. Si prefieres que nos veamos para empezar o para revisar algo importante, lo concertamos.",

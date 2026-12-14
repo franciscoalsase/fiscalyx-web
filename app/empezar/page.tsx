@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { prices, site } from "@/lib/site";
+import { prices, site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Calcula tu cuota y empieza con Fiscalyx",
@@ -243,6 +243,11 @@ export default function Empezar() {
                 <li>Si vienes de otra gestoría, pedimos nosotros tu documentación.</li>
               </ol>
               <p className="aclaracion">No pagas nada hasta que aceptes el presupuesto.</p>
+              <p className="presu-whatsapp">
+                <a className="boton boton-secundario" href={whatsappLink("Hola, he calculado mi cuota en la web de Fiscalyx y quiero empezar.")} target="_blank" rel="nofollow noopener noreferrer">
+                  O dínoslo por WhatsApp
+                </a>
+              </p>
             </aside>
           </div>
         </section>

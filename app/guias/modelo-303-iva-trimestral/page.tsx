@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Articulo } from "@/components/Articulo";
 
 export const metadata: Metadata = {
-  title: "Modelo 303: el IVA trimestral del autónomo",
+  title: "IVA trimestral del autónomo: el modelo 303, con ejemplo",
   description:
     "Qué es el modelo 303, cómo se calcula con un ejemplo, qué IVA puedes deducir, los plazos de 2027 y los errores más habituales.",
   alternates: { canonical: "/guias/modelo-303-iva-trimestral/" },
@@ -14,7 +14,7 @@ export default function Modelo303() {
     <Articulo
       slug="modelo-303-iva-trimestral"
       resumen="Cada trimestre ingresas el IVA que has cobrado a tus clientes menos el que has pagado en los gastos de tu actividad. Se presenta del 1 al 20 de abril, julio y octubre, y hasta el 30 de enero el del cuarto trimestre. Si sale a devolver, lo pides en el último trimestre del año."
-      titulo="Modelo 303: el IVA trimestral, explicado"
+      titulo="IVA trimestral: el modelo 303, explicado con un ejemplo"
       entradilla="Cada trimestre le pagas a Hacienda el IVA que has cobrado a tus clientes menos el que has pagado en tus gastos. Así se calcula, qué IVA te puedes deducir y qué hacer si sale a devolver."
       tema="Autónomos"
       fecha="noviembre de 2026"
