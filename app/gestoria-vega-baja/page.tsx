@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en la Vega Baja",
+  title: "Gestoría en la Vega Baja para autónomos y empresas",
   description:
-    "Gestoría online para autónomos y sociedades de la Vega Baja: Orihuela, Torrevieja, Callosa de Segura, Almoradí y Pilar de la Horadada. Economistas colegiados.",
+    "Gestoría y asesoría fiscal para autónomos y sociedades de la Vega Baja: Orihuela, Torrevieja, Callosa de Segura, Almoradí y Pilar de la Horadada. Economistas colegiados.",
   alternates: { canonical: "/gestoria-vega-baja/" },
 };
 

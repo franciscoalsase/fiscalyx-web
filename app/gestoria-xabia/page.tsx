@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Xàbia (Jávea) para extranjeros",
+  title: "Gestoría en Xàbia (Jávea) para autónomos y extranjeros",
   description:
-    "Gestoría online en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
+    "Gestoría en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
   alternates: { canonical: "/gestoria-xabia/" },
 };
 

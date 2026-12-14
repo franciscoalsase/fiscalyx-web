@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Elda y Petrer para autónomos",
+  title: "Gestoría en Elda y Petrer para autónomos y empresas",
   description:
-    "Gestoría online para autónomos, talleres y empresas del calzado de Elda y Petrer: impuestos, contabilidad y qué hacer si tienes que cerrar o reducir.",
+    "Gestoría y asesoría fiscal para autónomos, talleres y empresas del calzado de Elda y Petrer: impuestos, contabilidad y qué hacer si tienes que cerrar o reducir.",
   alternates: { canonical: "/gestoria-elda-petrer/" },
 };
 

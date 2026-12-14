@@ -11,7 +11,7 @@ const FUENTE = {
 export function tituloComunidad(slug: string) {
   const c = comunidades.find((x) => x.slug === slug)!;
   return {
-    title: `Gestoría online en ${c.corto}`,
+    title: `Gestoría en ${c.corto} para autónomos y empresas`,
     description: (() => {
       const larga = `Gestoría para autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
       return larga.length <= 160
@@ -31,7 +31,7 @@ export function PaginaComunidad({ slug }: { slug: string }) {
   return (
     <PaginaLocal
       zona={c.corto}
-      titulo={`Gestoría online en ${c.corto}`}
+      titulo={`Gestoría en ${c.corto}, online y sin desplazarte`}
       entradilla={`Llevamos los impuestos y la contabilidad de autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y el resto de la comunidad, online y con cuota fija. Aquí el tipo máximo del IRPF es del ${pct(maxTotal)}, y en tu Renta aplicamos las deducciones autonómicas, como la de ${destacada.charAt(0).toLowerCase() + destacada.slice(1)}.`}
       municipios={c.ciudades}
       servicios={false}

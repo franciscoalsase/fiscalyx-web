@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Villena: autónomos y empresas",
+  title: "Gestoría en Villena: autónomos y empresas",
   description:
-    "Gestoría online para autónomos, talleres y empresas de Villena y el Alto Vinalopó: impuestos, contabilidad y qué pagar al comprar o ampliar una nave.",
+    "Gestoría y asesoría fiscal para autónomos, talleres y empresas de Villena y el Alto Vinalopó: impuestos, contabilidad y qué pagar al comprar o ampliar una nave.",
   alternates: { canonical: "/gestoria-villena/" },
 };
 

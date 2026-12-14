@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const alicante = [
   { ruta: "/gestoria-alicante/", nombre: "Alicante", tema: "Nuestra sede, y las deducciones autonómicas valencianas que aplicamos en tu Renta." },
   { ruta: "/gestoria-elche/", nombre: "Elche", tema: "IVA de las ventas al extranjero y autónomos dependientes (TRADE)." },
-  { ruta: "/gestoria-vega-baja/", nombre: "Vega Baja", tema: "Agricultores en módulos: la reducción de 2026 y el límite de 250.000 €." },
+  { ruta: "/gestoria-vega-baja/", nombre: "la Vega Baja", tema: "Agricultores en módulos: la reducción de 2026 y el límite de 250.000 €." },
   { ruta: "/gestoria-orihuela/", nombre: "Orihuela y Orihuela Costa", tema: "Alquiler turístico: registro valenciano e IVA cuando das servicios de hostelería." },
   { ruta: "/gestoria-torrevieja/", nombre: "Torrevieja", tema: "Propietarios no residentes: el Modelo 210 y sus nuevos plazos." },
   { ruta: "/gestoria-benidorm/", nombre: "Benidorm", tema: "Bares, restaurantes y alojamientos: módulos o estimación directa, y contratos de temporada." },

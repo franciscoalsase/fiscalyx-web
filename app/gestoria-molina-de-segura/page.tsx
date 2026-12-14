@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Molina de Segura: sociedades",
+  title: "Gestoría en Molina de Segura: autónomos y sociedades",
   description:
-    "Gestoría online para sociedades y autónomos de Molina de Segura: tipos del Impuesto sobre Sociedades en 2026 y 2027, empresas nuevas y reserva de capitalización.",
+    "Gestoría y asesoría fiscal para sociedades y autónomos de Molina de Segura: tipos del Impuesto sobre Sociedades en 2026 y 2027, empresas nuevas y reserva de capitalización.",
   alternates: { canonical: "/gestoria-molina-de-segura/" },
 };
 

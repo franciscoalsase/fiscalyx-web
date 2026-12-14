@@ -5,7 +5,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 export const metadata: Metadata = {
   title: "Gestoría en Orihuela y Orihuela Costa",
   description:
-    "Gestoría online para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
+    "Gestoría y asesoría fiscal para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
   alternates: { canonical: "/gestoria-orihuela/" },
 };
 

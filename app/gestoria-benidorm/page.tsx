@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Benidorm: autónomos y hostelería",
+  title: "Gestoría en Benidorm: autónomos y hostelería",
   description:
-    "Gestoría online para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
+    "Gestoría y asesoría fiscal para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
   alternates: { canonical: "/gestoria-benidorm/" },
 };
 
