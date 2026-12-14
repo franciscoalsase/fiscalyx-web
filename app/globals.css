@@ -4052,8 +4052,7 @@ h3 { font-weight: 700; }
 
 .wa-cabecera { display: flex; align-items: center; gap: 9px; padding: 6px 14px 9px 8px; background: #f7f7f7; border-bottom: 1px solid #dcdcdc; color: var(--verde); }
 .wa-atras { font-size: 32px; line-height: 1; margin-top: -4px; }
-.wa-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--tinta); color: #fbfaf6; display: flex; align-items: center; justify-content: center; font-family: var(--sans); font-weight: 800; font-size: 14px; }
-.wa-avatar span { background: linear-gradient(transparent 50%, var(--subrayador) 50%, var(--subrayador) 92%, transparent 92%); color: var(--tinta); }
+.wa-avatar { width: 36px; height: 36px; flex: none; border-radius: 50%; overflow: hidden; }
 .wa-nombre { flex: 1; display: flex; flex-direction: column; line-height: 1.2; }
 .wa-nombre b { font-size: 16px; color: #000; }
 .wa-nombre small { font-size: 12px; color: #667781; }
@@ -4119,3 +4118,21 @@ h3 { font-weight: 700; }
   .portada-inicio.portada-clara .contenedor { grid-template-columns: minmax(0, 1fr) 320px; }
   .portada-inicio.portada-clara .movil-portada { transform: scale(0.85); transform-origin: center; margin: -50px 0; }
 }
+
+/* Iconos del iPhone y de WhatsApp en SVG (sustituyen a los dibujados con CSS) */
+.iphone-iconos { gap: 5px; }
+.iphone-iconos svg { display: block; }
+.wa-atras { display: block; margin: 0 2px 0 4px; }
+.wa-tics { display: inline-block; vertical-align: -1px; margin-left: 3px; }
+.wa-mas, .wa-mic { color: var(--verde); flex: none; }
+.wa-mic { border: 0; width: 16px; height: 22px; }
+.wa-barra { color: var(--verde); }
+.iphone { height: 720px; }
+.wa-msj { font-size: 13.5px; }
+.movil-aviso { bottom: 12px; }
+@media (max-width: 860px) {
+  .movil-portada { margin-bottom: -90px; }
+  .movil-aviso { left: -10px; bottom: 12px; }
+}
+.iphone-isla { width: 100px; height: 30px; top: 12px; }
+.iphone-estado { padding-right: 24px; }
