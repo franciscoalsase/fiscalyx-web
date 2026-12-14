@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Alicante para autónomos y empresas",
+  title: "Gestoría en Alicante: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal en Alicante, online, para autónomos, sociedades e inversores en criptomonedas de Alicante y su área. Economistas colegiados y cuota fija.",
+    "Gestoría online en Alicante: asesoría fiscal para autónomos, sociedades e inversores en criptomonedas de Alicante y su área. Economistas colegiados y cuota fija.",
   alternates: { canonical: "/gestoria-alicante/" },
 };
 

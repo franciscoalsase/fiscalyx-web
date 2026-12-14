@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Cartagena: subcontratas y autónomos",
+  title: "Gestoría en Cartagena: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
+    "Gestoría online en Cartagena: asesoría fiscal para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
   alternates: { canonical: "/gestoria-cartagena/" },
 };
 

@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Dénia: autónomos y extranjeros",
+  title: "Gestoría en Dénia: gestoría online para autónomos",
   description:
-    "Gestoría en Dénia y la Marina Alta: autónomos, negocios de temporada y propietarios extranjeros que compran, alquilan o venden su casa.",
+    "Gestoría online en Dénia: autónomos, negocios de temporada y propietarios extranjeros que compran, alquilan o venden su casa.",
   alternates: { canonical: "/gestoria-denia/" },
 };
 

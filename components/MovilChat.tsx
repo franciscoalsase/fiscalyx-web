@@ -75,8 +75,8 @@ export function MovilChat() {
             </div>
 
             <div className="wa-cabecera">
-              <svg className="wa-atras" width="12" height="20" viewBox="0 0 12 20">
-                <path d="M10 2 2 10l8 8" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+              <svg className="wa-atras" width="12" height="21" viewBox="0 0 12 21">
+                <path d="M10 1.8 1.9 10.5l8.1 8.7" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
               <svg className="wa-avatar" viewBox="0 0 40 40">
                 <rect width="40" height="40" fill="#1b2a41" />
@@ -92,18 +92,18 @@ export function MovilChat() {
                 <small>en línea</small>
               </span>
               <span className="wa-acciones">
-                <svg width="24" height="16" viewBox="0 0 24 16">
-                  <rect x="1" y="1.5" width="15" height="13" rx="3.2" fill="none" stroke="currentColor" strokeWidth="1.7" />
-                  <path d="m16 6.2 5.6-3.4c.6-.4 1.4 0 1.4.8v8.8c0 .8-.8 1.2-1.4.8L16 9.8" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                <svg width="26" height="18" viewBox="0 0 26 18">
+                  <rect x="1" y="1.75" width="16" height="14.5" rx="4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+                  <path d="m17 7 5.9-3.6c.7-.4 1.6.1 1.6.9v9.4c0 .8-.9 1.3-1.6.9L17 11" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
                 </svg>
-                <svg width="19" height="19" viewBox="0 0 24 24">
-                  <path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                <svg width="21" height="21" viewBox="0 0 24 24">
+                  <path d="M7.1 3.2 9 3a1.4 1.4 0 0 1 1.5 1l.9 3.1a1.4 1.4 0 0 1-.4 1.4L9.6 9.8a12 12 0 0 0 4.6 4.6l1.3-1.4a1.4 1.4 0 0 1 1.4-.4l3.1.9a1.4 1.4 0 0 1 1 1.5l-.2 1.9A2.6 2.6 0 0 1 18.2 19.5 15.6 15.6 0 0 1 4.5 5.8 2.6 2.6 0 0 1 7.1 3.2z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
                 </svg>
               </span>
             </div>
 
             <div className="wa-chat">
-              <span className="wa-fecha">Hoy · ejemplo con datos inventados</span>
+              <span className="wa-fecha">Hoy</span>
               {mensajes.map((m, i) => {
                 const primero = i === 0 || mensajes[i - 1].de !== m.de;
                 return (

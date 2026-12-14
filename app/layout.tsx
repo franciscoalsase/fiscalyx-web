@@ -19,6 +19,16 @@ const serif = localFont({
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
+// Letra del móvil de la portada (Inter, OFL): sustituye a la del sistema, que en Windows y Android sale Arial.
+const ios = localFont({
+  src: "./fuentes/inter.woff2",
+  weight: "100 900",
+  variable: "--fuente-ios",
+  display: "swap",
+  preload: false,
+  fallback: ["-apple-system", "Helvetica Neue", "Arial", "sans-serif"],
+});
+
 // Letra de mano, solo para las notas al margen de los documentos de ejemplo.
 const mano = localFont({
   src: "./fuentes/kalam.woff2",
@@ -124,7 +134,7 @@ const analitica = `window.va=window.va||function(){(window.vaq=window.vaq||[]).p
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${sans.variable} ${serif.variable} ${mano.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`${sans.variable} ${serif.variable} ${mano.variable} ${ios.variable}`} suppressHydrationWarning>
       <head>
         <script id="efectos" dangerouslySetInnerHTML={{ __html: efectos }} />
         <script id="analitica" dangerouslySetInnerHTML={{ __html: analitica }} />

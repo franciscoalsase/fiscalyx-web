@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Lorca: empresa familiar y relevo",
+  title: "Gestoría en Lorca: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para autónomos y empresas familiares de Lorca: cómo pasar el negocio a tus hijos en la Región de Murcia, donaciones, herencias e IRPF.",
+    "Gestoría online en Lorca: asesoría fiscal para autónomos y empresas familiares de Lorca: cómo pasar el negocio a tus hijos en la Región de Murcia, donaciones, herencias e IRPF.",
   alternates: { canonical: "/gestoria-lorca/" },
 };
 

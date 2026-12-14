@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Elche para autónomos y empresas",
+  title: "Gestoría en Elche: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para autónomos y empresas de Elche que venden fuera: IVA intracomunitario, modelo 349, exportaciones y ventas por internet.",
+    "Gestoría online en Elche: asesoría fiscal para autónomos y empresas de Elche que venden fuera: IVA intracomunitario, modelo 349, exportaciones y ventas por internet.",
   alternates: { canonical: "/gestoria-elche/" },
 };
 

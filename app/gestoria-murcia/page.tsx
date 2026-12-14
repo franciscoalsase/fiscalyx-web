@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría fiscal en Murcia para autónomos",
+  title: "Gestoría en Murcia: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para autónomos, sociedades e inversores en criptomonedas de la Región de Murcia. Economistas colegiados, cuota fija y el mismo asesor siempre.",
+    "Gestoría online en Murcia: asesoría fiscal para autónomos, sociedades e inversores en criptomonedas de la Región de Murcia. Economistas colegiados, cuota fija y el mismo asesor siempre.",
   alternates: { canonical: "/gestoria-murcia/" },
 };
 

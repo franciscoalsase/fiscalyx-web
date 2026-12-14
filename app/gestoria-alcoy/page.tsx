@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Alcoy para empresas y autónomos",
+  title: "Gestoría en Alcoy: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para empresas industriales, sociedades y autónomos de Alcoy y l'Alcoià: cuentas anuales, auditoría, IVA y crecimiento.",
+    "Gestoría online en Alcoy: asesoría fiscal para empresas industriales, sociedades y autónomos de Alcoy y l'Alcoià: cuentas anuales, auditoría, IVA y crecimiento.",
   alternates: { canonical: "/gestoria-alcoy/" },
 };
 

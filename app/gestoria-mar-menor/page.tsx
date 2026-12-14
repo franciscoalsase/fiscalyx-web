@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría en el Mar Menor: autónomos y pisos turísticos",
+  title: "Gestoría en el Mar Menor: gestoría online para autónomos",
   description:
-    "Gestoría y asesoría fiscal para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
+    "Gestoría online en el Mar Menor: asesoría fiscal para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
   alternates: { canonical: "/gestoria-mar-menor/" },
 };
 

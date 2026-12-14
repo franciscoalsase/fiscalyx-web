@@ -4204,3 +4204,24 @@ h3 { font-weight: 700; }
 .movil-aviso { border-radius: 16px; padding: 12px 18px 12px 12px; backdrop-filter: blur(8px); background: rgba(255,255,255,.96); box-shadow: 0 1px 2px rgba(15,26,43,.08), 0 18px 40px -16px rgba(15,26,43,.45); }
 .movil-aviso-icono { width: 32px; height: 32px; }
 @media (min-width: 861px) { .portada-inicio.portada-clara .contenedor { grid-template-columns: minmax(0, 1fr) 390px; } }
+
+/* ---------- iPhone de la portada: acabado final ---------- */
+/* Letra propia (Inter) para que no salga Arial fuera de Apple; marco y bisel con proporciones de iPhone 16 Pro;
+   iconos de cabecera en negro, como el WhatsApp actual de iOS. */
+.iphone-pantalla { font-family: var(--fuente-ios), -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.011em; font-feature-settings: "cv11", "ss03"; }
+.iphone { padding: 3px; }
+.iphone-bisel { border-radius: 61px; padding: 7px; }
+.iphone-pantalla { border-radius: 54px; }
+.iphone-antena { width: 3px; height: 4px; background: rgba(40, 40, 38, 0.22); }
+.iphone-isla { top: 11px; width: 98px; height: 29px; border-radius: 16px; }
+.iphone-estado { padding: 14px 27px 6px 40px; font-size: 15px; }
+.iphone-estado b { font-weight: 600; letter-spacing: -0.02em; }
+.wa-cabecera { color: #0b141a; padding: 5px 16px 9px 8px; gap: 8px; }
+.wa-atras { margin: 0 3px 0 6px; }
+.wa-nombre b { font-size: 16px; font-weight: 600; letter-spacing: -0.02em; color: #0b141a; }
+.wa-nombre small { font-size: 12px; color: #667781; letter-spacing: -0.005em; }
+.wa-acciones { gap: 20px; }
+.wa-msj { letter-spacing: -0.01em; }
+.wa-fecha { font-weight: 500; }
+.iphone-antena { display: none; }
+.wa-barra, .wa-barra .wa-icono, .wa-mas, .wa-mic { color: #0b141a; }
