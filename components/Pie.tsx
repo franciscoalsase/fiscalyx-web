@@ -109,6 +109,9 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
               <Link href="/calculadora-cuota-autonomos/">Calculadora de cuota de autónomos</Link>
             </li>
             <li>
+              <Link href="/calculadora-factura-autonomo/">Calculadora de factura</Link>
+            </li>
+            <li>
               <Link href="/calculadora-criptomonedas/">Calculadora de criptomonedas</Link>
             </li>
             <li>

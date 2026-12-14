@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
+import { Garantia, Seguimiento } from "@/components/Garantia";
 import { Ticket } from "@/components/Ticket";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
+import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { FichaProfesional } from "@/components/FichaProfesional";
 import { AvisoTrimestre, ResumenAnio } from "@/components/Documentos";
 import { MapaIrpf } from "@/components/MapaIrpf";
@@ -97,9 +98,9 @@ export default function Inicio() {
             </div>
             <div>
               <h3>
-                El primer mes, <span className="trazo">a prueba</span>
+                Una reunión <span className="trazo">al mes</span>
               </h3>
-              <p>Si no te convence, no lo pagas. Y te vas cuando quieras.</p>
+              <p>Si la pides, vemos tus números por videollamada. Y te vas cuando quieras.</p>
             </div>
             <div>
               <h3>
@@ -173,7 +174,7 @@ export default function Inicio() {
                 Trimestres, resúmenes del año y tu Renta, por una cuota fija de {prices.autonomoMes} € al mes + IVA. Sin
                 «esto va aparte» en mayo y sin permanencia.
               </p>
-              <GarantiaPrimerMes />
+              <Seguimiento />
             </div>
             <Ticket />
           </div>
@@ -363,6 +364,7 @@ export default function Inicio() {
                   <span>{site.horario}</span>
                 </li>
               </ul>
+              <FormularioLlamada />
             </div>
             <FormularioContacto />
           </div>

@@ -95,6 +95,12 @@ export default function Guias() {
               </li>
               <li>
                 <h3>
+                  <Link href="/calculadora-factura-autonomo/">Calculadora de factura con IVA y retención</Link>
+                </h3>
+                <p>El total de tu factura y lo que cobras, o cuánto facturar para cobrar una cantidad limpia.</p>
+              </li>
+              <li>
+                <h3>
                   <Link href="/calculadora-autonomo-o-sociedad/">¿Autónomo o sociedad limitada?</Link>
                 </h3>
                 <p>Compara IRPF, Impuesto sobre Sociedades y Seguridad Social con tus números.</p>

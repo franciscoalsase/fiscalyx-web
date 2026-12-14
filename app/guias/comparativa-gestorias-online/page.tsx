@@ -22,14 +22,14 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
   {
     nombre: "TaxDown",
     precio: "Standard, 29,90 € al mes; Premium, 59,90 €",
-    renta: "Según plan y promoción",
-    permanencia: "3 meses",
+    renta: "No la detalla en sus planes de autónomos",
+    permanencia: "No consta en su página",
     software: "App propia con facturación y lector de gastos",
     fuente: "https://taxdown.es/autonomos",
   },
   {
     nombre: "Taxfix",
-    precio: "Pack Pro, 39,90 € al mes (33,25 € en pago anual); Premium, 59,90 €",
+    precio: "Pro, 39,90 € al mes; Premium, 59,90 €; Total, 99,90 €",
     renta: "Incluida desde el año en que te suscribes",
     permanencia: "No",
     software: "Programa propio de facturación y contabilidad",
@@ -37,9 +37,9 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
   },
   {
     nombre: "Declarando",
-    precio: "Con presentación de impuestos, desde 29,90 € al mes en plan anual; 49,90 € pagando mes a mes",
-    renta: "Según plan",
-    permanencia: "Plan anual en los precios más bajos; garantía de reembolso",
+    precio: "Con presentación de impuestos, desde 49,90 € al mes; sin ella (los presentas tú o tu gestor), desde 29,90 € en plan anual",
+    renta: "Automatizada en Básico y Pro, solo con ingresos de autónomo; con asesor en Premium",
+    permanencia: "No consta; 14 días de garantía de reembolso",
     software: "App propia de facturación y contabilidad",
     fuente: "https://declarando.es/precios",
   },
@@ -50,6 +50,14 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
     permanencia: "No",
     software: "Incluido",
     fuente: "https://www.billeo.es/local/gestoria-agres",
+  },
+  {
+    nombre: "Finlai",
+    precio: "Gold, 49,90 € al mes; un 15 % menos en pago anual",
+    renta: "Incluida en todos sus planes",
+    permanencia: "No",
+    software: "App propia con facturación, banco y correo conectados",
+    fuente: "https://www.finlai.es/precios",
   },
   {
     nombre: "Fiscalyx",
@@ -79,8 +87,8 @@ export default function ComparativaGestorias() {
     >
       <h2>Lo que publica cada una</h2>
       <p>
-        Precios sin IVA, tal como aparecen en sus webs, revisados el 2 de diciembre de 2026, sin contar promociones de los primeros meses.
-        Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las seis, así que tómalo como
+        Precios sin IVA, tal como aparecen en sus webs, revisados el 14 de diciembre de 2026, sin contar promociones de los primeros meses.
+        Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las siete, así que tómalo como
         lo que es, una comparativa hecha por un competidor, pero con las fuentes a la vista.
       </p>
       <div className="tabla-scroll">

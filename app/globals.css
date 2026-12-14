@@ -3965,3 +3965,23 @@ h3 { font-weight: 700; }
   padding: 0 0.12em;
   margin: 0 0.02em;
 }
+
+/* Formulario «Te llamamos», bajo las vías de contacto */
+.formulario-llamada {
+  margin-top: 1.75rem;
+  gap: 0.9rem;
+  background: var(--banda);
+}
+.formulario-llamada h3 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+.formulario-llamada .primera-capa {
+  font-size: 0.82rem;
+}
+
+/* En los resultados de las calculadoras, Schibsted con cifras tabulares separa los puntos y las comas */
+.resultado .importe-grande,
+.resultado td.importe,
+.calc-resultado .importe-grande,
+.calc-resultado td.importe { font-variant-numeric: normal; }

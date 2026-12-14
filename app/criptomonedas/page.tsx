@@ -4,6 +4,7 @@ import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
+import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { PresupuestoCripto } from "@/components/PresupuestoCripto";
 import { ExtractoInforme } from "@/components/ExtractoInforme";
 import { prices, whatsappLink } from "@/lib/site";
@@ -206,6 +207,7 @@ export default function Criptomonedas() {
                 Qué exchanges usas, cuántas operaciones haces más o menos y de qué años. Te respondemos con un
                 presupuesto en 24 horas laborables.
               </p>
+              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="cripto" />
           </div>

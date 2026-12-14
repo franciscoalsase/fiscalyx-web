@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia } from "@/components/Garantia";
+import { Garantia, Seguimiento } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
+import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { LineaAnio, type MesAnio } from "@/components/LineaAnio";
 import { Check } from "@/components/Iconos";
 import { CierreEjercicio } from "@/components/CierreEjercicio";
@@ -39,6 +40,7 @@ const incluye = [
   { t: "Cuentas anuales", d: "Las formulamos, preparamos el acta de la junta y las depositamos en el Registro Mercantil." },
   { t: "Resúmenes anuales", d: "Modelos 390, 190, 180 y 347." },
   { t: "Un asesor asignado", d: "WhatsApp directo, respuesta en 24 horas laborables y una llamada antes de cada trimestre." },
+  { t: "Una reunión al mes", d: "Si la pides, vemos por videollamada cómo va la sociedad: ingresos, gastos, tesorería y lo que conviene hacer." },
 ];
 
 const preguntas = [
@@ -240,6 +242,7 @@ export default function Sociedades() {
               <p className="precio-nota">
                 Revisamos el volumen de tu sociedad y te damos una cuota fija por escrito. Sin permanencia.
               </p>
+              <Seguimiento clase="garantia-destacada" />
               <Garantia clase="garantia-destacada" />
               <p style={{ marginTop: "1.5rem" }}>
                 <Link className="boton boton-claro" href="/empezar/?plan=sociedad">
@@ -310,6 +313,7 @@ export default function Sociedades() {
                 A qué se dedica, cuántas facturas emite y recibe al mes y si tiene trabajadores. Te contestamos con una
                 cuota cerrada en 24 horas laborables.
               </p>
+              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="sociedad" />
           </div>

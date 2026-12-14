@@ -16,6 +16,7 @@ const rutas = [
   "/calculadora-autonomos/",
   "/calculadora-autonomo-o-sociedad/",
   "/calculadora-cuota-autonomos/",
+  "/calculadora-factura-autonomo/",
   "/zonas/",
   "/gestoria-alicante/",
   "/gestoria-vega-baja/",

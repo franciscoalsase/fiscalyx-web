@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { FormularioContacto } from "@/components/FormularioContacto";
+import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { Check } from "@/components/Iconos";
 import { whatsappLink } from "@/lib/site";
 
@@ -187,6 +188,7 @@ export default function CambiarDeGestoria() {
                 Qué haces, cuántas facturas tienes al trimestre y qué te gustaría que cambiara. Te respondemos en 24 horas
                 laborables con el precio.
               </p>
+              <FormularioLlamada />
             </div>
             <FormularioContacto />
           </div>

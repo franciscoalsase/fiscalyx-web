@@ -8,6 +8,7 @@ const lineas = [
   "390, 190, 180 y 347",
   "Tu declaración de la Renta",
   "Asesor asignado",
+  "Reunión al mes, si la pides",
   "Hasta 100 facturas/trim.",
 ];
 
@@ -36,7 +37,7 @@ export function Ticket() {
       <p className="ticket-pie">
         al mes + IVA · sin permanencia
         <br />
-        Primer mes: si no te convence, no lo pagas
+        Renta incluida · seguimiento todo el año
       </p>
     </figure>
   );

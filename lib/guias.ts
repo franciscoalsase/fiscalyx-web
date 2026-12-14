@@ -8,6 +8,13 @@ export type Guia = {
 
 export const guias: Guia[] = [
   {
+    slug: "ayudas-autonomos",
+    titulo: "Ayudas para hacerte autónomo: Comunitat Valenciana, Murcia y Madrid",
+    resumen: "La tarifa plana estatal y lo que añade cada comunidad: la Tarifa Cero de Madrid, la Cuota Cero Ampliada de Murcia y qué hay en la Comunitat Valenciana.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
     slug: "cierre-del-ano-autonomos",
     titulo: "Cierre del año para autónomos: qué hacer antes del 31 de diciembre",
     resumen: "Facturas de diciembre, gastos y amortizaciones, plan de pensiones hasta 5.750 €, base de cotización, donativos y los plazos de enero.",
@@ -188,6 +195,27 @@ export const guias: Guia[] = [
     resumen: "Precios publicados, Renta, permanencia y programa de seis gestorías online, y seis preguntas antes de contratar.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
+  },
+  {
+    slug: "alternativas-taxdown",
+    titulo: "Alternativas a TaxDown para autónomos: precios y qué incluye cada una",
+    resumen: "Qué ofrece TaxDown a autónomos, cuándo encaja y qué otras gestorías online mirar si buscas teléfono, Renta incluida o un asesor fijo.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
+    slug: "alternativas-taxfix",
+    titulo: "Alternativas a Taxfix para autónomos: precios y qué incluye cada una",
+    resumen: "Qué ofrece Taxfix a autónomos en sus planes Pro, Premium y Total, y qué otras gestorías online mirar según lo que necesites.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
+    slug: "alternativas-declarando",
+    titulo: "Alternativas a Declarando para autónomos: precios y qué incluye cada una",
+    resumen: "La diferencia entre los planes de Declarando con y sin presentación de impuestos, y qué otras gestorías online mirar.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
   },
   {
     slug: "cuanto-cuesta-una-gestoria",

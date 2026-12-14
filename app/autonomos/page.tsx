@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
+import { Garantia, Seguimiento } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
+import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { ProximoPlazo } from "@/components/ProximoPlazo";
 import { Check } from "@/components/Iconos";
 import { prices, site, whatsappLink } from "@/lib/site";
@@ -176,7 +177,7 @@ export default function Autonomos() {
                   Escríbenos por WhatsApp
                 </a>
               </div>
-              <p className="portada-condiciones">La Renta va dentro de la cuota, no hay permanencia y, si el primer mes no te convence, no lo pagas.</p>
+              <p className="portada-condiciones">La Renta va dentro de la cuota, no hay permanencia y, si la pides, tenemos una reunión al mes contigo.</p>
             </div>
             <ProximoPlazo />
           </div>
@@ -396,7 +397,7 @@ export default function Autonomos() {
                 {prices.autonomoMes} €<small>al mes + IVA</small>
               </p>
               <p className="precio-nota">Sin permanencia. Si te vas, te entregamos toda tu documentación.</p>
-              <GarantiaPrimerMes clase="garantia-destacada" />
+              <Seguimiento clase="garantia-destacada" />
               <Garantia clase="garantia-destacada" />
               <p style={{ marginTop: "1.5rem" }}>
                 <Link className="boton boton-claro" href="/empezar/?plan=autonomo">
@@ -466,6 +467,7 @@ export default function Autonomos() {
                 Cuéntanos a qué te dedicas y qué te preocupa. Te contestamos en 24 horas laborables, y la primera
                 conversación es gratuita.
               </p>
+              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="autonomo" />
           </div>

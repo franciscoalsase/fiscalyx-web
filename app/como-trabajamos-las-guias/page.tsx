@@ -13,6 +13,14 @@ export const metadata: Metadata = {
 // Fe de erratas: cada corrección de una cifra o de una regla, con su fecha. Lo más reciente, arriba.
 const erratas: { fecha: string; iso: string; pagina: string; ruta: string; texto: string }[] = [
   {
+    fecha: "14 de diciembre de 2026",
+    iso: "2026-12-14",
+    pagina: "Comparativa de gestorías online",
+    ruta: "/guias/comparativa-gestorias-online/",
+    texto:
+      "Declarando: decíamos que el plan con presentación de impuestos empezaba en 29,90 € al mes en plan anual. Ese precio es el de su plan sin presentación; con presentación, empieza en 49,90 €. Actualizamos también TaxDown y Taxfix con sus precios de hoy y añadimos Finlai.",
+  },
+  {
     fecha: "2 de diciembre de 2026",
     iso: "2026-12-02",
     pagina: "Calendario fiscal de 2027",

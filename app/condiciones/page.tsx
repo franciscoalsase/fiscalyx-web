@@ -41,12 +41,6 @@ export default function Condiciones() {
         documentación. Los encargos puntuales, como la Renta con criptomonedas o una regularización, terminan cuando
         entregamos el trabajo presupuestado.
       </p>
-      <p>
-        Garantía del primer mes en el plan de autónomos: si te das de baja avisándonos por escrito dentro del primer mes,
-        no te cobramos la cuota de ese mes. Si en ese tiempo ya te habíamos dado de alta en Hacienda y en la Seguridad
-        Social, solo te cobramos ese trámite, {prices.altaSiBajaPrimerMes} € + IVA. Los modelos que hayamos presentado por
-        ti quedan presentados.
-      </p>
 
       <h2>Qué necesitamos de ti</h2>
       <p>
@@ -57,9 +51,9 @@ export default function Condiciones() {
 
       <h2>Nuestra responsabilidad</h2>
       <p>
-        Si por un error nuestro tienes que pagar un recargo o una sanción de Hacienda, los pagamos nosotros. No cubre los
-        fallos que vengan de datos o documentos que no nos llegaron a tiempo, ni el impuesto que ya te correspondía
-        pagar. Contamos con un seguro de responsabilidad civil profesional.
+        Si por un error nuestro, una vez demostrado, tienes que pagar un recargo o una sanción de Hacienda, los pagamos
+        nosotros con nuestro seguro de responsabilidad civil profesional. No cubre los fallos que vengan de datos o
+        documentos que no nos llegaron a tiempo, ni el impuesto que ya te correspondía pagar.
       </p>
 
       <h2>Derecho de desistimiento</h2>

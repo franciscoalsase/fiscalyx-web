@@ -32,8 +32,6 @@ export const prices = {
   nominaMes: 15,
   // Descuento en la Renta con criptomonedas para clientes del plan de autónomos, en %.
   descuentoCripto: 20,
-  // Si se da de baja en el primer mes, no paga la cuota; solo el alta en Hacienda y Seguridad Social si la hicimos.
-  altaSiBajaPrimerMes: 60,
   cripto: [
     {
       name: "Renta con criptomonedas",

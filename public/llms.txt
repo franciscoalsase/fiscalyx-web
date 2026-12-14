@@ -4,7 +4,7 @@
 
 ## Servicios y precios
 
-- [Gestoría para autónomos](https://www.fiscalyx.com/autonomos/): 49 € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado y sin permanencia. Si el primer mes no te convence, no lo pagas.
+- [Gestoría para autónomos](https://www.fiscalyx.com/autonomos/): 49 € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado, seguimiento todo el año con una reunión al mes si el cliente la pide, y sin permanencia.
 - [Gestoría para sociedades](https://www.fiscalyx.com/sociedades/): desde 129 € al mes + IVA. Contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales incluidos en la cuota.
 - [Criptomonedas](https://www.fiscalyx.com/criptomonedas/): Renta con criptomonedas con IVA incluido: 180,29 € (hasta 50 operaciones en 1 o 2 plataformas), 301,29 € (hasta 200), 664,29 € (hasta 2.000), desde 1.149,50 € con DeFi o NFT; 20 % de descuento para clientes del plan de autónomos. Modelo 721 desde 181,50 €; diagnóstico de regularización 72,60 €, descontable. Atendemos a toda España salvo País Vasco y Navarra; en cripto, también Canarias.
 - [Todos los precios](https://www.fiscalyx.com/precios/) y [condiciones de contratación](https://www.fiscalyx.com/condiciones/)
@@ -30,6 +30,7 @@
 
 ## Más guías
 
+- [Ayudas para hacerte autónomo: Comunitat Valenciana, Murcia y Madrid](https://www.fiscalyx.com/guias/ayudas-autonomos/): La tarifa plana estatal y lo que añade cada comunidad: la Tarifa Cero de Madrid, la Cuota Cero Ampliada de Murcia y qué hay en la Comunitat Valenciana.
 - [Deducciones de la Comunitat Valenciana en la Renta 2026](https://www.fiscalyx.com/guias/deducciones-comunitat-valenciana-renta/): Hijos, alquiler, vivienda, dentista, gimnasio y música: importes, límites de renta y cómo no dejarte ninguna.
 - [Pérdidas con criptomonedas: cómo compensarlas](https://www.fiscalyx.com/guias/compensar-perdidas-criptomonedas/): Cómo restar tus pérdidas de las ganancias de este año y de los cuatro siguientes, y por qué diciembre es el momento de revisarlo.
 - [Calendario fiscal de 2027 para autónomos y sociedades](https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/): Todos los plazos del año, mes a mes, y un calendario para descargar en el móvil con aviso cinco días antes de cada uno.
@@ -43,6 +44,9 @@
 - [Kraken y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/kraken-hacienda/): Qué llega a Hacienda desde Irlanda con DAC8, los dos archivos que hay que descargar y cómo declarar staking y futuros.
 - [Bitpanda y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/bitpanda-hacienda/): Criptomonedas, planes de ahorro, acciones y metales: qué tributa de cada uno y cómo sacar tu historial de Bitpanda.
 - [Gestorías online para autónomos: comparativa de precios](https://www.fiscalyx.com/guias/comparativa-gestorias-online/): Precios publicados, Renta, permanencia y programa de seis gestorías online, y seis preguntas antes de contratar.
+- [Alternativas a TaxDown para autónomos: precios y qué incluye cada una](https://www.fiscalyx.com/guias/alternativas-taxdown/): Qué ofrece TaxDown a autónomos, cuándo encaja y qué otras gestorías online mirar si buscas teléfono, Renta incluida o un asesor fijo.
+- [Alternativas a Taxfix para autónomos: precios y qué incluye cada una](https://www.fiscalyx.com/guias/alternativas-taxfix/): Qué ofrece Taxfix a autónomos en sus planes Pro, Premium y Total, y qué otras gestorías online mirar según lo que necesites.
+- [Alternativas a Declarando para autónomos: precios y qué incluye cada una](https://www.fiscalyx.com/guias/alternativas-declarando/): La diferencia entre los planes de Declarando con y sin presentación de impuestos, y qué otras gestorías online mirar.
 - [Cómo darse de alta como autónomo, paso a paso](https://www.fiscalyx.com/guias/darse-de-alta-autonomo/): El orden correcto: paro, modelo 036, Seguridad Social, tarifa plana, licencias y primera factura, con los errores que más caros salen.
 - [Cómo facturar a clientes extranjeros siendo autónomo](https://www.fiscalyx.com/guias/facturar-clientes-extranjeros/): Cuándo la factura lleva IVA y cuándo no, el ROI, el modelo 349 y por qué puede tocarte el 130.
 - [El IRPF por comunidades en 2026](https://www.fiscalyx.com/guias/irpf-por-comunidades-2026/): La escala autonómica de cada comunidad, ordenada de menor a mayor: tramos, tipo mínimo y máximo, y el máximo sumando la estatal.
@@ -56,6 +60,7 @@
 
 - [Calculadora trimestral para autónomos](https://www.fiscalyx.com/calculadora-autonomos/): Modelo 303 (IVA) y Modelo 130 (IRPF) de un trimestre.
 - [Calculadora de la cuota de autónomos](https://www.fiscalyx.com/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2026.
+- [Calculadora de factura de autónomo](https://www.fiscalyx.com/calculadora-factura-autonomo/): IVA, retención de IRPF, total de la factura y lo que se cobra, o cuánto facturar para cobrar una cantidad.
 - [Calculadora autónomo o SL](https://www.fiscalyx.com/calculadora-autonomo-o-sociedad/): impuestos y cotizaciones en cada caso.
 - [Calculadora de criptomonedas con FIFO](https://www.fiscalyx.com/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada.
 

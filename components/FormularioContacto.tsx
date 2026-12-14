@@ -3,17 +3,18 @@ import { site } from "@/lib/site";
 type Tema = "autonomo" | "sociedad" | "cripto" | "paro" | "otro";
 
 // Envío con JavaScript mínimo: sin React en el navegador.
-const script = `(function(){
+export const scriptFormularios = `(function(){
+  if(window.__fxForm) return; window.__fxForm=1;
   document.addEventListener("submit",function(e){
     var f=e.target; if(!f||!f.matches||!f.matches("form[data-formspree]")) return;
     e.preventDefault();
-    var boton=f.querySelector("button[type=submit]"), error=f.querySelector(".estado-error");
+    var boton=f.querySelector("button[type=submit]"), error=f.querySelector(".estado-error"), texto=boton.textContent;
     if(f.elements._gotcha&&f.elements._gotcha.value) return;
     boton.disabled=true; boton.textContent="Enviando…"; if(error) error.hidden=true;
     fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
       .then(function(r){ if(!r.ok) throw new Error();
-        location.href="/gracias/?desde=contacto"; })
-      .catch(function(){ boton.disabled=false; boton.textContent="Enviar mensaje"; if(error) error.hidden=false; });
+        location.href="/gracias/?desde="+(f.getAttribute("data-desde")||"contacto"); })
+      .catch(function(){ boton.disabled=false; boton.textContent=texto; if(error) error.hidden=false; });
   });
 })();`;
 
@@ -87,7 +88,7 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
           <a href="/privacidad/">política de privacidad</a>.
         </p>
       </form>
-      <script id="formulario" dangerouslySetInnerHTML={{ __html: script }} />
+      <script id="formulario" dangerouslySetInnerHTML={{ __html: scriptFormularios }} />
     </>
   );
 }

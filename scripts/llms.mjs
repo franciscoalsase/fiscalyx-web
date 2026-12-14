@@ -66,7 +66,7 @@ const txt = `# Fiscalyx
 
 ## Servicios y precios
 
-- [Gestoría para autónomos](${U}/autonomos/): ${autonomo} € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado y sin permanencia. Si el primer mes no te convence, no lo pagas.
+- [Gestoría para autónomos](${U}/autonomos/): ${autonomo} € al mes + IVA. Trimestrales (303, 130, 111, 115), resúmenes anuales (390, 190, 180, 347) y la declaración de la Renta del titular, hasta 100 facturas al trimestre. Economista colegiado asignado, seguimiento todo el año con una reunión al mes si el cliente la pide, y sin permanencia.
 - [Gestoría para sociedades](${U}/sociedades/): desde ${sociedad} € al mes + IVA. Contabilidad, impuestos trimestrales, Impuesto sobre Sociedades y cuentas anuales incluidos en la cuota.
 - [Criptomonedas](${U}/criptomonedas/): Renta con criptomonedas con IVA incluido: ${precios[0]} (hasta 50 operaciones en 1 o 2 plataformas), ${precios[1]} (hasta 200), ${precios[2]} (hasta 2.000), ${precios[3]} con DeFi o NFT; ${descuento} % de descuento para clientes del plan de autónomos. Modelo 721 ${precios[4]}; diagnóstico de regularización ${precios[5]}, descontable. Atendemos a toda España salvo País Vasco y Navarra; en cripto, también Canarias.
 - [Todos los precios](${U}/precios/) y [condiciones de contratación](${U}/condiciones/)
@@ -83,6 +83,7 @@ ${resto.map(linea).join("\n")}
 
 - [Calculadora trimestral para autónomos](${U}/calculadora-autonomos/): Modelo 303 (IVA) y Modelo 130 (IRPF) de un trimestre.
 - [Calculadora de la cuota de autónomos](${U}/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2026.
+- [Calculadora de factura de autónomo](${U}/calculadora-factura-autonomo/): IVA, retención de IRPF, total de la factura y lo que se cobra, o cuánto facturar para cobrar una cantidad.
 - [Calculadora autónomo o SL](${U}/calculadora-autonomo-o-sociedad/): impuestos y cotizaciones en cada caso.
 - [Calculadora de criptomonedas con FIFO](${U}/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada.
 

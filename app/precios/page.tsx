@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, GarantiaPrimerMes } from "@/components/Garantia";
+import { Garantia, Seguimiento } from "@/components/Garantia";
 import { Ticket } from "@/components/Ticket";
 import { prices, whatsappLink } from "@/lib/site";
 
@@ -131,7 +131,7 @@ export default function Precios() {
                     <li>Alta en Hacienda y Seguridad Social</li>
                     <li>Asesor asignado, WhatsApp y llamada trimestral</li>
                     <li>Hasta 100 facturas al trimestre</li>
-                    <li>Si el primer mes no te convence, no lo pagas (solo el alta, {prices.altaSiBajaPrimerMes} € + IVA, si ya la hicimos)</li>
+                    <li>Seguimiento y reunión al mes, si la pides</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=autonomo">Calcular y empezar como autónomo</Link>
                 </li>
@@ -153,6 +153,7 @@ export default function Precios() {
                     <li>Impuesto sobre Sociedades</li>
                     <li>Cuentas anuales, acta y depósito</li>
                     <li>Asesor asignado, WhatsApp y llamada trimestral</li>
+                    <li>Seguimiento y reunión al mes, si la pides</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=sociedad">Calcular y empezar con tu SL</Link>
                 </li>
@@ -197,7 +198,7 @@ export default function Precios() {
                 Los requerimientos e inspecciones van aparte, con el precio por escrito antes de empezar.
               </p>
             </div>
-            <GarantiaPrimerMes clase="garantia-destacada" />
+            <Seguimiento clase="garantia-destacada" />
             <Garantia clase="garantia-destacada" />
             </div>
           </div>
