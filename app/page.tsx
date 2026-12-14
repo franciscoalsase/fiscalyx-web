@@ -7,7 +7,8 @@ import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
 import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { FichaProfesional } from "@/components/FichaProfesional";
-import { AvisoTrimestre, ResumenAnio } from "@/components/Documentos";
+import { ResumenAnio } from "@/components/Documentos";
+import { MovilChat } from "@/components/MovilChat";
 import { MapaIrpf } from "@/components/MapaIrpf";
 import { prices, site, whatsappLink } from "@/lib/site";
 
@@ -49,18 +50,18 @@ export default function Inicio() {
     <>
       <Cabecera actual="/" />
       <main id="contenido">
-        <section className="portada portada-inicio">
+        <section className="portada portada-inicio portada-clara">
           <div className="contenedor">
             <div className="portada-texto">
+              <p className="portada-credencial">Economista colegiado n.º {site.colegiado} y colaboradores sociales de la Agencia Tributaria</p>
               <h1>Tu gestoría online: sabrás lo que pagas <span className="trazo">antes</span> de que llegue el trimestre</h1>
               <p className="entradilla">
-                Llevamos los impuestos y la contabilidad de autónomos y sociedades de toda España. Te decimos cuánto vas a
-                pagar antes de cada trimestre y presentamos con tu visto bueno. Para autónomos, {prices.autonomoMes} € al mes
-                + IVA, con la Renta incluida y sin permanencia. Y si además inviertes en criptomonedas, tu Renta con cripto la
-                hace el mismo asesor.
+                Llevamos los impuestos de autónomos y sociedades de toda España. Te escribe siempre la misma persona: antes de
+                presentar, te dice cuánto sale y, si quieres, os veis una vez al mes para repasar tus números. Autónomos,{" "}
+                {prices.autonomoMes} € al mes + IVA con la Renta incluida.
               </p>
             </div>
-            <AvisoTrimestre />
+            <MovilChat />
             <div className="portada-acciones">
               <div className="acciones">
                 <Link className="boton boton-principal" href="/empezar/">
@@ -69,16 +70,48 @@ export default function Inicio() {
                 <a className="enlace-sencillo" href={whatsappLink("Hola, vengo de la web de Fiscalyx y quiero saber si podéis llevar mis impuestos.")} target="_blank" rel="nofollow noopener noreferrer">
                   Escríbenos por WhatsApp
                 </a>
+                <a className="enlace-sencillo" href="#llamada">
+                  o te llamamos
+                </a>
               </div>
-              <p className="portada-condiciones">Pagas mes a mes y te puedes ir cuando quieras.</p>
-              <p className="confianza">
-              Quien dirige Fiscalyx, graduado en Economía, lleva <strong>10 años</strong> con los impuestos de autónomos y
-              empresas. Somos <strong>colaboradores sociales de la Agencia Tributaria</strong>, presentamos
-              ante las haciendas autonómicas con certificado digital, estamos <strong>autorizados en el Sistema RED</strong> de la Seguridad Social y, si un error nuestro te
-              cuesta un recargo, <strong>lo pagamos nosotros</strong> (está en nuestras{" "}
-              <Link href="/condiciones/">condiciones</Link>).
-            </p>
+              <p className="portada-condiciones">
+                Sin permanencia. Si un error nuestro te cuesta un recargo, lo pagamos nosotros (está en nuestras{" "}
+                <Link href="/condiciones/">condiciones</Link>).
+              </p>
             </div>
+          </div>
+        </section>
+
+        <section className="franja-sellos" aria-label="Quién lleva tus impuestos">
+          <div className="contenedor">
+            <ul className="sellos">
+              <li>
+                <span>
+                  <b>Economista colegiado</b>
+                  N.º {site.colegiado} del Colegio de Economistas de Alicante, graduado en Economía y con 10 años con los
+                  impuestos de autónomos y empresas.
+                </span>
+              </li>
+              <li>
+                <span>
+                  <b>Colaboradores de Hacienda</b>
+                  Presentamos tus impuestos por el convenio del Colegio con la Agencia Tributaria, y ante las haciendas
+                  autonómicas con certificado digital.
+                </span>
+              </li>
+              <li>
+                <span>
+                  <b>Autorizados en el Sistema RED</b>
+                  Tus altas, bajas y nóminas en la Seguridad Social, sin que tengas que ir a ninguna oficina.
+                </span>
+              </li>
+              <li>
+                <span>
+                  <b>Si nos equivocamos, pagamos</b>
+                  Recargos y sanciones por un error nuestro demostrado, cubiertos por nuestro seguro de responsabilidad civil.
+                </span>
+              </li>
+            </ul>
           </div>
         </section>
 
