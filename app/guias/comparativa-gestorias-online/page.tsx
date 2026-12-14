@@ -52,14 +52,6 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
     fuente: "https://www.billeo.es/local/gestoria-agres",
   },
   {
-    nombre: "Finlai",
-    precio: "Gold, 49,90 € al mes; un 15 % menos en pago anual",
-    renta: "Incluida en todos sus planes",
-    permanencia: "No",
-    software: "App propia con facturación, banco y correo conectados",
-    fuente: "https://www.finlai.es/precios",
-  },
-  {
     nombre: "Fiscalyx",
     precio: `${prices.autonomoMes} € al mes`,
     renta: "Incluida, la del titular",
@@ -88,7 +80,7 @@ export default function ComparativaGestorias() {
       <h2>Lo que publica cada una</h2>
       <p>
         Precios sin IVA, tal como aparecen en sus webs, revisados el 14 de diciembre de 2026, sin contar promociones de los primeros meses.
-        Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las siete, así que tómalo como
+        Cambian a menudo: compruébalos en su página antes de decidir. Nosotros somos una de las seis, así que tómalo como
         lo que es, una comparativa hecha por un competidor, pero con las fuentes a la vista.
       </p>
       <div className="tabla-scroll">

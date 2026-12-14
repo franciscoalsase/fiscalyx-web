@@ -1,7 +1,7 @@
 // Precios publicados por otras gestorías online, sin IVA, revisados el 14 de diciembre de 2026.
 // Se usan en las páginas de alternativas. Si cambian, se actualizan aquí y en la comparativa.
 export type Competidor = {
-  id: "taxdown" | "taxfix" | "declarando" | "finlai" | "infoautonomos" | "fiscalyx";
+  id: "taxdown" | "taxfix" | "declarando" | "infoautonomos" | "fiscalyx";
   nombre: string;
   precio: string;
   diferencia: string;
@@ -31,13 +31,6 @@ export const competidores: Competidor[] = [
     precio: "Desde 49,90 € al mes con presentación de impuestos",
     diferencia: "Sus planes desde 29,90 € no presentan tus impuestos. Renta automatizada salvo en Premium (99,90 €).",
     fuente: "https://declarando.es/precios",
-  },
-  {
-    id: "finlai",
-    nombre: "Finlai",
-    precio: "Desde 49,90 € al mes",
-    diferencia: "App propia con banco y correo conectados y Renta incluida. Un 15 % menos si pagas el año entero.",
-    fuente: "https://www.finlai.es/precios",
   },
   {
     id: "infoautonomos",
