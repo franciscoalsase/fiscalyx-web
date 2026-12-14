@@ -38,7 +38,7 @@ export const prices = {
       detail:
         "Informe de trazabilidad, cálculo de ganancias y pérdidas, presentación de la Renta y archivo para justificarlo.",
       tiers: [
-        { label: "Hasta 50 operaciones en 1 o 2 plataformas, sin staking ni DeFi", price: "180,29 €", total: 180.29 },
+        { label: "Hasta 50 operaciones en 1 o 2 plataformas, sin staking ni DeFi", price: "179 €", total: 179 },
         { label: "Hasta 200 operaciones", price: "301,29 €", total: 301.29 },
         { label: "Hasta 2.000 operaciones", price: "664,29 €", total: 664.29 },
         { label: "Más de 2.000 operaciones, DeFi o NFT", price: "desde 1.149,50 €", total: 1149.5, criterio: "Depende de los protocolos y monederos; te damos el precio cerrado por escrito antes de empezar." },

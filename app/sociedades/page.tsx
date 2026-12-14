@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { Garantia, Seguimiento } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
-import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { LineaAnio, type MesAnio } from "@/components/LineaAnio";
 import { Check } from "@/components/Iconos";
 import { CierreEjercicio } from "@/components/CierreEjercicio";
@@ -179,58 +179,6 @@ export default function Sociedades() {
           </div>
         </section>
 
-        <section className="seccion" aria-labelledby="julio-sl">
-          <div className="contenedor">
-            <div className="cabeza-seccion">
-              <h2 id="julio-sl">Sin factura extra en julio</h2>
-              <p>
-                En julio toca el Impuesto sobre Sociedades y el depósito de las cuentas anuales, y es cuando algunas
-                gestorías pasan una factura aparte. Con nosotros, el cierre del año va dentro de la cuota.
-              </p>
-            </div>
-            <div className="tabla-scroll" tabIndex={0}>
-              <table className="tabla comparar">
-                <thead>
-                  <tr>
-                    <th scope="col">
-                      <span className="visualmente-oculto">Concepto</span>
-                    </th>
-                    <th scope="col">Lo publicado por otras gestorías online (revisado el 2/12/2026)</th>
-                    <th scope="col" className="comparar-nos">Fiscalyx</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Contabilidad y trimestrales</th>
-                    <td>En la cuota</td>
-                    <td className="comparar-nos">En la cuota</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Impuesto sobre Sociedades (Modelo 200)</th>
-                    <td>A veces aparte, o con condiciones</td>
-                    <td className="comparar-nos">En la cuota</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Cuentas anuales y legalización de libros</th>
-                    <td>Muchas veces aparte</td>
-                    <td className="comparar-nos">En la cuota; solo pagas los aranceles del Registro</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Quién te atiende</th>
-                    <td>Depende del plan; a menudo, por chat</td>
-                    <td className="comparar-nos">Un economista colegiado asignado</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="nota-fuente">
-              Comparación con las tarifas y condiciones publicadas por gestorías online para sociedades, revisadas el 2 de diciembre de 2026. Para
-              autónomos, el detalle de cada gestoría está en la{" "}
-              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link>.
-            </p>
-          </div>
-        </section>
-
         <section className="seccion seccion-verde" aria-labelledby="precio-sl">
           <div className="contenedor precio">
             <div>
@@ -289,14 +237,7 @@ export default function Sociedades() {
             <div className="cabeza-seccion">
               <h2 id="preguntas-sl">Dudas sobre llevar tu sociedad</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <GuiasRelacionadas slugs={["autonomo-o-sociedad", "factura-electronica-verifactu", "cobrar-de-tu-sociedad", "cuentas-anuales-sociedad"]} />
             <p style={{ marginTop: "2rem" }}>
               ¿Aún no tienes la sociedad? <Link href="/constituir-sociedad/">Te ayudamos a constituirla</Link>. ¿No sabes si te compensa? <Link href="/calculadora-autonomo-o-sociedad/">Compáralo en un minuto</Link>. ¿Eres
@@ -313,7 +254,6 @@ export default function Sociedades() {
                 A qué se dedica, cuántas facturas emite y recibe al mes y si tiene trabajadores. Te contestamos con una
                 cuota cerrada en 24 horas laborables.
               </p>
-              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="sociedad" />
           </div>

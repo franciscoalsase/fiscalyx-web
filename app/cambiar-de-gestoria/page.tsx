@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { FormularioContacto } from "@/components/FormularioContacto";
-import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { Check } from "@/components/Iconos";
 import { whatsappLink } from "@/lib/site";
 
@@ -169,14 +169,7 @@ export default function CambiarDeGestoria() {
             <div className="cabeza-seccion">
               <h2 id="cambio-preguntas">Dudas sobre el cambio</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
           </div>
         </section>
 
@@ -188,7 +181,6 @@ export default function CambiarDeGestoria() {
                 Qué haces, cuántas facturas tienes al trimestre y qué te gustaría que cambiara. Te respondemos en 24 horas
                 laborables con el precio.
               </p>
-              <FormularioLlamada />
             </div>
             <FormularioContacto />
           </div>

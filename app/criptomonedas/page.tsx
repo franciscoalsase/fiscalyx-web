@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
-import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { PresupuestoCripto } from "@/components/PresupuestoCripto";
 import { ExtractoInforme } from "@/components/ExtractoInforme";
 import { prices, whatsappLink } from "@/lib/site";
@@ -187,14 +187,7 @@ export default function Criptomonedas() {
             <div className="cabeza-seccion">
               <h2 id="preguntas-cripto">Dudas frecuentes</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <GuiasRelacionadas slugs={["vender-criptomonedas-fin-de-ano", "impuestos-vender-bitcoin", "binance-hacienda", "regularizar-criptomonedas", "permutas-criptomonedas-fifo", "compensar-perdidas-criptomonedas", "modelo-721", "staking-defi-impuestos", "retirar-dinero-binance-hacienda", "coinbase-hacienda", "bit2me-hacienda", "kraken-hacienda", "bitpanda-hacienda"]} />
           </div>
         </section>
@@ -207,7 +200,6 @@ export default function Criptomonedas() {
                 Qué exchanges usas, cuántas operaciones haces más o menos y de qué años. Te respondemos con un
                 presupuesto en 24 horas laborables.
               </p>
-              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="cripto" />
           </div>

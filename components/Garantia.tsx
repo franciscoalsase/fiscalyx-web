@@ -13,9 +13,8 @@ export function Garantia({ clase = "" }: { clase?: string }) {
 export function Seguimiento({ clase = "" }: { clase?: string }) {
   return (
     <p className={`garantia garantia-mes ${clase}`.trim()}>
-      <strong>No solo presentamos tus impuestos.</strong> Seguimos cómo va tu negocio durante todo el año y, si la pides,
-      tenemos una reunión al mes por videollamada para ver tus números, lo que conviene apartar para impuestos y qué te
-      interesa hacer.
+      <strong>No solo presentamos tus impuestos.</strong> Seguimos tu negocio todo el año y, si la pides, hacemos una
+      reunión al mes por videollamada.
     </p>
   );
 }

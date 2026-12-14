@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { FormularioContacto } from "@/components/FormularioContacto";
@@ -220,14 +221,7 @@ export default function CapitalizarParo() {
             <div className="cabeza-seccion">
               <h2 id="paro-preguntas">Dudas sobre el pago único</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <p className="nota-fuente" style={{ marginTop: "2rem" }}>
               Requisitos según la información del Servicio Público de Empleo Estatal (SEPE) sobre el pago único,
               revisada en noviembre de 2026. La exención en el IRPF está en el artículo 7.n de la Ley del IRPF.

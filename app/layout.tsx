@@ -43,14 +43,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   authors: [{ name: site.owner, url: `${site.url}/quienes-somos/` }],
   title: {
-    default: "Gestoría y asesoría online de economistas colegiados | Fiscalyx",
+    default: "Gestoría online para autónomos y sociedades | Fiscalyx",
     template: "%s | Fiscalyx",
   },
   description:
     "Gestoría online para autónomos y SL con un economista colegiado asignado. Renta incluida y sin permanencia, desde 49 €/mes + IVA. También tu Renta con cripto.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Gestoría y asesoría online de economistas colegiados | Fiscalyx",
+    title: "Gestoría online para autónomos y sociedades | Fiscalyx",
     description:
       "Economistas colegiados. Impuestos y contabilidad por una cuota fija, con un asesor asignado.",
     url: site.url,

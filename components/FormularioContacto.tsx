@@ -5,6 +5,12 @@ type Tema = "autonomo" | "sociedad" | "cripto" | "paro" | "otro";
 // Envío con JavaScript mínimo: sin React en el navegador.
 export const scriptFormularios = `(function(){
   if(window.__fxForm) return; window.__fxForm=1;
+  document.addEventListener("change",function(e){
+    var c=e.target; if(!c||c.name!=="llamar") return;
+    var f=c.form, t=f.elements.telefono, m=f.elements.mensaje;
+    if(t) t.required=c.checked; if(m) m.required=!c.checked;
+    f.setAttribute("data-desde", c.checked ? "llamada" : "contacto");
+  });
   document.addEventListener("submit",function(e){
     var f=e.target; if(!f||!f.matches||!f.matches("form[data-formspree]")) return;
     e.preventDefault();
@@ -22,7 +28,9 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
   return (
     <>
       <form
+        id="llamada"
         className="formulario"
+        data-desde="contacto"
         action={`https://formspree.io/f/${site.formspreeId}`}
         method="POST"
         data-formspree=""
@@ -34,9 +42,24 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
           </div>
           <div className="campo">
             <label htmlFor="telefono">
-              Teléfono <span className="ayuda">(opcional)</span>
+              Teléfono <span className="ayuda">(si quieres que te llamemos)</span>
             </label>
             <input id="telefono" name="telefono" type="tel" autoComplete="tel" />
+          </div>
+        </div>
+
+        <div className="campo campo-llamar">
+          <label className="casilla" htmlFor="llamar">
+            <input id="llamar" name="llamar" type="checkbox" value="sí" />
+            Prefiero que me llaméis
+          </label>
+          <div className="solo-llamada">
+            <label htmlFor="cuando">Cuándo te viene mejor</label>
+            <select id="cuando" name="cuando" defaultValue="cuanto-antes">
+              <option value="cuanto-antes">Cuanto antes</option>
+              <option value="manana">Por la mañana (9:00 a 14:00)</option>
+              <option value="tarde">Por la tarde (16:00 a 17:30)</option>
+            </select>
           </div>
         </div>
 

@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { Garantia, Seguimiento } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
 import { FormularioContacto } from "@/components/FormularioContacto";
-import { FormularioLlamada } from "@/components/FormularioLlamada";
 import { ProximoPlazo } from "@/components/ProximoPlazo";
 import { Check } from "@/components/Iconos";
 import { prices, site, whatsappLink } from "@/lib/site";
@@ -265,80 +265,6 @@ export default function Autonomos() {
           </div>
         </section>
 
-        <section className="seccion seccion-banda" aria-labelledby="perfiles-aut">
-          <div className="contenedor">
-            <div className="cabeza-seccion">
-              <h2 id="perfiles-aut">Autónomos de todo tipo</h2>
-              <p>Lo que cambia de un caso a otro son los modelos que te tocan y los gastos que puedes deducir.</p>
-            </div>
-            <ul className="lista-incluye lista-incluye-doble">
-              {perfiles.map((i) => (
-                <li key={i.t}>
-                  <Check />
-                  <div>
-                    <strong>{i.t}</strong>
-                    <br />
-                    <span>{i.d}</span>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className="seccion" aria-labelledby="ejemplo-aut">
-          <div className="contenedor texto-estrecho">
-            <h2 id="ejemplo-aut">Un trimestre de un autónomo, en euros</h2>
-            <p style={{ marginTop: "1rem" }}>
-              Una consultora que trabaja para empresas factura 12.000 € en el trimestre y gasta 1.500 € en programas,
-              material y formación. Sus clientes le retienen el 15 %. Es un ejemplo con cifras inventadas, pero así
-              es la cuenta que le hacemos:
-            </p>
-            <div className="tabla-scroll" style={{ marginTop: "1.25rem" }} tabIndex={0}>
-              <table className="tabla tabla-guia">
-                <caption className="visualmente-oculto">Ejemplo de un trimestre de una autónoma que factura con retención</caption>
-                <tbody>
-                  <tr>
-                    <th scope="row">Facturado sin IVA</th>
-                    <td className="importe">12.000&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">IVA que cobra (21 %)</th>
-                    <td className="importe">+2.520&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Retención que le quitan sus clientes (15 %)</th>
-                    <td className="importe">−1.800&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Lo que le llega al banco</th>
-                    <td className="importe">12.720&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">IVA de sus gastos (21 % de 1.500 €)</th>
-                    <td className="importe">315&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Modelo 303: 2.520 € menos 315 €</th>
-                    <td className="importe">2.205&nbsp;€</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Modelo 130</th>
-                    <td className="importe">No lo presenta</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p style={{ marginTop: "1.25rem" }}>
-              No presenta el 130 porque el año anterior al menos el 70 % de sus ingresos llevó retención: los 1.800 € los adelantan
-              sus clientes a Hacienda y cuentan como pagados en su Renta. Lo que sí tiene que tener apartado son los
-              2.205 € del IVA, que se pagan el día 20 del mes siguiente al trimestre. Si se acaba de dar de alta, sus
-              facturas pueden llevar el 7 % de retención ese año y los dos siguientes, y entonces le llega más dinero
-              ahora y paga más en la Renta.
-            </p>
-          </div>
-        </section>
-
         <section className="seccion" aria-labelledby="empezar-aut">
           <div className="contenedor">
             <div className="cabeza-seccion">
@@ -444,14 +370,7 @@ export default function Autonomos() {
             <div className="cabeza-seccion">
               <h2 id="preguntas-aut">Dudas de autónomos antes de empezar</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "renta-autonomos", "requerimiento-hacienda", "gastos-deducibles-autonomos", "cuota-autonomos-2027", "factura-electronica-verifactu"]} />
             <p style={{ marginTop: "2rem" }}>
               ¿Tienes una sociedad? <Link href="/sociedades/">Mira el plan de sociedades</Link>.
@@ -467,7 +386,6 @@ export default function Autonomos() {
                 Cuéntanos a qué te dedicas y qué te preocupa. Te contestamos en 24 horas laborables, y la primera
                 conversación es gratuita.
               </p>
-              <FormularioLlamada />
             </div>
             <FormularioContacto temaInicial="autonomo" />
           </div>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { Garantia, Seguimiento } from "@/components/Garantia";
@@ -79,7 +80,7 @@ export default function Precios() {
             <div>
               <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, <span className="trazo">por escrito</span> y sin permanencia</h1>
               <p className="entradilla">
-                Cuota fija mensual para autónomos y sociedades, y un precio por caso para criptomonedas, que te damos antes de empezar. Las cuotas de autónomos y sociedades, sin IVA; las de criptomonedas, con el IVA incluido.
+                Cuota fija mensual, más IVA, para autónomos y sociedades. Criptomonedas, un precio por caso con el IVA ya incluido.
               </p>
             </div>
             <ol className="precio-pasos">
@@ -219,37 +220,6 @@ export default function Precios() {
           </div>
         </section>
 
-        <section className="seccion" aria-labelledby="detalle-precios">
-          <div className="contenedor">
-            <div className="cabeza-seccion">
-              <h2 id="detalle-precios">Qué entra en cada cuota, línea a línea</h2>
-              <p>Para que compares con cualquier otro presupuesto sin letra pequeña.</p>
-            </div>
-            <div className="tabla-scroll" tabIndex={0}>
-              <table className="tabla comparar tabla-planes">
-                <thead>
-                  <tr>
-                    <th scope="col">
-                      <span className="visualmente-oculto">Concepto</span>
-                    </th>
-                    <th scope="col">Autónomo</th>
-                    <th scope="col">Sociedad limitada</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {detalle.map(([c, a, sl]) => (
-                    <tr key={c}>
-                      <th scope="row">{c}</th>
-                      <td>{a}</td>
-                      <td>{sl}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
         <section className="seccion seccion-banda" aria-labelledby="anual-precios">
           <div className="contenedor">
             <div className="cabeza-seccion">
@@ -315,14 +285,7 @@ export default function Precios() {
             <div className="cabeza-seccion">
               <h2 id="preguntas-precios">Dudas sobre los precios</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <p style={{ marginTop: "2rem" }}>
               ¿Comparando presupuestos? Te explicamos <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría en un año completo</Link>, con lo que suele ir aparte, y tienes una{" "}
               <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link> con sus precios publicados.

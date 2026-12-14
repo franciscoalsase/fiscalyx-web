@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Foto, type NombreFoto } from "@/components/Foto";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { FormularioContacto } from "@/components/FormularioContacto";
@@ -215,14 +216,7 @@ export function PaginaLocal({
             <div className="cabeza-seccion">
               <h2 id="local-preguntas">Preguntas desde {zona}</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
           </div>
         </section>
 

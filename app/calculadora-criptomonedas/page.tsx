@@ -137,26 +137,26 @@ export default function CalculadoraCripto() {
                 <div className="fifo-fila">
                   <label>
                     <span className="fifo-etiqueta">Fecha</span>
-                    <input type="date" required />
+                    <input type="date" required aria-label="Fecha" />
                   </label>
                   <label>
                     <span className="fifo-etiqueta">Operación</span>
-                    <select defaultValue="compra">
+                    <select defaultValue="compra" aria-label="Operación">
                       <option value="compra">Compra</option>
                       <option value="venta">Venta</option>
                     </select>
                   </label>
                   <label>
                     <span className="fifo-etiqueta">Moneda</span>
-                    <input type="text" placeholder="BTC" autoCapitalize="characters" spellCheck={false} />
+                    <input type="text" aria-label="Moneda" placeholder="BTC" autoCapitalize="characters" spellCheck={false} />
                   </label>
                   <label>
                     <span className="fifo-etiqueta">Cantidad</span>
-                    <input type="text" inputMode="decimal" placeholder="0,5" />
+                    <input type="text" inputMode="decimal" aria-label="Cantidad" placeholder="0,5" />
                   </label>
                   <label>
                     <span className="fifo-etiqueta">Importe en €, con comisiones</span>
-                    <input type="text" inputMode="decimal" placeholder="1.200" />
+                    <input type="text" inputMode="decimal" aria-label="Importe en euros, con comisiones" placeholder="1.200" />
                   </label>
                   <button type="button" className="fifo-quitar" aria-label="Quitar esta operación">
                     ×

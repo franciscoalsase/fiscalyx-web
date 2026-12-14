@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { FormularioContacto } from "@/components/FormularioContacto";
@@ -98,14 +99,7 @@ export default function ConstituirSociedad() {
             <div className="cabeza-seccion">
               <h2 id="preguntas-constituir">Dudas antes de constituir la sociedad</h2>
             </div>
-            <dl className="preguntas-abiertas">
-              {preguntas.map((q) => (
-                <div key={q.p}>
-                  <dt>{q.p}</dt>
-                  <dd>{q.r}</dd>
-                </div>
-              ))}
-            </dl>
+            <Preguntas lista={preguntas} />
             <p style={{ marginTop: "2rem" }}>
               Una vez creada, mira <Link href="/sociedades/">qué incluye la gestoría de tu sociedad</Link>.
             </p>
