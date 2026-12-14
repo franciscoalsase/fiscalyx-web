@@ -5,7 +5,7 @@ import { Articulo } from "@/components/Articulo";
 export const metadata: Metadata = {
   title: "Informe de origen de fondos de criptomonedas",
   description:
-    "Qué es el informe de trazabilidad que piden el banco o el notario cuando el dinero viene de criptomonedas, qué incluye, cómo se prepara y qué hacer si faltan datos.",
+    "Cómo justificar ante el banco o el notario el dinero que viene de criptomonedas: qué documentos piden, qué debe llevar el informe de trazabilidad y qué hacer si te retienen una transferencia.",
   alternates: { canonical: "/guias/informe-origen-fondos-criptomonedas/" },
 };
 
@@ -14,7 +14,7 @@ export default function InformeOrigenFondos() {
     <Articulo
       slug="informe-origen-fondos-criptomonedas"
       resumen="Es un informe que sigue tu dinero desde las transferencias con las que compraste criptomonedas hasta la venta que llega a tu banco, con los justificantes de cada paso y lo que has declarado. Lo piden bancos y notarios por la normativa de prevención del blanqueo de capitales."
-      titulo="Informe de origen de fondos de criptomonedas: qué pide el banco"
+      titulo="Informe de origen de fondos de criptomonedas: cómo justificarlo ante el banco"
       entradilla="Cuando sacas una cantidad importante de un exchange o la usas para comprar una vivienda, el banco o el notario te van a preguntar de dónde sale ese dinero. La respuesta es un informe de trazabilidad que siga tus euros desde que entraron hasta que vuelven a tu cuenta. Te contamos qué debe llevar y cómo se prepara."
       tema="Criptomonedas"
       fecha="diciembre de 2026"
@@ -34,6 +34,10 @@ export default function InformeOrigenFondos() {
         {
           p: "¿Es obligatorio tener un informe de origen de fondos?",
           r: "No hay un modelo oficial ni una ley que te obligue a tenerlo. Pero el banco sí está obligado a conocer el origen del dinero que recibe y puede retener una transferencia o limitar tu cuenta hasta que lo justifiques. El informe es la forma ordenada de darle esa justificación.",
+        },
+        {
+          p: "¿Qué documentos pide el banco para justificar dinero de criptomonedas?",
+          r: "Lo habitual es el historial de operaciones de cada exchange, los extractos de las transferencias con las que compraste, los movimientos entre monederos y tus declaraciones de la Renta de los años con ventas. Muchos bancos lo aceptan antes si va ordenado en un informe de trazabilidad firmado por un profesional.",
         },
         {
           p: "¿Quién puede hacer el informe de trazabilidad?",
@@ -77,6 +81,37 @@ export default function InformeOrigenFondos() {
         <li>Al abrir una cuenta en otra entidad y declarar que tu patrimonio viene de criptomonedas.</li>
         <li>Cuando el banco revisa periódicamente tu perfil y ve movimientos que no encajan con tus ingresos.</li>
       </ul>
+
+      <h2>Cómo justificar ante el banco el dinero de tus criptomonedas, paso a paso</h2>
+      <ol className="pasos-guia">
+        <li>
+          <strong>Pregunta qué te piden exactamente.</strong> Cada banco lo formula a su manera: un formulario de origen de
+          fondos, un informe, extractos o una declaración firmada. Pide que te lo digan por escrito y con plazo.
+        </li>
+        <li>
+          <strong>Descarga el historial completo de cada plataforma.</strong> Depósitos, compras, ventas, envíos y
+          retiradas, desde el primer día, en CSV o PDF. Hazlo antes de que una plataforma cierre o limite tu cuenta.
+        </li>
+        <li>
+          <strong>Junta los extractos de tus bancos</strong> con las transferencias que mandaste a cada exchange y la que
+          ahora quieres recibir.
+        </li>
+        <li>
+          <strong>Añade tus declaraciones de la Renta</strong> de los años en que vendiste, y el Modelo 721 si lo
+          presentaste.
+        </li>
+        <li>
+          <strong>Ordénalo en un informe que una todo sin huecos</strong>, del primer euro a la retirada, con un anexo de
+          justificantes. Es lo que se explica en el apartado siguiente.
+        </li>
+      </ol>
+      <p>
+        Si el banco <strong>ya te ha retenido una transferencia</strong>, no la canceles ni la mandes a otra cuenta tuya:
+        eso suele empeorar la sospecha. Contesta dentro del plazo que te den, con la documentación ordenada, y guarda
+        copia de todo lo que envíes. Si no te dan ninguna explicación, el Banco de España recuerda que al menos deben
+        darte una genérica que cite la ley de prevención del blanqueo, y que puedes reclamar a su servicio de atención
+        al cliente.
+      </p>
 
       <h2>Qué tiene que demostrar el informe</h2>
       <p>
