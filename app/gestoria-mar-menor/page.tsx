@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en el Mar Menor: gestoría online para autónomos",
@@ -57,7 +58,32 @@ export default function GestoriaMarMenor() {
         { nombre: "Ley 37/1992 del IVA (artículo 20.Uno.23.º)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
         { nombre: "Modelo y plazo de declaración de los no residentes (Agencia Tributaria)", url: "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/declaracion-irnr-sin-establecimiento-permanente/modelo-plazo-declaracion.html" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="mar-menor-ayudas"
+          titulo="Ayudas de la Región para autónomos del Mar Menor en 2026"
+          filas={[
+            ["Cuota Cero Ampliada (Región de Murcia)", "Quien se da de alta como autónomo en la Región", "1.000 € más 80 € al mes durante 24 meses: 2.920 € en un solo pago", "Del 25 de febrero al 15 de octubre; se pide en el mes siguiente al alta"],
+            ["Ayuda por baja médica (Región de Murcia)", "Autónomos sin trabajadores, empadronados en la Región, de baja desde 2026", "La cuota de los dos primeros meses de baja, hasta 700 €", "Hasta el 31 de julio"],
+          ]}
+          fuentes={[
+            { nombre: "SEF Región de Murcia: Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },
+            { nombre: "Región de Murcia: ayudas por incapacidad temporal del autónomo 2026 (BORM n.º 1995)", url: "https://www.borm.es/services/anuncio/ano/2026/numero/1995/pdf" },
+          ]}
+        >
+          <p>
+            En negocios de temporada, fíjate en las fechas: la Cuota Cero se pide en el mes siguiente al alta, y la convocatoria tiene que estar abierta. Un alta en noviembre puede quedarse fuera.
+          </p>
+          <p>
+            <strong>Cómo tributan.</strong> Son ingresos de tu actividad, y la cuota que pagan sigue siendo gasto deducible. Si solo alquilas pisos turísticos sin ser autónomo, no te afectan.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Abro un negocio de temporada en San Pedro del Pinatar. ¿Me toca la Cuota Cero?",
+          r: "Solo si la convocatoria está abierta cuando te das de alta: en 2026 lo estuvo del 25 de febrero al 15 de octubre. Si planificas el alta, te decimos cuándo conviene hacerla.",
+        },
         {
           p: "Ya saqué el número de registro estatal. ¿Tengo que hacer algo ahora?",
           r: "No tienes que darlo de baja, pero ya no te lo pueden exigir. Lo que sí tienes que tener es la inscripción en el registro de turismo de la Región de Murcia y su número en los anuncios. Si no la tienes, la tramitamos.",

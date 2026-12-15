@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Molina de Segura: gestoría online para autónomos",
@@ -60,7 +61,32 @@ export default function GestoriaMolinaDeSegura() {
         { nombre: "Reserva de capitalización (Agencia Tributaria)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-sociedades-2025/principales-novedades-impuesto-sobre-sociedades-2025/reserva-capitalizacion.html" },
         { nombre: "Ley 27/2014 del Impuesto sobre Sociedades (artículos 25 y 29)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="molina-ayudas"
+          titulo="Ayudas de la Región para autónomos de Molina de Segura en 2026"
+          filas={[
+            ["Cuota Cero Ampliada (Región de Murcia)", "Quien se da de alta como autónomo en la Región", "1.000 € más 80 € al mes durante 24 meses: 2.920 € en un solo pago", "Del 25 de febrero al 15 de octubre; se pide en el mes siguiente al alta"],
+            ["Ayuda por baja médica (Región de Murcia)", "Autónomos sin trabajadores, empadronados en la Región, de baja desde 2026", "La cuota de los dos primeros meses de baja, hasta 700 €", "Hasta el 31 de julio"],
+          ]}
+          fuentes={[
+            { nombre: "SEF Región de Murcia: Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },
+            { nombre: "Región de Murcia: ayudas por incapacidad temporal del autónomo 2026 (BORM n.º 1995)", url: "https://www.borm.es/services/anuncio/ano/2026/numero/1995/pdf" },
+          ]}
+        >
+          <p>
+            Si montas una sociedad, lee bien las bases: estas ayudas están pensadas para la persona que se da de alta como autónomo, y cada convocatoria dice si entran los autónomos societarios.
+          </p>
+          <p>
+            <strong>Cómo tributan.</strong> Son ingresos de tu actividad, y la cuota que cubren sigue siendo gasto deducible.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Voy a crear una SL en Molina. ¿Puedo pedir la Cuota Cero?",
+          r: "Depende de lo que diga cada convocatoria sobre los autónomos societarios. Cuando salga la de 2027, revisamos las bases contigo antes de constituir la sociedad.",
+        },
         {
           p: "Mi sociedad facturó 600.000 € y tuvo 80.000 € de beneficio. ¿Cuánto paga en 2026?",
           r: "Con esos datos, y sin otros ajustes ni deducciones, 50.000 € al 19 % y 30.000 € al 21 %: 9.500 € más 6.300 €, 15.800 € en total. Si dotas la reserva de capitalización, la base baja y la cuota también. Es un ejemplo: con tus cuentas reales lo calculamos antes del cierre.",

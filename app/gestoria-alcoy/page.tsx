@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Alcoy: gestoría online para autónomos",
@@ -62,7 +63,30 @@ export default function GestoriaAlcoy() {
         { nombre: "El textil, a la cabeza en l'Alcoià y el Comtat (Alicante Plaza)", url: "https://alicanteplaza.es/las-empresas-textiles-siguen-a-la-cabeza-en-lalcoia-y-el-comtat-alcanzan-el-30-de-la-facturacion-y-de-los-empleos" },
         { nombre: "Ley de Sociedades de Capital (artículos 257 y 263)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="alcoy-ayudas"
+          titulo="Ayudas del Ayuntamiento de Alcoy al comercio en 2026"
+          filas={[
+            ["Ayudas al comercio: nuevas aperturas y relevos", "Microempresas que abren un comercio a pie de calle, o que lo toman en relevo, desde el 1 de enero de 2026", "80 % del gasto, hasta 2.000 €, más 300 € por un rótulo en valenciano", "Del 9 de septiembre al 6 de octubre"],
+          ]}
+          fuentes={[
+            { nombre: "Alcoy ofrece 2.000 euros por abrir un comercio (Talent24h, septiembre de 2026)", url: "https://talent24h.okdiario.com/?p=23397" },
+          ]}
+        >
+          <p>
+            Ya ha cerrado, y es probable que vuelva en 2027. Quedan fuera industria, hostelería y servicios, y no cubre alquiler, mercancía ni el IVA que puedes recuperar. Hay que mantener la actividad seis meses.
+          </p>
+          <p>
+            <strong>Cómo tributa.</strong> Si paga obras, mobiliario o el rótulo, no cuenta todo en el año: se reparte en los años en que amortizas lo que has comprado. El IVA de esas facturas te lo deduces en el trimestre, como siempre.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "¿Hay ayudas para abrir una tienda en Alcoy?",
+          r: "En 2026 el Ayuntamiento dio hasta 2.300 € a comercios abiertos o traspasados ese año, con plazo hasta el 6 de octubre. Si vas a abrir en 2027, avísanos y estamos atentos a la nueva convocatoria.",
+        },
         {
           p: "Mi empresa ha pasado de 6 millones de facturación. ¿Qué cambia?",
           r: "Pasas a ser gran empresa a efectos del IVA: presentas el IVA cada mes y llevas los libros por el Suministro Inmediato de Información, con cuatro días para enviar cada factura. Si además superas los límites de auditoría dos años seguidos, tendrás que auditar las cuentas. Lo preparamos antes de que te toque.",

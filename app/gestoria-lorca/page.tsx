@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Lorca: gestoría online para autónomos",
@@ -59,7 +60,32 @@ export default function GestoriaLorca() {
         { nombre: "Decreto Legislativo 1/2010, texto refundido de tributos cedidos de la Región de Murcia", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542" },
         { nombre: "Ley 35/2006 del IRPF (artículos 33.3.c y 36)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="lorca-ayudas"
+          titulo="Ayudas de la Región para autónomos de Lorca en 2026"
+          filas={[
+            ["Cuota Cero Ampliada (Región de Murcia)", "Quien se da de alta como autónomo en la Región", "1.000 € más 80 € al mes durante 24 meses: 2.920 € en un solo pago", "Del 25 de febrero al 15 de octubre; se pide en el mes siguiente al alta"],
+            ["Ayuda por baja médica (Región de Murcia)", "Autónomos sin trabajadores, empadronados en la Región, de baja desde 2026", "La cuota de los dos primeros meses de baja, hasta 700 €", "Hasta el 31 de julio"],
+          ]}
+          fuentes={[
+            { nombre: "SEF Región de Murcia: Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },
+            { nombre: "Región de Murcia: ayudas por incapacidad temporal del autónomo 2026 (BORM n.º 1995)", url: "https://www.borm.es/services/anuncio/ano/2026/numero/1995/pdf" },
+          ]}
+        >
+          <p>
+            Si vas a coger el relevo de un negocio familiar en Lorca, el alta del nuevo titular puede dar derecho a la Cuota Cero si la convocatoria está abierta. Conviene mirarlo antes de firmar el traspaso.
+          </p>
+          <p>
+            <strong>Cómo tributan.</strong> Son ingresos de tu actividad del año en que se conceden, y la cuota que cubren sigue siendo gasto deducible.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Voy a coger el negocio de mis padres en Lorca. ¿Puedo pedir la Cuota Cero?",
+          r: "Depende de que no hayas estado de alta antes en las fechas que marque la convocatoria y de que esté abierta cuando te des de alta. Lo revisamos antes del relevo para no perderla por fechas.",
+        },
         {
           p: "Tengo 66 años y una explotación ganadera. ¿Cuánto pagaría mi hijo si se la dono?",
           r: "Si se cumplen los requisitos de la reducción del 99 %, muy poco en Donaciones. Pero hay que mirar también tu IRPF, la plusvalía municipal si hay inmuebles urbanos y el IVA o el régimen agrario. Hacemos el cálculo completo con tus cifras antes de firmar nada.",

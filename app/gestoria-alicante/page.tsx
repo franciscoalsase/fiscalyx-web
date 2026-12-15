@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -102,7 +103,31 @@ export default function GestoriaAlicante() {
           </div>
         </section>
       }
+      ayudas={
+        <SeccionAyudas
+          id="alicante-ayudas"
+          titulo="Ayudas municipales en Alicante en 2026"
+          filas={[
+            ["Comercio, hostelería y mercados", "Asociaciones con al menos un 80 % de socios autónomos o pymes", "200.000 € en total, para proyectos de digitalización, formación y promoción", "Del 17 de octubre al 5 de noviembre"],
+          ]}
+          fuentes={[
+            { nombre: "Ayuntamiento de Alicante: subvenciones a asociaciones de comercio y hostelería 2026", url: "https://www.alicante.es/es/tramites/convocatoria-subvenciones-asociaciones-comercio-y-hosteleria-2026-0" },
+            { nombre: "Ayuntamiento de Alicante: bases de las subvenciones de comercio y hostelería 2026", url: "https://www.alicante.es/sites/default/files/documentos/202610/bases-reguladoras-subvenciones-comercio-y-hosteleria-2026.pdf" },
+          ]}
+        >
+          <p>
+            En 2026, la ayuda municipal de comercio de Alicante fue para asociaciones, no para negocios sueltos. Si eres socio de una, te llega a través de ella: una web nueva, formación o campañas.
+          </p>
+          <p>
+            Para quien empieza, lo que cuenta es la tarifa plana y lo que dé la Generalitat; lo tienes en nuestra <Link href="/guias/ayudas-autonomos/">guía de ayudas para autónomos</Link>.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "¿El Ayuntamiento de Alicante da ayudas a autónomos en 2026?",
+          r: "La de comercio y hostelería de 2026 era para asociaciones, con plazo del 17 de octubre al 5 de noviembre. Para darte de alta, lo que tienes es la tarifa plana estatal; te la pedimos nosotros con el alta.",
+        },
         {
           p: `¿Cuánto cuesta una gestoría para autónomos en Alicante?`,
           r: `Con nosotros, ${prices.autonomoMes} € al mes más IVA, con los trimestrales, los resúmenes anuales y tu declaración de la Renta incluidos, y sin permanencia. Las sociedades, desde ${prices.sociedadMes} € al mes. Te damos la cuota cerrada por escrito antes de empezar.`,

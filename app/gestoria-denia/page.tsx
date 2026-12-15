@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Dénia: gestoría online para autónomos",
@@ -62,7 +63,30 @@ export default function GestoriaDenia() {
         { nombre: "Ayuntamiento de Dénia: relaciones internacionales atiende a más de 2.000 personas al año (El Periòdic)", url: "https://www.elperiodic.com/denia/departamento-relaciones-internacionales-denia-atiende-2000-personas_1041601" },
         { nombre: "Texto refundido de la Ley del IRNR (artículos 24, 25 y 28)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4527" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="denia-ayudas"
+          titulo="Bonos consumo en Dénia: cómo se facturan"
+          filas={[
+            ["Bono Consumo de la Diputación de Alicante", "Comercios y servicios de los municipios adheridos", "517.294 € asignados a Dénia en 2026", "Las fechas de la campaña y de adhesión las fija cada ayuntamiento"],
+          ]}
+          fuentes={[
+            { nombre: "La Diputación de Alicante inyectará 12,6 millones en la Marina Alta (El Debate, julio de 2026)", url: "https://www.eldebate.com/espana/comunidad-valenciana/20260731/diputacion-alicante-inyectara-126-millones-municipios-marina-alta_445625.html" },
+          ]}
+        >
+          <p>
+            Con el bono consumo, el cliente paga una parte y la subvención el resto. Para ti, todo es precio de la venta: factura el importe entero y aplica el IVA sobre el total, no solo sobre lo que paga el cliente.
+          </p>
+          <p>
+            Es un error frecuente en el trimestre de diciembre. Si te adhieres, pásanos el resumen de ventas con bono y lo cuadramos.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Vendo con bonos consumo en Dénia. ¿El IVA va sobre lo que paga el cliente o sobre el total?",
+          r: "Sobre el total. La parte que pone la subvención es parte del precio de la venta, así que la factura y el IVA van por el importe entero.",
+        },
         {
           p: "Vivo en el Reino Unido y voy a vender mi casa de Dénia. ¿Cuánto me retienen?",
           r: "El comprador retiene el 3 % del precio y lo ingresa en Hacienda. Después presentas el modelo 210 con tu ganancia real, al 19 %, y si te retuvieron de más, pides la devolución. Lo preparamos con tus escrituras y facturas para que no pagues de más.",

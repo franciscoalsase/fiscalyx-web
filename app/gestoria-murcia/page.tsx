@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Murcia: gestoría online para autónomos",
@@ -81,7 +82,32 @@ export default function GestoriaMurcia() {
           </div>
         </section>
       }
+      ayudas={
+        <SeccionAyudas
+          id="murcia-ayudas"
+          titulo="Ayudas de la Región de Murcia para autónomos en 2026"
+          filas={[
+            ["Cuota Cero Ampliada (Región de Murcia)", "Quien se da de alta como autónomo en la Región", "1.000 € más 80 € al mes durante 24 meses: 2.920 € en un solo pago", "Del 25 de febrero al 15 de octubre; se pide en el mes siguiente al alta"],
+            ["Ayuda por baja médica (Región de Murcia)", "Autónomos sin trabajadores, empadronados en la Región, de baja desde 2026", "La cuota de los dos primeros meses de baja, hasta 700 €", "Hasta el 31 de julio"],
+          ]}
+          fuentes={[
+            { nombre: "SEF Región de Murcia: Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },
+            { nombre: "Región de Murcia: ayudas por incapacidad temporal del autónomo 2026 (BORM n.º 1995)", url: "https://www.borm.es/services/anuncio/ano/2026/numero/1995/pdf" },
+          ]}
+        >
+          <p>
+            La Cuota Cero es lo primero que miramos cuando alguien se da de alta en Murcia: el plazo de un mes cuenta desde el alta, así que hay que tenerla preparada antes.
+          </p>
+          <p>
+            <strong>Cómo tributa.</strong> La ayuda es un ingreso de tu actividad, pero la cuota de autónomos que paga sigue siendo gasto deducible. En la práctica, casi se compensan.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Me voy a dar de alta en Murcia. ¿Me corresponde la Cuota Cero?",
+          r: "Si la Región tiene la convocatoria abierta cuando te das de alta, sí: en 2026 eran 2.920 € en un pago. La de 2027 aún no se ha publicado. Te avisamos y la preparamos con el alta.",
+        },
         {
           p: "¿Podéis llevar a un autónomo de Murcia si estáis en la Comunitat Valenciana?",
           r: "Sí. Los impuestos de un autónomo se presentan ante la Agencia Tributaria estatal y la Seguridad Social, estés donde estés. Lo que cambia es la escala autonómica de tu IRPF y tus deducciones, y las aplicamos según tu residencia.",

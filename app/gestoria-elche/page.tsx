@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Elche: gestoría online para autónomos",
@@ -85,7 +86,32 @@ export default function GestoriaElche() {
           </div>
         </section>
       }
+      ayudas={
+        <SeccionAyudas
+          id="elche-ayudas"
+          titulo="Ayudas en Elche en 2026, y el IVA de los bonos consumo"
+          filas={[
+            ["Elx Emplea 2026", "Quien contrata a personas en paro en Elche", "Entre 2.000 € y 3.000 € por contrato", "Contratos desde el 1 de enero; plazo hasta el 31 de agosto"],
+            ["Bonos consumo", "Comercios, hostelería y servicios con domicilio fiscal en Elche", "El cliente paga 100 € por 200 € de bonos; el resto lo pone la subvención", "Adhesión del 9 al 30 de noviembre; canje del 20 de noviembre al 20 de diciembre"],
+          ]}
+          fuentes={[
+            { nombre: "Elche aprueba las ayudas Elx Emplea 2026 (Diario de Alicante, abril de 2026)", url: "https://diariodealicante.net/subvenciones-elx-emplea-2026-elche/" },
+            { nombre: "Vuelven los bonos consumo en Elche (COPE Elche, noviembre de 2026)", url: "https://copeelche.com/vuelven-los-bonos-consumo-en-elche-con-una-inversion-de-15-millones-de-euros-para-el-comercio-local/" },
+          ]}
+        >
+          <p>
+            <strong>Si vendes con bonos consumo,</strong> factura el precio entero. La parte que paga la subvención forma parte del precio, así que lleva IVA igual que lo que paga el cliente: si cobras 50 € en efectivo y 50 € en bono, la base es 100 €.
+          </p>
+          <p>
+            <strong>La ayuda por contratar</strong> es un ingreso de tu actividad del año en que te la conceden, y el sueldo y la Seguridad Social del contrato siguen siendo gasto deducible.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Tengo un comercio en Elche adherido a los bonos consumo. ¿Cómo facturo?",
+          r: "Por el precio entero, con su IVA, aunque una parte la pague el bono. Esa parte forma parte del precio de la venta. Te ayudamos a cuadrarlo en el trimestre para que el IVA de las ventas con bono no se quede corto.",
+        },
         {
           p: "¿Tenéis oficina en Elche?",
           r: "No. La sede está en Alicante y trabajamos en remoto, por WhatsApp, teléfono, correo y videollamada. Si necesitas que nos veamos para empezar o para revisar algo importante, lo concertamos.",

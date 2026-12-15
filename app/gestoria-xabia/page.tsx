@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Xàbia (Jávea): gestoría online para autónomos",
@@ -57,7 +58,33 @@ export default function GestoriaXabia() {
         { nombre: "Agència Tributària Valenciana: novedades fiscales y bonificación del 99 % en sucesiones", url: "https://atv.gva.es/documents/173852445/177585437/Presentaci%C3%B3n+DG+Tributos+novedades+fiscales/ad720e9a-a565-4862-bb72-c281a3a2d500" },
         { nombre: "Ley 29/1987 del Impuesto sobre Sucesiones y Donaciones (disposición adicional segunda, no residentes)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28141" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="xabia-ayudas"
+          titulo="Bo Consum Xàbia: qué supone para tu negocio"
+          filas={[
+            ["Bo Consum Xàbia 2025-2026", "Comercios y servicios de Xàbia con hasta 10 trabajadores, dados de alta en el IAE", "4.000 tarjetas de 100 € que el cliente compra por 50 €", "Adhesión del 26 de noviembre al 12 de diciembre de 2025"],
+            ["Bono Consumo de la Diputación de Alicante, 2026", "Municipios de la Marina Alta adheridos", "433.483 € asignados a Xàbia", "Las fechas las fija el Ayuntamiento"],
+          ]}
+          fuentes={[
+            { nombre: "Xàbia abre la inscripción de comercios al Bo Consum (Jávea.com, noviembre de 2025)", url: "https://en.javea.com/xabia-abre-la-inscripcion-de-comercios-para-participar-en-el-programa-bono-consumo/" },
+            { nombre: "Bonos consumo de Xàbia 2025-2026 (Jávea.com, diciembre de 2025)", url: "https://en.javea.com/bonos-consumo-2025-4-000-tarjetas-de-100-euros-por-valor-de-50-para-reactivar-el-comercio-local/" },
+            { nombre: "La Diputación de Alicante inyectará 12,6 millones en la Marina Alta (El Debate, julio de 2026)", url: "https://www.eldebate.com/espana/comunidad-valenciana/20260731/diputacion-alicante-inyectara-126-millones-municipios-marina-alta_445625.html" },
+          ]}
+        >
+          <p>
+            Si tu negocio está adherido, cada venta con tarjeta se factura por los 100 €, con el IVA sobre el total: los 50 € que pone la subvención son parte del precio.
+          </p>
+          <p>
+            Para los propietarios extranjeros que no tienen negocio aquí, nada de esto cambia sus impuestos: su tema sigue siendo el modelo 210.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "Mi tienda de Xàbia acepta el Bo Consum. ¿Cómo hago la factura?",
+          r: "Por los 100 € de la tarjeta, con el IVA sobre el total, aunque el cliente solo haya pagado 50 €. Al final del trimestre lo cuadramos con lo que te ingresa el Ayuntamiento.",
+        },
         {
           p: "Mi padre vivía en Xàbia y ha fallecido. Yo vivo en el Reino Unido. ¿Cuánto pago por heredar la casa?",
           r: "Como hijo tienes la reducción por parentesco y la bonificación del 99 % de la Comunitat Valenciana, que puedes aplicar aunque vivas fuera porque la casa está aquí. En la mayoría de los casos el impuesto es pequeño, pero hay que presentarlo en seis meses. Lo preparamos con la documentación del notario.",

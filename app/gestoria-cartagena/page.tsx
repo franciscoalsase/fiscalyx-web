@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
+import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
   title: "Gestoría en Cartagena: gestoría online para autónomos",
@@ -61,7 +62,32 @@ export default function GestoriaCartagena() {
         { nombre: "Certificado de contratistas y subcontratistas (Agencia Tributaria)", url: "https://sede.agenciatributaria.gob.es/Sede/procedimientos/G303.shtml" },
         { nombre: "Ley 32/2006 reguladora de la subcontratación en el sector de la construcción", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-18205" },
       ]}
+      ayudas={
+        <SeccionAyudas
+          id="cartagena-ayudas"
+          titulo="Ayudas para autónomos de Cartagena en 2026"
+          filas={[
+            ["Cuota Cero Ampliada (Región de Murcia)", "Quien se da de alta como autónomo en la Región", "1.000 € más 80 € al mes durante 24 meses: 2.920 € en un solo pago", "Del 25 de febrero al 15 de octubre; se pide en el mes siguiente al alta"],
+            ["Ayuda por baja médica (Región de Murcia)", "Autónomos sin trabajadores, empadronados en la Región, de baja desde 2026", "La cuota de los dos primeros meses de baja, hasta 700 €", "Hasta el 31 de julio"],
+          ]}
+          fuentes={[
+            { nombre: "SEF Región de Murcia: Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },
+            { nombre: "Región de Murcia: ayudas por incapacidad temporal del autónomo 2026 (BORM n.º 1995)", url: "https://www.borm.es/services/anuncio/ano/2026/numero/1995/pdf" },
+          ]}
+        >
+          <p>
+            En Cartagena, la Oficina de Empresas del Ayuntamiento difunde estas convocatorias regionales, pero se piden en la sede de la Comunidad Autónoma.
+          </p>
+          <p>
+            <strong>Cómo tributan.</strong> Las dos son un ingreso de tu actividad del año en que se conceden. La cuota que pagan sigue siendo gasto deducible, así que el efecto en tu IRPF es pequeño.
+          </p>
+        </SeccionAyudas>
+      }
       preguntas={[
+        {
+          p: "¿Qué ayuda tiene un autónomo de Cartagena si se pone de baja?",
+          r: "En 2026, la Región pagaba la cuota de los dos primeros meses de baja, hasta 700 €, a autónomos sin trabajadores. El plazo acabó el 31 de julio; si vuelve en 2027, te avisamos.",
+        },
         {
           p: "Hago reformas en viviendas de particulares. ¿Tengo que facturar sin IVA?",
           r: "No. La inversión del sujeto pasivo solo se aplica cuando trabajas para un promotor o como subcontrata de otro contratista. Si el cliente es un particular, le cobras el IVA: el 10 % en muchas reformas de su vivienda, si se cumplen los requisitos, o el 21 %.",
