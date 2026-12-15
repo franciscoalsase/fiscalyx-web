@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Orihuela y Orihuela Costa",
+  title: "Gestoría en Orihuela y Orihuela Costa: gestoría online",
   description:
     "Gestoría online para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
   alternates: { canonical: "/gestoria-orihuela/" },

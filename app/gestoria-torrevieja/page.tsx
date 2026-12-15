@@ -5,7 +5,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Torrevieja para autónomos y sociedades",
+  title: "Gestoría en Torrevieja: gestoría online para autónomos y SL",
   description:
     "Gestoría online para autónomos y sociedades de Torrevieja: negocios de temporada, autónomos extranjeros, residencia fiscal y modelo 720.",
   alternates: { canonical: "/gestoria-torrevieja/" },
