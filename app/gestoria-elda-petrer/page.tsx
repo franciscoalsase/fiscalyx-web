@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Elda y Petrer: gestoría online para autónomos",
+  title: "Gestoría online en Elda y Petrer para autónomos",
   description:
-    "Gestoría online en Elda y Petrer: asesoría fiscal para autónomos, talleres y empresas del calzado de Elda y Petrer: impuestos, contabilidad y qué hacer si tienes que cerrar o reducir.",
+    "Gestoría online para autónomos, talleres y empresas del calzado de Elda y Petrer: impuestos, contabilidad y qué hacer si tienes que cerrar o reducir.",
   alternates: { canonical: "/gestoria-elda-petrer/" },
 };
 

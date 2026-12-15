@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Murcia: gestoría online para autónomos",
+  title: "Gestoría y asesoría fiscal en Murcia para autónomos",
   description:
-    "Gestoría online en Murcia: asesoría fiscal para autónomos, sociedades e inversores en criptomonedas de la Región de Murcia. Economistas colegiados, cuota fija y el mismo asesor siempre.",
+    "Gestoría online para autónomos, sociedades e inversores en criptomonedas de la Región de Murcia. Economistas colegiados, cuota fija y el mismo asesor siempre.",
   alternates: { canonical: "/gestoria-murcia/" },
 };
 
@@ -14,7 +14,7 @@ export default function GestoriaMurcia() {
   return (
     <PaginaLocal
       zona="Murcia"
-      titulo="Tu gestoría en Murcia, con economistas colegiados"
+      titulo="Tu gestoría online en Murcia, con economistas colegiados"
       entradilla="Llevamos los impuestos y la contabilidad de autónomos y sociedades de la Región de Murcia, y la Renta de quienes invierten en criptomonedas. Con cuota fija y siempre el mismo asesor."
       municipios={["Molina de Segura", "Alcantarilla", "Cartagena", "Lorca", "Santomera", "Beniel", "San Javier", "Torre-Pacheco"]}
       areaServida={["Región de Murcia", "Murcia", "Cartagena", "Molina de Segura"]}

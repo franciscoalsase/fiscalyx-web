@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Cartagena: gestoría online para autónomos",
+  title: "Gestoría online en Cartagena: subcontratas y autónomos",
   description:
-    "Gestoría online en Cartagena: asesoría fiscal para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
+    "Gestoría online para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
   alternates: { canonical: "/gestoria-cartagena/" },
 };
 

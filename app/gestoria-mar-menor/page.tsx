@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en el Mar Menor: gestoría online para autónomos",
+  title: "Gestoría online en el Mar Menor: pisos turísticos",
   description:
-    "Gestoría online en el Mar Menor: asesoría fiscal para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
+    "Gestoría online para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
   alternates: { canonical: "/gestoria-mar-menor/" },
 };
 

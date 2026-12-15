@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Dénia: gestoría online para autónomos",
+  title: "Gestoría online en Dénia: autónomos y extranjeros",
   description:
-    "Gestoría online en Dénia: autónomos, negocios de temporada y propietarios extranjeros que compran, alquilan o venden su casa.",
+    "Gestoría online en Dénia y la Marina Alta: autónomos, negocios de temporada y propietarios extranjeros que compran, alquilan o venden su casa.",
   alternates: { canonical: "/gestoria-denia/" },
 };
 

@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Benidorm: gestoría online para autónomos",
+  title: "Gestoría online en Benidorm: autónomos y hostelería",
   description:
-    "Gestoría online en Benidorm: asesoría fiscal para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
+    "Gestoría online para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
   alternates: { canonical: "/gestoria-benidorm/" },
 };
 

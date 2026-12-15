@@ -4,9 +4,9 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Xàbia (Jávea): gestoría online para autónomos",
+  title: "Gestoría online en Xàbia (Jávea) para extranjeros",
   description:
-    "Gestoría online en Xàbia (Jávea): autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
+    "Gestoría online en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
   alternates: { canonical: "/gestoria-xabia/" },
 };
 
