@@ -3,6 +3,9 @@
 export const site = {
   name: "Fiscalyx",
   url: "https://www.fiscalyx.com",
+  // Página de reservas de Google Calendar: llamadas de 15 minutos, L-V 9:00-14:00 y 16:00-17:30
+  reservaLlamada:
+    "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Pjhq7ot7MY7MaGB247iWBkEsjjJqimktMbx_aYWxwbqsvwocw3xooh-xDV-9umRDKVPZDW8MV",
   owner: "Francisco Seva Soriano",
   ownerShort: "Francisco Seva",
   nif: "48559762T",

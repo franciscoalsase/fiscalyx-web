@@ -248,6 +248,11 @@ export default function Empezar() {
                   O dínoslo por WhatsApp
                 </a>
               </p>
+              <p className="presu-whatsapp">
+                <a className="enlace-sencillo" href={site.reservaLlamada} target="_blank" rel="noopener noreferrer">
+                  O reserva una llamada de 15 minutos
+                </a>
+              </p>
             </aside>
           </div>
         </section>

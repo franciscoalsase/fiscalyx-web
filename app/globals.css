@@ -4315,3 +4315,7 @@ main .portada-inicio h1 .trazo.trazo.trazo.trazo {
 .relacionadas-lista a::after { content: "›"; position: absolute; right: 0.2rem; top: 0.65rem; color: var(--grafito); }
 .relacionadas-lista a:hover { color: var(--verde); }
 .relacionadas ul.relacionadas-lista { padding-left: 0; gap: 0 2rem; } .relacionadas:has(.relacionadas-lista) { border-top: 0; }
+
+/* Reserva de llamada encima del formulario */
+.reserva-llamada { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 0 0 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--linea); }
+.reserva-llamada span { color: var(--grafito); font-size: 0.95rem; }

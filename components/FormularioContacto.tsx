@@ -35,6 +35,12 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
         method="POST"
         data-formspree=""
       >
+        <p className="reserva-llamada">
+          <a className="boton boton-secundario" href={site.reservaLlamada} target="_blank" rel="noopener noreferrer">
+            Reserva una llamada de 15 minutos
+          </a>
+          <span>Eliges tú el día y la hora; te llamamos nosotros.</span>
+        </p>
         <div className="fila-campos">
           <div className="campo">
             <label htmlFor="nombre">Nombre</label>
