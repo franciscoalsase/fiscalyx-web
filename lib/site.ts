@@ -6,9 +6,6 @@ export const site = {
   // Página de reservas de Google Calendar: llamadas de 15 minutos, L-V 9:00-14:00 y 16:00-17:30
   reservaLlamada:
     "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Pjhq7ot7MY7MaGB247iWBkEsjjJqimktMbx_aYWxwbqsvwocw3xooh-xDV-9umRDKVPZDW8MV",
-  // Enlaces de pago de Stripe (cuota mensual con IVA y retención del 7 % ya aplicados)
-  pagoAutonomo: "https://buy.stripe.com/7sYfZa2lYcac7RM0k3gjC00",
-  pagoSociedad: "https://buy.stripe.com/4gM3cof8K3DG9ZU0k3gjC01",
   owner: "Francisco Seva Soriano",
   ownerShort: "Francisco Seva",
   nif: "48559762T",

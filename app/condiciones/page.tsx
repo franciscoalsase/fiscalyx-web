@@ -21,16 +21,9 @@ export default function Condiciones() {
 
       <h2>Cómo se contrata</h2>
       <p>
-        Hay dos formas. La primera: nos cuentas tu caso en el formulario o por WhatsApp, te llamamos y te enviamos por
-        escrito el presupuesto, con lo que incluye, lo que va aparte y el precio. El contrato se forma cuando lo aceptas
-        por escrito, y nada se cobra antes de esa aceptación.
-      </p>
-      <p>
-        La segunda, para las cuotas de autónomo y de sociedad: te das de alta y pagas en línea desde la página{" "}
-        <a href="/empezar/">Empezar</a>. El contrato se forma al completar ese pago, con estas condiciones y el precio
-        que te mostramos. El cobro es mensual, por adelantado, a través de Stripe, con los medios de pago que te ofrezca la página de pago.
-        El importe incluye el 21 % de IVA y descuenta la retención de IRPF que nos practicas como cliente profesional (el
-        7 %), que tú ingresas en Hacienda. Cada mes te enviamos la factura con ese desglose.
+        Nos cuentas tu caso en el formulario o por WhatsApp, te llamamos y te enviamos por escrito el presupuesto, con lo
+        que incluye, lo que va aparte y el precio. El contrato se forma cuando lo aceptas por escrito. Nada se cobra
+        antes de esa aceptación.
       </p>
 
       <h2>Qué incluye y cuánto cuesta</h2>
@@ -38,7 +31,7 @@ export default function Condiciones() {
         Lo que incluye cada servicio y su precio están en la página de <a href="/precios/">precios</a> y se concretan en
         tu presupuesto, que prevalece si hay diferencias. Las cuotas de autónomos y de sociedades se anuncian sin IVA,
         porque se contratan para una actividad económica; los servicios de criptomonedas, que contratan sobre todo
-        particulares, se anuncian con el IVA incluido. Si contratas por presupuesto, la forma y el momento del pago figuran en él.
+        particulares, se anuncian con el IVA incluido. La forma y el momento del pago figuran en el presupuesto.
       </p>
 
       <h2>Duración y baja</h2>

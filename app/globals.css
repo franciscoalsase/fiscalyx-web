@@ -4307,10 +4307,6 @@ main .portada-inicio h1 .trazo.trazo.trazo.trazo {
   padding: 0 0.06em; margin: 0 -0.02em;
 }
 .presu-whatsapp { margin-top: 1rem; }
-.presu-pagar { margin: 1.25rem 0 0.5rem; padding: 1rem 1.1rem; border: 2px solid currentColor; border-radius: 12px; }
-.presu-pagar .alta-subtitulo { margin-top: 0; }
-.presu-pagar p { margin: 0.5rem 0; }
-.presu-pagar .boton { width: 100%; justify-content: center; }
 
 /* Guías relacionadas: solo los títulos, en una lista compacta */
 .relacionadas-lista { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 2rem; border-top: 1px solid var(--linea); }
