@@ -22,6 +22,7 @@ const datos = {
   nomina: prices.nominaMes,
   dto: prices.descuentoCripto,
   cripto: prices.cripto[0].tiers.map((t) => ({ l: t.label, p: t.total, desde: t.price.startsWith("desde") })),
+  pago: { autonomo: site.pagoAutonomo, sociedad: site.pagoSociedad },
 };
 
 const script = `(function(){
@@ -62,6 +63,13 @@ const script = `(function(){
     document.getElementById("presu-notas").textContent=notas.join(" ");
     var txt=[].map.call(document.querySelectorAll("#presu-lineas li"),function(li){return li.firstChild.textContent+": "+li.lastChild.textContent}).join(" | ");
     f.elements.presupuesto.value=txt;
+    var pagable=periodico&&!cripto&&trab===0&&(plan==="autonomo"?!muchas:f.elements.facturas.value==="hasta30");
+    var caja=document.getElementById("presu-pagar");
+    if(caja){caja.hidden=!pagable;
+      if(pagable){var neto=Math.round(D[plan]*114)/100;
+        document.getElementById("presu-pagar-enlace").href=D.pago[plan];
+        document.getElementById("presu-pagar-importe").textContent=eur(neto,true)+" al mes";
+        document.getElementById("presu-pagar-desglose").textContent=" ("+eur(D[plan])+" + 21 % de IVA − 7 % de retención de IRPF)";}}
   }
   document.addEventListener("input",function(e){if(e.target&&e.target.closest&&e.target.closest("#alta"))calcula()});
   document.addEventListener("change",function(e){if(e.target&&e.target.closest&&e.target.closest("#alta"))calcula()});
@@ -235,7 +243,23 @@ export default function Empezar() {
                 </li>
               </ul>
               <p className="presu-notas" id="presu-notas" />
-              <h2 className="alta-subtitulo">Si te encaja</h2>
+              <div className="presu-pagar" id="presu-pagar" hidden>
+                <h2 className="alta-subtitulo">¿Lo tienes claro? Date de alta ahora</h2>
+                <p>
+                  Pagarás <strong id="presu-pagar-importe">{prices.autonomoMes} € al mes + IVA</strong>
+                  <span id="presu-pagar-desglose" />. Sin permanencia: te das de baja cuando quieras.
+                </p>
+                <p>
+                  <a className="boton boton-principal" id="presu-pagar-enlace" href={site.pagoAutonomo} rel="noopener">
+                    Darme de alta y pagar
+                  </a>
+                </p>
+                <p className="aclaracion">
+                  Pago seguro con Stripe. Te pedirá tu NIF y tu dirección para la factura. Al pagar aceptas las{" "}
+                  <a href="/condiciones/">condiciones de contratación</a>.
+                </p>
+              </div>
+              <h2 className="alta-subtitulo">Si prefieres hablar antes</h2>
               <ol className="alta-pasos">
                 <li>Nos dejas tus datos abajo y te llamamos en 24 horas laborables.</li>
                 <li>Te enviamos el presupuesto y el contrato por escrito.</li>
