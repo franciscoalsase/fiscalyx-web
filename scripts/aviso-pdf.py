@@ -1,11 +1,11 @@
-# Genera el PDF de ejemplo del aviso trimestral (public/ejemplos/aviso-trimestral-ejemplo.pdf).
-# Uso local: python3 scripts/aviso-pdf.py. Datos ficticios, coherentes con el aviso de la portada.
+# Genera el PDF modelo del aviso trimestral (public/ejemplos/aviso-trimestral-ejemplo.pdf).
+# Uso local: python3 scripts/aviso-pdf.py. No corresponde a ningún cliente.
 import asyncio, base64, pathlib
 from playwright.async_api import async_playwright
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 def f(n): return "data:font/woff2;base64," + base64.b64encode((RAIZ / "app" / "fuentes" / n).read_bytes()).decode()
-SANS, SERIF = f("schibsted.woff2"), f("source-serif.woff2")
+TITULAR, TEXTO = f("gloock.woff2"), f("familjen.woff2")
 
 def e(n):
     s = f"{n:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -24,43 +24,41 @@ irpf = round(veinte - reten - anteriores, 2)  # 612,30
 assert abs(iva - 3484.60) < 0.005 and abs(irpf - 612.30) < 0.005
 
 HTML = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
-@font-face {{ font-family: S; src: url({SANS}); font-weight: 400 900; }}
-@font-face {{ font-family: R; src: url({SERIF}); font-weight: 200 900; }}
+@font-face {{ font-family: G; src: url({TITULAR}); }}
+@font-face {{ font-family: S; src: url({TEXTO}); font-weight: 400 700; }}
 @page {{ size: A4; margin: 0; }}
 * {{ box-sizing: border-box; margin: 0; }}
-body {{ width: 210mm; height: 297mm; padding: 15mm 20mm 14mm; font-family: R; font-size: 10pt; line-height: 1.5; color: #1b2a41; background: #fff; position: relative; }}
-.cab {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #1b2a41; padding-bottom: 6mm; }}
-.marca {{ font-family: S; font-weight: 800; font-size: 20pt; letter-spacing: -0.04em; background: linear-gradient(transparent 52%, #ffe86e 52%, #ffe86e 94%, transparent 94%); padding: 0 3px; margin-left: -3px; }}
-.cab .datos {{ font-family: S; font-size: 8.5pt; color: #566072; text-align: right; line-height: 1.45; }}
-.ejemplo {{ position: absolute; top: 7mm; left: 20mm; font-family: S; font-size: 8pt; font-weight: 700; color: #a3412f; border: 1px solid #a3412f; padding: 1px 6px; border-radius: 2px; }}
-.para {{ display: flex; justify-content: space-between; margin-top: 5mm; font-family: S; font-size: 9pt; color: #566072; }}
-.para b {{ color: #1b2a41; font-weight: 600; }}
-h1 {{ font-family: S; font-weight: 750; font-size: 18pt; letter-spacing: -0.02em; margin-top: 6mm; line-height: 1.15; }}
+body {{ width: 210mm; height: 297mm; padding: 15mm 20mm 14mm; font-family: S; font-size: 10pt; line-height: 1.5; color: #0b2a2e; background: #fff; position: relative; }}
+.cab {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #0b2a2e; padding-bottom: 6mm; }}
+.marca {{ display: flex; align-items: center; gap: 9px; font: 400 25pt/1 G; letter-spacing: -0.02em; }}
+.cab .datos {{ font-family: S; font-size: 8.5pt; color: #40585b; text-align: right; line-height: 1.45; }}
+.para {{ display: flex; justify-content: space-between; margin-top: 5mm; font-family: S; font-size: 9pt; color: #40585b; }}
+.para b {{ color: #0b2a2e; font-weight: 600; }}
+h1 {{ font: 400 30pt/1 G; letter-spacing: -0.025em; margin-top: 7mm; }}
 .intro {{ margin-top: 3mm; max-width: 150mm; }}
-.total {{ margin-top: 5mm; display: flex; justify-content: space-between; align-items: baseline; border: 1px solid #dfddd5; border-left: 4px solid #1b2a41; padding: 4mm 5mm; }}
+.total {{ margin-top: 5mm; display: flex; justify-content: space-between; align-items: baseline; background: #ffc9ad; padding: 4mm 5mm; }}
 .total span {{ font-family: S; font-weight: 600; font-size: 11pt; }}
-.total strong {{ font-family: S; font-weight: 800; font-size: 20pt; letter-spacing: -0.02em; background: linear-gradient(transparent 8%, #ffe86e 8%, #ffe86e 94%, transparent 94%); padding: 0 4px; }}
-h2 {{ font-family: S; font-weight: 700; font-size: 10.5pt; margin-top: 5.5mm; padding-bottom: 1.5mm; border-bottom: 1px solid #1b2a41; display: flex; justify-content: space-between; }}
-h2 em {{ font-style: normal; font-weight: 500; color: #566072; font-size: 9pt; }}
+.total strong {{ font: 400 27pt/1 G; letter-spacing: -0.02em; }}
+h2 {{ font: 400 14pt/1.1 G; letter-spacing: -0.01em; margin-top: 5.5mm; padding-bottom: 1.5mm; border-bottom: 1px solid #0b2a2e; display: flex; justify-content: space-between; }}
+h2 em {{ font-style: normal; color: #c22a12; }}
 table {{ width: 100%; border-collapse: collapse; font-family: S; font-size: 9.5pt; }}
-td {{ padding: 1.1mm 0; border-bottom: 1px solid #ecebe6; }}
+td {{ padding: 1.1mm 0; border-bottom: 1px solid #d9e1e0; }}
 td.n {{ text-align: right; white-space: nowrap; }}
 tr.res td {{ font-weight: 700; border-bottom: none; }}
-.sug {{ margin-top: 5.5mm; background: #fffbe6; border-left: 3px solid #ffe86e; padding: 3.5mm 5mm; }}
+.sug {{ margin-top: 5.5mm; border: 2px solid #0b2a2e; padding: 3.5mm 5mm; }}
 .sug b {{ font-family: S; }}
 .pasos {{ margin-top: 4.5mm; padding-left: 5mm; }}
 .pasos li {{ margin-top: 1.2mm; }}
 .firma {{ margin-top: 6mm; font-family: S; }}
 .firma b {{ display: block; font-size: 10pt; }}
-.firma span {{ font-size: 8.5pt; color: #566072; }}
-.pie {{ position: absolute; left: 20mm; right: 20mm; bottom: 12mm; border-top: 1px solid #dfddd5; padding-top: 2.5mm; font-family: S; font-size: 7.5pt; color: #566072; display: flex; justify-content: space-between; }}
+.firma span {{ font-size: 8.5pt; color: #40585b; }}
+.pie {{ position: absolute; left: 20mm; right: 20mm; bottom: 12mm; border-top: 1px solid #c3cfce; padding-top: 2.5mm; font-family: S; font-size: 7.5pt; color: #40585b; display: flex; justify-content: space-between; }}
 </style></head><body>
-<p class="ejemplo">EJEMPLO · DATOS FICTICIOS</p>
-<div class="cab"><span class="marca">Fiscalyx</span>
+<div class="cab"><span class="marca"><svg width="31" height="37" viewBox="0 0 34 40" fill="none" stroke-width="1.9"><g stroke="#0b2a2e"><path d="M2 40V14A12 12 0 0 1 14 2H34"/><path d="M5.2 40V14A8.8 8.8 0 0 1 14 5.2H34"/><path d="M8.4 40V14A5.6 5.6 0 0 1 14 8.4H34"/></g><g stroke="#d8321a"><path d="M11.6 40V27.6A9.6 9.6 0 0 1 21.2 18H30"/><path d="M14.8 40V27.6A6.4 6.4 0 0 1 21.2 21.2H30"/><path d="M18 40V27.6A3.2 3.2 0 0 1 21.2 24.4H30"/></g></svg>Fiscalyx</span>
 <p class="datos">Gestoría y asesoría online<br>info@fiscalyx.com · 637 46 08 35<br>fiscalyx.com</p></div>
-<div class="para"><p>Para: <b>Lucía Ferrer Molina</b> · Diseño web, estimación directa</p><p>Alicante, 12 de octubre de 2026</p></div>
+<div class="para"><p>Para: <b>autónoma, diseño web</b>. Estimación directa</p><p>Alicante, 12 de octubre de 2026</p></div>
 <h1>Tu tercer trimestre de 2026</h1>
-<p class="intro">Hola, Lucía. Estos son los importes del 303 y el 130 de julio a septiembre, calculados con las facturas y tickets que nos has mandado. Si estás de acuerdo, los presentamos y se cargan en tu cuenta el día 20.</p>
+<p class="intro">Hola. Estos son los importes del 303 y el 130 de julio a septiembre, calculados con las facturas y tickets que nos has mandado. Si estás de acuerdo, los presentamos y se cargan en tu cuenta el día 20.</p>
 <div class="total"><span>A pagar el 20 de octubre</span><strong>{e(iva + irpf)}</strong></div>
 <h2>Modelo 303, IVA del trimestre <em>{e(iva)}</em></h2>
 <table>
@@ -86,7 +84,7 @@ tr.res td {{ font-weight: 700; border-bottom: none; }}
 <li>El día 20 Hacienda carga el importe en tu cuenta domiciliada.</li>
 </ol>
 <p class="firma"><b>Francisco Seva Soriano</b><span>Economista colegiado n.º 4174 del Colegio de Economistas de Alicante</span></p>
-<div class="pie"><span>Ejemplo del aviso que enviamos antes de cada trimestre. Persona, cifras y fechas ficticias.</span><span>fiscalyx.com</span></div>
+<div class="pie"><span>Modelo del aviso que enviamos antes de cada trimestre.</span><span>fiscalyx.com</span></div>
 </body></html>"""
 
 async def main():

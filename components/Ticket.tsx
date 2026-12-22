@@ -9,14 +9,14 @@ const lineas = [
   "Tu declaración de la Renta",
   "Asesor asignado",
   "Reunión al mes, si la pides",
-  "Hasta 100 facturas/trim.",
+  "Hasta 100 facturas al trimestre",
 ];
 
 export function Ticket() {
   return (
     <figure className="ticket">
-      <p className="ticket-titulo">FISCALYX · GESTORÍA ONLINE</p>
-      <p className="ticket-sub">Plan autónomo · cuota mensual</p>
+      <p className="ticket-titulo">Cuota de autónomo</p>
+      <p className="ticket-sub">Un mes con todo dentro</p>
       <table>
         <caption className="visualmente-oculto">Lo que incluye la cuota del plan de autónomos</caption>
         <tbody>
@@ -29,7 +29,7 @@ export function Ticket() {
         </tbody>
         <tfoot>
           <tr>
-            <th scope="row">TOTAL</th>
+            <th scope="row">Total</th>
             <td>{prices.autonomoMes},00 €</td>
           </tr>
         </tfoot>

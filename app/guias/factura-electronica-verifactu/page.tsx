@@ -20,7 +20,7 @@ export default function FacturaElectronica() {
         titulo: "Llega a tu fecha con todo preparado",
         texto: "Te ayudamos a elegir un programa de facturación adaptado y revisamos tus primeras facturas para que salgan bien desde el primer día.",
         href: "/empezar/?plan=autonomo",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },

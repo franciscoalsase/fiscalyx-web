@@ -188,7 +188,7 @@ export default function Calculadora() {
               </p>
             </div>
             <Link className="boton boton-claro" href="/empezar/?plan=autonomo">
-              Calcula tu cuota<span className="visualmente-oculto"> como autónomo</span>
+              Mira tu precio<span className="visualmente-oculto"> como autónomo</span>
             </Link>
           </div>
         </section>

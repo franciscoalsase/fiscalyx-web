@@ -166,7 +166,7 @@ export default function Autonomos() {
               </p>
               <div className="acciones">
                 <Link className="boton boton-principal" href="/empezar/?plan=autonomo">
-                  Calcula tu cuota<span className="visualmente-oculto"> como autónomo</span>
+                  Mira tu precio<span className="visualmente-oculto"> como autónomo</span>
                 </Link>
                 <a
                   className="enlace-sencillo"

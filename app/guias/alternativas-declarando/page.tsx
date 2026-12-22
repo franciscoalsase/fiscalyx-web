@@ -27,7 +27,7 @@ export default function Alternativas() {
         titulo: "Compáranos con tu gestoría actual",
         texto: "Te decimos por escrito qué incluye tu cuota y qué va aparte, y si te cambias, coordinamos el cambio nosotros.",
         href: "/empezar/?plan=autonomo",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={fuentesAlternativas("declarando")}
     >

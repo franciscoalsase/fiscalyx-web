@@ -22,7 +22,7 @@ export default function Modelo347() {
         titulo: "Lo cuadramos por ti",
         texto: "Preparamos el 347 con tu contabilidad y lo revisamos contigo antes de presentarlo. Dentro de la cuota.",
         href: "/empezar/",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: modelo 347, declaración anual de operaciones con terceras personas", url: "https://sede.agenciatributaria.gob.es/Sede/procedimientos/GI27.shtml" },

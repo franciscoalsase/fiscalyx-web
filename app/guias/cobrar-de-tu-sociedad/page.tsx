@@ -21,7 +21,7 @@ export default function CobrarSociedad() {
         titulo: "Decidimos contigo cuánto y cómo cobrar",
         texto: "Cada año calculamos qué combinación de sueldo y dividendos te deja más dinero neto, y preparamos las nóminas, el acta y las retenciones.",
         href: "/empezar/?plan=sociedad",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: cuadro de tipos de retención del IRPF de 2026", url: "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/CUADRO_TIPOS_RETENCION_IRPF_2026.pdf" },

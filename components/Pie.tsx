@@ -18,7 +18,7 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
           </div>
           <div className="cierre-acciones">
             <a className="boton boton-principal" href={contacto}>
-              {alta ? "Calcula tu cuota" : "Pedir presupuesto"}
+              {alta ? "Mira tu precio" : "Pedir presupuesto"}
             </a>
             <a className="enlace-sencillo" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
               Escríbenos por WhatsApp
@@ -32,7 +32,7 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
     )}
     <nav className="barra-movil" aria-label="Contacto rápido">
       <a className="boton boton-principal" href={contacto}>
-        {alta ? "Calcula tu cuota" : "Pedir presupuesto"}
+        {alta ? "Mira tu precio" : "Pedir presupuesto"}
       </a>
       <a className="boton boton-secundario" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
         WhatsApp

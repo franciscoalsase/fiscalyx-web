@@ -37,7 +37,7 @@ export default function AyudasAutonomos() {
         titulo: "Te damos de alta y miramos tus ayudas",
         texto: "El alta en Hacienda y en la Seguridad Social va dentro de la cuota. Te decimos qué ayuda te toca y cuándo pedirla.",
         href: "/empezar/?plan=autonomo",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "SEF Región de Murcia: convocatoria de la Cuota Cero Ampliada 2026", url: "https://www.sefcarm.es/web/pagina?IDCONTENIDO=124331&IDTIPO=10&RASTRO=c%24m70707" },

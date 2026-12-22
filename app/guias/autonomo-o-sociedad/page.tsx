@@ -22,7 +22,7 @@ export default function AutonomoOSociedad() {
         titulo: "Hagamos la cuenta con tus números",
         texto: "Comparamos lo que pagas hoy como autónomo con lo que pagarías con una sociedad, incluidos los costes de la SL. Si compensa, te ayudamos a crearla.",
         href: "/empezar/?plan=sociedad",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Agencia Tributaria: tipos de gravamen del Impuesto sobre Sociedades 2025 y siguientes", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-sociedades-2025/principales-novedades-impuesto-sobre-sociedades-2025/tipos-gravamen.html" },

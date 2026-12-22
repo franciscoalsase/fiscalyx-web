@@ -25,7 +25,7 @@ export default function Calendario2027() {
         titulo: "Que los plazos sean cosa nuestra",
         texto: "Te avisamos antes de cada uno, te llamamos para revisar las cifras y presentamos los modelos. Por una cuota fija y sin permanencia.",
         href: "/empezar/",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026: IVA anual y pagos fraccionados desde 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },

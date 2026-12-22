@@ -35,7 +35,7 @@ export default function GastosDeducibles() {
         titulo: "Que no se te escape ningún gasto",
         texto: "En la llamada antes de cada trimestre repasamos tus gastos contigo y te decimos cuáles entran. Desde 49 € al mes, sin permanencia.",
         href: "/empezar/?plan=autonomo",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026, disposición adicional 67.ª de la Ley del IRPF: 10 % y 3.000 € en 2026 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },

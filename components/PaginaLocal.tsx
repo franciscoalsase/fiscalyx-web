@@ -87,7 +87,7 @@ export function PaginaLocal({
               <p className="entradilla">{entradilla}</p>
               <div className="acciones">
                 <a className="boton boton-principal" href="/empezar/">
-                  Calcula tu cuota<span className="visualmente-oculto"> con Fiscalyx</span>
+                  Mira tu precio<span className="visualmente-oculto"> con Fiscalyx</span>
                 </a>
                 <a
                   className="enlace-sencillo"

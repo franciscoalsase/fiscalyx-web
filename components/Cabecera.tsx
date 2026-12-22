@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
+import { Pausa } from "@/components/Pausa";
 
 const enlaces = [
   { href: "/autonomos/", label: "Autónomos" },
@@ -10,9 +11,9 @@ const enlaces = [
   { href: "/quienes-somos/", label: "Quiénes somos" },
 ];
 
-export function Cabecera({ actual }: { actual?: string }) {
+export function Cabecera({ actual, portada = false }: { actual?: string; portada?: boolean }) {
   return (
-    <header className="cabecera">
+    <header className={portada ? "cabecera cabecera-portada" : "cabecera"}>
       <div className="contenedor">
         <Link href="/" className="marca" aria-label="Fiscalyx, ir al inicio">
           <Logo />
@@ -24,22 +25,28 @@ export function Cabecera({ actual }: { actual?: string }) {
               {e.label}
             </Link>
           ))}
+        </nav>
+
+        <div className="cabecera-acciones">
+          {portada && <Pausa clase="pausa-ancha" />}
           <Link href="/empezar/" className="boton boton-principal boton-pequeno">
             Empezar<span className="visualmente-oculto"> con Fiscalyx</span>
           </Link>
-        </nav>
-
-        <details className="menu-movil">
-          <summary>Menú</summary>
-          <nav aria-label="Principal en móvil">
-            {enlaces.map((e) => (
-              <Link key={e.href} href={e.href} aria-current={actual === e.href ? "page" : undefined}>
-                {e.label}
-              </Link>
-            ))}
-            <Link href="/empezar/">Empezar<span className="visualmente-oculto"> con Fiscalyx</span></Link>
-          </nav>
-        </details>
+          <details className="menu-movil">
+            <summary>
+              <span className="menu-abrir">Menú</span>
+              <span className="menu-cerrar">Cerrar</span>
+            </summary>
+            <nav aria-label="Principal en móvil">
+              {enlaces.map((e) => (
+                <Link key={e.href} href={e.href} aria-current={actual === e.href ? "page" : undefined}>
+                  {e.label}
+                </Link>
+              ))}
+              <Link href="/empezar/">Empezar<span className="visualmente-oculto"> con Fiscalyx</span></Link>
+            </nav>
+          </details>
+        </div>
       </div>
     </header>
   );

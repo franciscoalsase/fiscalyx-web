@@ -3,7 +3,7 @@ import { comunidades, otrasComunidades, ESTATAL_MAX, pct } from "@/lib/comunidad
 
 // Mapa de España coloreado por el tipo máximo del IRPF (estatal + autonómico) de 2026.
 // Escala secuencial de un solo tono, validada: monótona, saltos visibles y extremo claro con contraste.
-const RAMPA = ["#9ab3d8", "#7795c2", "#5677a8", "#3b5984", "#243857"];
+const RAMPA = ["#c3d9d7", "#8fb5b2", "#5a8a88", "#2c5d5f", "#0b2a2e"];
 const CLASES: { hasta: number; texto: string }[] = [
   { hasta: 46, texto: "45–46 %" },
   { hasta: 47, texto: "47 %" },
@@ -40,8 +40,8 @@ export function MapaIrpf({ actual, compacto = false }: { actual?: string; compac
         <title id="mapa-irpf-titulo">Tipo máximo del IRPF en 2026 por comunidad autónoma, sumando la escala estatal y la autonómica</title>
         <defs>
           <pattern id="rayado-foral" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-            <rect width="7" height="7" fill="#efeee9" />
-            <line x1="0" y1="0" x2="0" y2="7" stroke="#cfcdc4" strokeWidth="2" />
+            <rect width="7" height="7" fill="#eef2f1" />
+            <line x1="0" y1="0" x2="0" y2="7" stroke="#b9c6c5" strokeWidth="2" />
           </pattern>
         </defs>
         {mapa.regiones.map((r) => {

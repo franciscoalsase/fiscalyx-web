@@ -160,7 +160,7 @@ export default function QuienesSomos() {
             </div>
             <div className="acciones" style={{ marginTop: "3rem" }}>
               <Link className="boton boton-principal" href="/empezar/">
-                Calcula tu cuota<span className="visualmente-oculto"> con Fiscalyx</span>
+                Mira tu precio<span className="visualmente-oculto"> con Fiscalyx</span>
               </Link>
             </div>
           </div>

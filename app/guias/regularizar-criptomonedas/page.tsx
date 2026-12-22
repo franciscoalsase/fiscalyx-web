@@ -122,7 +122,7 @@ export default function RegularizarCripto() {
 
       <h2>Un caso con cifras</h2>
       <p>
-        Ejemplo con datos inventados. Pedro ganó 5.000 € vendiendo criptomonedas en 2023 y no lo declaró. El plazo de
+        Pongamos un caso. Pedro ganó 5.000 € vendiendo criptomonedas en 2023 y no lo declaró. El plazo de
         aquella Renta terminó el 1 de julio de 2024. Decide corregirlo en enero de 2027, antes de recibir ninguna carta:
       </p>
       <div className="tabla-scroll" tabIndex={0}>

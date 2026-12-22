@@ -76,7 +76,7 @@ export function PaginaComunidad({ slug }: { slug: string }) {
             <div className="cabeza-seccion">
               <h2 id="comunidad-mapa">{c.corto} frente al resto de España</h2>
               <p>
-                Tipo máximo del IRPF en cada comunidad, sumando la mitad estatal. {c.corto} está marcada en amarillo;
+                Tipo máximo del IRPF en cada comunidad, sumando la mitad estatal. {c.corto} lleva el borde naranja;
                 toca cualquier otra para ver su página.
               </p>
             </div>

@@ -141,10 +141,10 @@ export default function InformeOrigenFondos() {
       </ol>
 
       <h2>Un ejemplo</h2>
-      <p>Con datos inventados, así se resume el recorrido de un cliente que quiere dar la entrada de un piso:</p>
+      <p>Así se resume, por ejemplo, el recorrido de alguien que quiere dar la entrada de un piso:</p>
       <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
-          <caption className="visualmente-oculto">Ejemplo ficticio de trazabilidad de unos fondos procedentes de criptomonedas</caption>
+          <caption className="visualmente-oculto">Ejemplo de trazabilidad de unos fondos procedentes de criptomonedas</caption>
           <thead>
             <tr>
               <th scope="col">Fecha</th>

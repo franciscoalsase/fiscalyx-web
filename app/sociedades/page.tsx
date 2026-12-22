@@ -107,7 +107,7 @@ export default function Sociedades() {
               </p>
               <div className="acciones">
                 <a className="boton boton-principal" href="/empezar/?plan=sociedad">
-                  Calcula tu cuota<span className="visualmente-oculto"> con tu sociedad</span>
+                  Mira tu precio<span className="visualmente-oculto"> con tu sociedad</span>
                 </a>
                 <a
                   className="enlace-sencillo"

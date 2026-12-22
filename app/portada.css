@@ -1,0 +1,206 @@
+/* Portada: el hilo del dinero. Los tamaños van en cqw porque todo se mide con el ancho de .fx,
+   que es también el del dibujo (scripts/hilo.src.js). */
+
+.fx {
+  position: relative;
+  overflow: clip;
+  container-type: inline-size;
+  background: #fff;
+  color: var(--tinta);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.fx section { position: relative; }
+.fx canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+.fx h1,
+.fx h2 { font-size: clamp(2.75rem, 6.4cqw, 6.5rem); line-height: 0.96; letter-spacing: -0.028em; }
+
+.fx-dentro { position: relative; z-index: 1; max-width: 1920px; margin: 0 auto; padding-inline: var(--margen); }
+
+/* ---------- Primera pantalla ---------- */
+
+.fx-hero {
+  display: flex;
+  flex-direction: column;
+  height: clamp(630px, 100vh, 940px);
+  height: clamp(630px, 100svh, 940px);
+  margin-top: calc(var(--alto-cabecera) * -1);
+  padding: var(--alto-cabecera) var(--margen) clamp(20px, 3.4vh, 36px);
+  background: #fff;
+}
+
+.fx-hero > :not(canvas) { position: relative; z-index: 2; }
+
+.fx .fx-hero h1 {
+  margin-top: clamp(6px, 2.2vh, 32px);
+  max-width: 9.6em;
+  font-size: clamp(45px, min(7cqw, 19.5vh - 54px), 118px);
+  text-wrap: balance;
+}
+
+.fx-mandos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(22px, 3cqw, 44px);
+  max-width: min(660px, 56cqw);
+  margin-top: clamp(14px, 2.9vh, 38px);
+}
+
+.fx-mando { flex: 1 1 min(280px, 26cqw); }
+.fx-mando + .fx-mando { flex-basis: min(240px, 22cqw); }
+.fx-mando label { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-weight: 500; }
+.fx-mando strong { font: 400 28px / 1.1 var(--titular); white-space: nowrap; }
+
+.fx-retencion { flex: 1 1 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.fx-retencion label { display: inline-flex; align-items: center; gap: 12px; min-height: 34px; font-weight: 500; cursor: pointer; }
+.fx-retencion input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--tinta); }
+
+.fx input[type="range"] { appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; cursor: grab; touch-action: pan-y; }
+.fx input[type="range"]:active { cursor: grabbing; }
+.fx input[type="range"]::-webkit-slider-runnable-track { height: 2px; background: var(--tinta); }
+.fx input[type="range"]::-moz-range-track { height: 2px; background: var(--tinta); }
+.fx input[type="range"]::-webkit-slider-thumb { appearance: none; width: 38px; height: 38px; margin-top: -18px; border: 5px solid #fff; border-radius: 50%; background: var(--tinta); box-shadow: 0 0 0 2px var(--tinta); }
+.fx input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; border: 5px solid #fff; border-radius: 50%; background: var(--tinta); box-shadow: 0 0 0 2px var(--tinta); }
+
+.fx-reparto {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(max-content, 1fr)) minmax(max-content, 2.9fr);
+  gap: 14px;
+  align-items: end;
+  margin-top: auto;
+}
+
+.fx-reparto p { font-weight: 500; line-height: 1.25; }
+.fx-reparto [data-ver^="c"]:not([data-ver="cobras"]) { font: 400 clamp(20px, 2.5cqw, 40px) / 1.1 var(--titular); white-space: nowrap; }
+.fx-c1 { color: #a81f0b; }
+.fx-c2 { color: #2431b8; }
+.fx-c3 { color: #7d155c; }
+
+.fx-tuyo p:first-child { width: 0; min-width: 100%; font-size: clamp(17px, 1.4cqw, 21px); font-weight: 600; }
+.fx-reparto .fx-tuyo [data-ver="c4"] { font-size: clamp(54px, min(7.6cqw, 16.5vh), 140px); line-height: 0.95; letter-spacing: -0.03em; transition: font-size 0.35s; }
+
+.fx-boton {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: var(--tinta);
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.fx-boton:hover { background: var(--bermellon); color: #fff; }
+
+/* ---------- Un trimestre ---------- */
+
+.fx-noche { background: var(--tinta); color: var(--salmon); }
+.fx-noche a { color: inherit; }
+.fx-noche a:hover { color: #fff; }
+.fx-noche :focus-visible { outline-color: var(--salmon); }
+.fx-pasos { padding-block: clamp(150px, 15cqw, 220px) clamp(80px, 9cqw, 140px); }
+.fx-pasos h2 { max-width: 6em; }
+.fx-quien { max-width: 17em; margin-top: 26px; font-size: 21px; line-height: 1.45; }
+.fx-pasos ol { list-style: none; margin: 0; padding: 0; }
+.fx-paso { width: 30%; margin: clamp(60px, 6cqw, 100px) 0 0 57%; }
+.fx-paso-2 { margin-left: 8%; }
+.fx-paso h3 { font-size: clamp(30px, 3.1cqw, 50px); line-height: 1.04; }
+.fx-paso h3 + p { margin-top: 14px; font-size: 21px; line-height: 1.45; }
+.fx-fecha { margin-top: clamp(90px, 15cqw, 230px); text-align: center; }
+.fx-fecha h3 { font-size: clamp(50px, 13cqw, 210px); line-height: 0.9; letter-spacing: -0.035em; text-wrap: nowrap; }
+.fx-fecha p { margin-top: 22px; font-size: clamp(20px, 1.7cqw, 25px); line-height: 1.4; }
+
+/* ---------- Precio ---------- */
+
+.fx-precio { background: var(--naranja); }
+.fx-precio .fx-dentro { padding-bottom: clamp(60px, 6cqw, 96px); }
+.fx-cifra { height: clamp(330px, 52cqw, 800px); }
+.fx-precio .fx-estrecho { max-width: min(760px, 58cqw); margin-top: clamp(70px, 10cqw, 170px); }
+.fx-precio a { text-decoration-color: currentColor; }
+.fx-precio a:hover { color: var(--tinta); text-decoration-thickness: 4px; }
+.fx-lema { font: 400 clamp(34px, 4cqw, 62px) / 1 var(--titular); letter-spacing: -0.02em; }
+
+.fx-texto { max-width: min(30em, 58cqw); margin-top: 20px; font-size: 21px; line-height: 1.45; }
+
+.fx-lista { list-style: none; max-width: min(760px, 58cqw); margin: 40px 0 0; padding: 0; border-top: 2px solid var(--tinta); font-size: 20px; line-height: 1.35; }
+.fx-lista li { display: flex; justify-content: space-between; gap: 18px; padding: 15px 0; border-bottom: 1px solid var(--tinta); }
+.fx-lista a,
+.fx-lista b,
+.fx-lista-fuerte li { font-weight: 600; }
+.fx-lista span { text-align: right; }
+
+/* ---------- Garantía, preguntas y enlaces ---------- */
+
+.fx-garantia { background: #fff; }
+.fx-garantia .fx-dentro { padding-block: clamp(80px, 9cqw, 150px); }
+.fx-garantia h2 { max-width: 7.4em; }
+.fx .fx-segundo { max-width: none; margin: clamp(80px, 8cqw, 130px) 0 22px; font-size: clamp(34px, 4cqw, 62px); line-height: 1; letter-spacing: -0.02em; }
+.fx .preguntas-plegables { max-width: min(760px, 58cqw); }
+.fx-segundo + .fx-lista { margin-top: 0; }
+.fx-enlaces li { padding: 0; }
+.fx-enlaces a { display: block; width: 100%; padding: 15px 0; text-decoration-color: transparent; }
+.fx-enlaces a:hover { text-decoration-color: currentColor; }
+
+/* ---------- Contacto ---------- */
+
+.fx-final,
+.fx .revisado { background: var(--salmon); }
+.fx-final .fx-dentro { padding-block: clamp(230px, 26cqw, 380px) 40px; }
+
+.fx-caso summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(40px, 5cqw, 78px) 20px clamp(46px, 5.6cqw, 88px);
+  background: var(--tinta);
+  color: var(--salmon);
+  font: 400 clamp(40px, 7.4cqw, 122px) / 0.96 var(--titular);
+  letter-spacing: -0.03em;
+  text-align: center;
+  cursor: pointer;
+  list-style: none;
+}
+.fx-caso summary::-webkit-details-marker { display: none; }
+.fx-caso summary:hover { background: var(--bermellon); color: #fff; }
+.fx-caso[open] summary { padding-block: clamp(22px, 2.4cqw, 36px); font-size: clamp(32px, 4cqw, 62px); }
+.fx-formulario { padding: clamp(24px, 4cqw, 56px) clamp(20px, 5cqw, 80px) clamp(30px, 4.4cqw, 64px); background: #fff; }
+.fx-formulario .fx-texto { margin: 0 0 24px; }
+.fx-formulario .formulario { max-width: 46rem; padding: 0; border: 0; }
+
+.fx-vias { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 40px; list-style: none; margin: 26px 0 0; padding: 0; font-size: 20px; font-weight: 600; }
+.fx-vias a { display: inline-flex; align-items: center; min-height: 44px; }
+.fx-nota { max-width: 62em; margin-top: 56px; font-size: 15px; }
+.fx .revisado { max-width: none; padding: 0 var(--margen) 40px; font-size: 15px; }
+.fx .revisado p { border: 0; padding: 0; margin: 0; max-width: none; }
+
+/* ---------- Estrecho ---------- */
+
+@container (max-width: 1320px) {
+  .fx-ancho-solo { display: none; }
+}
+@container (min-width: 780px) and (max-width: 1099px) {
+  .fx-boton { width: 0; min-width: 100%; padding-inline: 14px; font-size: 16px; }
+}
+
+@container (max-width: 779px) {
+  .fx-hero { height: auto; min-height: 0; padding-bottom: 28px; }
+  .fx .fx-hero h1 { margin-top: 10px; font-size: clamp(36px, max(min(9.6cqw, 46px), 7.2cqw), 56px); }
+  .fx-mandos { max-width: none; row-gap: 8px; }
+  .fx-retencion label { min-height: 46px; }
+  .fx-reparto { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 128px; padding-left: 116px; }
+  .fx-reparto > div { display: flex; align-items: baseline; justify-content: space-between; height: 50px; }
+  .fx-reparto [data-ver^="c"]:not([data-ver="cobras"]) { font-size: 27px; }
+  .fx-reparto > .fx-tuyo { display: block; height: auto; padding-top: 22px; }
+  .fx-pasos { padding-right: 92px; }
+  .fx-paso { width: auto; margin-inline: 0; }
+  .fx-fecha { text-align: left; }
+  .fx-estrecho { padding-right: 76px; }
+  .fx-precio .fx-estrecho { padding-right: 56px; }
+  .fx-precio .fx-estrecho,
+  .fx-texto,
+  .fx-lista,
+  .fx .preguntas-plegables { max-width: none; }
+}

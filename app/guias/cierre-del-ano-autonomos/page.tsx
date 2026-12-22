@@ -22,7 +22,7 @@ export default function CierreAnoAutonomos() {
         titulo: "Cerramos tu año contigo",
         texto: "Antes del cuarto trimestre te llamamos, repasamos ingresos, gastos y cotización, y te decimos cuánto vas a pagar en enero y en la Renta.",
         href: "/empezar/?plan=autonomo",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Ley 35/2006 del IRPF, artículos 14, 28, 30, 51 y 52 (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
@@ -115,7 +115,7 @@ export default function CierreAnoAutonomos() {
         <Link href="/guias/gastos-deducibles-autonomos/">Gastos deducibles de autónomos</Link>.
       </p>
       <p>
-        Ejemplo con datos inventados: si tu tipo marginal de IRPF es el 30 %, comprar en diciembre una impresora de 250 €
+        Por ejemplo, si tu tipo marginal de IRPF es el 30 %, comprar en diciembre una impresora de 250 €
         que ibas a comprar en enero te ahorra 75 € en la Renta de 2026. Comprarla sin necesitarla te cuesta 175 €.
       </p>
 

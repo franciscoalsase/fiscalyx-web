@@ -29,7 +29,7 @@ export default function IrpfComunidades() {
         titulo: "Tu Renta, con las deducciones de tu comunidad",
         texto: "Llevamos autónomos y sociedades de todas las comunidades de régimen común, con la escala y las deducciones autonómicas aplicadas.",
         href: "/empezar/",
-        boton: "Calcula tu cuota",
+        boton: "Mira tu precio",
       }}
       fuentes={[
         { nombre: "Ministerio de Hacienda: Tributación Autonómica, medidas 2026, capítulo I", url: "https://www.hacienda.gob.es/SGFAL/FinanciacionTerritorial/Autonomica/Capitulo-I-Tributacion-Autonomica-2026.pdf" },

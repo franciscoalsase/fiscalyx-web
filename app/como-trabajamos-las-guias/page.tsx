@@ -116,7 +116,7 @@ export default function ComoTrabajamos() {
 
       <h2>Cómo calculamos los ejemplos</h2>
       <p>
-        Los ejemplos con cifras usan datos inventados y las tablas de la norma vigente en la fecha de la guía. Las
+        Los ejemplos con cifras no son casos de clientes: sirven para explicar la cuenta y usan las tablas de la norma vigente en la fecha de la guía. Las
         calculadoras indican con qué tablas trabajan. Son una estimación para orientarte, no sustituyen el estudio de tu
         caso.
       </p>

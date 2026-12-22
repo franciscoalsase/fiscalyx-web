@@ -132,7 +132,7 @@ export default function CoinbaseHacienda() {
 
       <h2>Un caso con cifras</h2>
       <p>
-        Ejemplo con datos inventados. Marta usa Coinbase y en 2026 hace esto:
+        Pongamos un caso. Marta usa Coinbase y en 2026 hace esto:
       </p>
       <ul>
         <li>

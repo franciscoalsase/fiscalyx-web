@@ -1,42 +1,25 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import "./globals.css";
 import { site } from "@/lib/site";
 
-const sans = localFont({
-  src: "./fuentes/schibsted.woff2",
-  weight: "400 900",
-  variable: "--fuente-sans",
-  display: "swap",
-  fallback: ["Helvetica Neue", "Arial", "sans-serif"],
-});
-
-const serif = localFont({
-  src: "./fuentes/source-serif.woff2",
-  weight: "200 900",
-  variable: "--fuente-serif",
+// Dos letras con licencia abierta (OFL): Gloock para los titulares y las cifras, Familjen Grotesk para todo lo demás.
+const titular = localFont({
+  src: "./fuentes/gloock.woff2",
+  weight: "400",
+  variable: "--fuente-titular",
   display: "swap",
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
-// Letra del móvil de la portada (Inter, OFL): sustituye a la del sistema, que en Windows y Android sale Arial.
-const ios = localFont({
-  src: "./fuentes/inter.woff2",
-  weight: "100 900",
-  variable: "--fuente-ios",
+const texto = localFont({
+  src: "./fuentes/familjen.woff2",
+  weight: "400 700",
+  variable: "--fuente-texto",
   display: "swap",
-  preload: false,
-  fallback: ["-apple-system", "Helvetica Neue", "Arial", "sans-serif"],
-});
-
-// Letra de mano, solo para las notas al margen de los documentos de ejemplo.
-const mano = localFont({
-  src: "./fuentes/kalam.woff2",
-  weight: "400",
-  variable: "--fuente-mano",
-  display: "swap",
-  preload: false,
-  fallback: ["Comic Sans MS", "cursive"],
+  fallback: ["Helvetica Neue", "Arial", "sans-serif"],
 });
 
 export const metadata: Metadata = {
@@ -119,11 +102,13 @@ const datosEstructurados = {
 
 const efectos = `document.documentElement.classList.add("js");
 addEventListener("DOMContentLoaded",function(){
-  // Las cifras del aviso de ejemplo se muestran fijas (sin contador), para que cuadren siempre; solo se subraya el total.
-  var mk=document.querySelector(".portada mark[data-contar]");
-  if(mk&&!matchMedia("(prefers-reduced-motion: reduce)").matches){mk.classList.add("por-subrayar");setTimeout(function(){mk.classList.add("subrayar")},700)}
   var els=document.querySelectorAll("[data-revelar]");
-  var pa=document.querySelector(".portada .acciones"),bm=document.querySelector(".barra-movil");
+  // La cabecera de la portada deja ver los hilos y se vuelve blanca al bajar.
+  var cp=document.querySelector(".cabecera-portada");
+  if(cp){var pg=function(){cp.classList.toggle("pegada",scrollY>12)};addEventListener("scroll",pg,{passive:true});pg()}
+  document.addEventListener("keydown",function(e){var m=e.key==="Escape"&&document.querySelector(".menu-movil[open]");if(m){m.removeAttribute("open");m.querySelector("summary").focus()}});
+  if(location.hash==="#contacto"){var ca=document.querySelector(".fx-caso");if(ca)ca.open=true}
+  var pa=document.querySelector(".portada .acciones, .fx-tuyo"),bm=document.querySelector(".barra-movil");
   if(pa&&bm&&("IntersectionObserver" in window)){new IntersectionObserver(function(es){bm.classList.toggle("oculta",es[0].isIntersecting)}).observe(pa)}
   if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("visible")});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}})},{threshold:0.35});
@@ -133,9 +118,12 @@ addEventListener("DOMContentLoaded",function(){
 // Vercel Web Analytics: sin cookies y sin datos personales. Carga el script de forma diferida.
 const analitica = `window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};if(/fiscalyx\\.com$/.test(location.hostname)){var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s)}`;
 
+// El nombre cambia con el contenido, para que nadie se quede con una copia vieja en la caché.
+const cinta = `/cinta.js?v=${createHash("md5").update(readFileSync("public/cinta.js")).digest("hex").slice(0, 8)}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${sans.variable} ${serif.variable} ${mano.variable} ${ios.variable}`} suppressHydrationWarning>
+    <html lang="es" className={`${titular.variable} ${texto.variable}`} suppressHydrationWarning>
       <head>
         <script id="efectos" dangerouslySetInnerHTML={{ __html: efectos }} />
         <script id="analitica" dangerouslySetInnerHTML={{ __html: analitica }} />
@@ -145,6 +133,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Saltar al contenido
         </a>
         {children}
+        <script id="cinta" src={cinta} defer />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(datosEstructurados) }}

@@ -112,7 +112,7 @@ export default function KrakenHacienda() {
       </ol>
 
       <h2>Un caso con cifras</h2>
-      <p>Ejemplo con datos inventados y sin comisiones. Javier usa Kraken y en 2026 hace esto:</p>
+      <p>Pongamos un caso, sin comisiones. Javier usa Kraken y en 2026 hace esto:</p>
       <ul>
         <li>
           <strong>Cobra staking de DOT</strong> a lo largo del año por un valor total de 300 €, el día en que le llega

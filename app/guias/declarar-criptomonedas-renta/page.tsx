@@ -185,7 +185,7 @@ export default function DeclararCriptoRenta() {
       </p>
 
       <h2>Un caso con cifras, de principio a fin</h2>
-      <p>Ejemplo con datos inventados y sin comisiones. Ana hizo esto en 2026:</p>
+      <p>Pongamos un caso, sin comisiones. Ana hizo esto en 2026:</p>
       <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">
           <thead>
