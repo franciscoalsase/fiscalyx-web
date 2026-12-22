@@ -56,7 +56,7 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
     precio: `${prices.autonomoMes} € al mes`,
     renta: "Incluida, la del titular",
     permanencia: "No",
-    software: "El que ya uses; si no tienes, te recomendamos uno",
+    software: "El que ya uses; si no tienes, te dejamos uno configurado",
     fuente: "/precios/",
   },
 ];

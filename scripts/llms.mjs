@@ -30,6 +30,7 @@ const CLAVE = [
   "regularizar-criptomonedas",
   "dac8-criptomonedas",
   "gastos-deducibles-autonomos",
+  "programas-facturacion-gratis-autonomos",
   "modelo-303-iva-trimestral",
   "modelo-130-retenciones",
   "cuanto-cuesta-una-gestoria",

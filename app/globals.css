@@ -3535,6 +3535,10 @@ main > .seccion:has(> .contacto) ~ .revisado { background: var(--salmon); }
 .mapa-actual path { stroke: var(--naranja); }
 .mapa-irpf svg { max-width: 860px; }
 
+@media (max-width: 560px) {
+  .tabla-guia tbody th[scope="row"] { min-width: 6.5rem; padding-right: 0.75rem; }
+}
+
 @media print {
   .cinta, .fx canvas, .barra-movil, .cabecera, .pie, .cierre { display: none !important; }
   body { color: #000; }

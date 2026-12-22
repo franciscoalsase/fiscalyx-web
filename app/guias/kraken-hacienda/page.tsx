@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Articulo } from "@/components/Articulo";
 
 export const metadata: Metadata = {
-  title: "Kraken y Hacienda: qué informa y cómo declararlo",
+  title: "¿Kraken informa a Hacienda? Sí, y qué declarar",
   description:
-    "Qué sabrá Hacienda de tu cuenta de Kraken con DAC8, qué archivos descargar (operaciones y libro mayor) y cómo declarar ventas, staking y futuros.",
+    "Kraken comunica tus datos a Hacienda por DAC8 y los de 2026 llegan en 2027. Qué dos archivos descargar y cómo declarar ventas, cambios, staking y futuros.",
   alternates: { canonical: "/guias/kraken-hacienda/" },
 };
 

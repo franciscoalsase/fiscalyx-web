@@ -21,7 +21,7 @@ const preguntas = [
   },
   {
     p: "¿Qué programa de facturación tengo que usar?",
-    r: "El que ya uses, si cumple con la normativa de facturación de Hacienda. Si no tienes ninguno, te recomendamos uno sencillo y te ayudamos a configurarlo.",
+    r: "El que ya uses, si cumple la normativa. Y si no tienes, te dejamos uno puesto: lo elegimos contigo, ponemos tu logo y hacemos juntos la primera factura. Si haces pocas facturas, hay opciones gratis.",
   },
   {
     p: "¿Y si Hacienda me envía un requerimiento?",
@@ -203,6 +203,9 @@ export default function Inicio() {
                 </li>
                 <li>
                   <Link href="/guias/gastos-deducibles-autonomos/">Qué gastos puedes deducir</Link>
+                </li>
+                <li>
+                  <Link href="/guias/programas-facturacion-gratis-autonomos/">Programas para facturar gratis</Link>
                 </li>
                 <li>
                   <Link href="/guias/modelo-303-iva-trimestral/">Cómo funciona el IVA trimestral</Link>

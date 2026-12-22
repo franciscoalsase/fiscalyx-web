@@ -8,6 +8,13 @@ export type Guia = {
 
 export const guias: Guia[] = [
   {
+    slug: "programas-facturacion-gratis-autonomos",
+    titulo: "Programas de facturación gratis para autónomos",
+    resumen: "Cuáles son gratis, hasta cuántas facturas llegan, cuáles cumplen VeriFactu y a cuál pasar si te quedas corto.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
     slug: "ayudas-autonomos",
     titulo: "Ayudas para hacerte autónomo: Comunitat Valenciana, Murcia y Madrid",
     resumen: "La tarifa plana estatal y lo que añade cada comunidad: la Tarifa Cero de Madrid, la Cuota Cero Ampliada de Murcia y qué hay en la Comunitat Valenciana.",

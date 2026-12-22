@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Articulo } from "@/components/Articulo";
 
 export const metadata: Metadata = {
@@ -140,7 +141,8 @@ export default function FacturaElectronica() {
       <ol>
         <li>
           <strong>Elige un programa adaptado.</strong> Pregunta a tu proveedor si ya cumple el reglamento y si
-          incluye la modalidad VeriFactu. Muchos programas de facturación ya lo ofrecen.
+          incluye la modalidad VeriFactu. Muchos programas ya lo ofrecen, también
+          algunos <Link href="/guias/programas-facturacion-gratis-autonomos/">gratis</Link>.
         </li>
         <li>
           <strong>No lo dejes para septiembre de 2028.</strong> Cambiar de programa a mitad de un trimestre

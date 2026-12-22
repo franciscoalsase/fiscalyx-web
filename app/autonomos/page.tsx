@@ -29,6 +29,7 @@ const trato = [
   { t: "Revisamos tu cuota de autónomo", d: "Para que no te llegue una regularización de golpe." },
   { t: "Una llamada antes de cada trimestre", d: "Quince minutos para saber cuánto vas a pagar." },
   { t: "WhatsApp con tu asesor", d: "La misma persona, en 24 horas laborables." },
+  { t: "Tu programa de facturas, puesto", d: "Lo elegimos contigo, ponemos tu logo y hacemos juntos la primera." },
   { t: "Cartas de Hacienda explicadas", d: "Nos la reenvías y te decimos qué hacer." },
 ];
 
@@ -70,7 +71,7 @@ const preguntas = [
   },
   {
     p: "¿Qué programa de facturación tengo que usar?",
-    r: "El que ya uses, si cumple la normativa. Si no tienes ninguno, te recomendamos uno sencillo y te ayudamos a configurarlo. Lo importante es que nos llegue cada trimestre sin que tengas que pensar en ello.",
+    r: "El que ya uses, si cumple la normativa. Y si no tienes, te dejamos uno puesto: lo elegimos contigo, ponemos tu logo y hacemos juntos la primera factura. Si haces pocas facturas, hay opciones gratis. Con acceso a tu programa, cogemos nosotros las facturas que emites y tú solo nos mandas los gastos.",
   },
   {
     p: "¿Y la Renta de mi pareja?",
@@ -371,7 +372,7 @@ export default function Autonomos() {
               <h2 id="preguntas-aut">Dudas de autónomos antes de empezar</h2>
             </div>
             <Preguntas lista={preguntas} />
-            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "renta-autonomos", "requerimiento-hacienda", "gastos-deducibles-autonomos", "cuota-autonomos-2027", "factura-electronica-verifactu"]} />
+            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "programas-facturacion-gratis-autonomos", "renta-autonomos", "requerimiento-hacienda", "gastos-deducibles-autonomos", "cuota-autonomos-2027", "factura-electronica-verifactu"]} />
             <p style={{ marginTop: "2rem" }}>
               ¿Tienes una sociedad? <Link href="/sociedades/">Mira el plan de sociedades</Link>.
             </p>

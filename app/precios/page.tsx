@@ -132,6 +132,7 @@ export default function Precios() {
                     <li>Alta en Hacienda y Seguridad Social</li>
                     <li>Asesor asignado, WhatsApp y llamada trimestral</li>
                     <li>Hasta 100 facturas al trimestre</li>
+                    <li>Tu programa de facturas, configurado</li>
                     <li>Seguimiento y reunión al mes, si la pides</li>
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=autonomo">Calcular y empezar como autónomo</Link>

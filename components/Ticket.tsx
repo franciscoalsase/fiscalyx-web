@@ -10,6 +10,7 @@ const lineas = [
   "Asesor asignado",
   "Reunión al mes, si la pides",
   "Hasta 100 facturas al trimestre",
+  "Tu programa de facturas, configurado",
 ];
 
 export function Ticket() {
