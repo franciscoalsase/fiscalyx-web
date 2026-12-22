@@ -80,8 +80,9 @@ export default function GestoriaVegaBaja() {
             <p>
               Ese índice no es fijo. Cada primavera Hacienda rebaja los de los cultivos y municipios que han tenido un
               mal año por sequía, granizo o plagas. Para la Renta de 2025 lo hizo la Orden HAC/484/2026, de 14 de mayo.
-              Además, todo el que tributa por módulos se aplica en 2026 una reducción general del 5&nbsp;% sobre el
-              rendimiento. Antes de presentar tu Renta comprobamos qué índice le toca a cada cultivo y a cada parcela.
+              Además, todo el que tributa por módulos se aplica en 2026 una reducción general del 10&nbsp;% sobre el
+              rendimiento: el 5&nbsp;% de la orden de módulos más 5 puntos del Real Decreto-ley 43/2026, convalidado
+              el 22 de diciembre. Antes de presentar tu Renta comprobamos qué índice le toca a cada cultivo y a cada parcela.
             </p>
             <p>
               Puedes seguir en módulos mientras tus ingresos agrarios no pasen de 250.000&nbsp;€, y la compensación

@@ -33,7 +33,7 @@ const script = `(function(){
     // Autónomo persona física
     var ssA=baseMin(benef*0.93/12)*0.315*12;
     var rn=Math.max(0,benef-ssA);
-    var irpfA=irpf(rn-Math.min(rn*0.05,2000));
+    var irpfA=irpf(rn-Math.min(rn*0.10,3000));
     var netoA=benef-ssA-irpfA;
     // Sociedad: socio administrador con sueldo
     var ssS=Math.max(1424.40,baseMin(sueldo*0.97/12))*0.315*12;
@@ -183,13 +183,15 @@ export default function CalculadoraForma() {
 
               <p className="aclaracion">
                 Estimación orientativa con las cifras de 2026: escala general del IRPF con el mínimo personal,
-                cotización por la base mínima de tu tramo (y la del autónomo societario, 1.424,40 € al mes), tipos de
+                gastos de difícil justificación del 10 % con tope de 3.000 € (los de 2026), cotización por la base mínima de
+                tu tramo (y la del autónomo societario, 1.424,40 € al mes), tipos de
                 microempresa del Impuesto sobre Sociedades (19 % y 21 %) y la diferencia entre nuestras cuotas de
                 gestoría. No incluye deducciones personales ni la escala propia de tu comunidad autónoma.
               </p>
               <p className="aclaracion parametros">
-                Parámetros revisados el 2 de diciembre de 2026, según la Ley 35/2006 del IRPF (artículos 63 y 66), la Ley
-                27/2014 del Impuesto sobre Sociedades (artículo 29) y la Orden PJC/297/2026 de cotización.
+                Parámetros revisados el 22 de diciembre de 2026, según la Ley 35/2006 del IRPF (artículos 63 y 66 y
+                disposición adicional 67.ª), la Ley 27/2014 del Impuesto sobre Sociedades (artículo 29) y la Orden
+                PJC/297/2026 de cotización.
               </p>
             </div>
           </div>

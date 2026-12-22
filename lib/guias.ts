@@ -87,7 +87,7 @@ export const guias: Guia[] = [
   {
     slug: "factura-electronica-verifactu",
     titulo: "VeriFactu y factura electrónica: qué cambia y cuándo te toca",
-    resumen: "Un real decreto-ley retrasa VeriFactu a octubre de 2028, pendiente de convalidación. Las dos fechas posibles y qué hacer ya.",
+    resumen: "VeriFactu llega el 6 de octubre de 2028 para sociedades y autónomos, ya convalidado. Qué cambia y qué hacer ya.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
   },

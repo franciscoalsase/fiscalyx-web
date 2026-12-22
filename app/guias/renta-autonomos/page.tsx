@@ -49,7 +49,8 @@ export default function RentaAutonomos() {
         </li>
         <li>
           <strong>Menos los gastos de difícil justificación</strong>, un porcentaje fijo que se aplica en estimación
-          directa simplificada, con un tope de 2.000 € al año.
+          directa simplificada. En la Renta de 2026 es el 10 %, con un tope de 3.000 € al año; lo normal es el 5 % y
+          2.000 €.
         </li>
         <li>
           <strong>Menos, en su caso, la reducción por rendimientos bajos</strong>, que se aplica sola si tus rentas no

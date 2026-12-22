@@ -5,7 +5,7 @@ import { Articulo } from "@/components/Articulo";
 export const metadata: Metadata = {
   title: "Gastos deducibles de autónomos en 2026",
   description:
-    "Qué gastos puede deducirse un autónomo en el IRPF y en el IVA en 2026: suministros, dietas, vehículo, seguro médico y el 5 % de difícil justificación.",
+    "Qué gastos puede deducirse un autónomo en el IRPF y en el IVA en 2026: suministros, dietas, vehículo, seguro médico y el 10 % de difícil justificación.",
   alternates: { canonical: "/guias/gastos-deducibles-autonomos/" },
 };
 
@@ -38,6 +38,7 @@ export default function GastosDeducibles() {
         boton: "Calcula tu cuota",
       }}
       fuentes={[
+        { nombre: "Real Decreto-ley 43/2026, disposición adicional 67.ª de la Ley del IRPF: 10 % y 3.000 € en 2026 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
         { nombre: "Agencia Tributaria: estimación directa simplificada y difícil justificación", url: "https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Presentacion/100/7_4_2.html" },
         { nombre: "Agencia Tributaria: gastos del titular de la actividad (dietas)", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c07-rendimientos-actividades-economicas-estimacion-directa/fase-1-determinacion-rendimiento-neto/gastos-fiscalmente-deducibles/gastos-titular-actividad.html" },
         { nombre: "La Moncloa: novedades de la Ley de reformas urgentes del trabajo autónomo", url: "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/minhap/Paginas/2017/021117-autonomos.aspx" },
@@ -101,11 +102,17 @@ export default function GastosDeducibles() {
         límites pasan a 53,34 € y 91,35 €.
       </p>
 
-      <h2>El 5 % que se deduce sin factura</h2>
+      <h2>El 10 % que se deduce sin factura en 2026</h2>
       <p>
-        Si tributas en estimación directa simplificada, que es lo habitual, puedes restar un 5 % de tu rendimiento
-        neto como gastos de difícil justificación, con un máximo de 2.000 € al año. No necesitas ningún justificante:
-        se aplica al calcular la declaración. En 2023 el porcentaje fue del 7 %; desde 2024 vuelve a ser del 5 %.
+        Si tributas en estimación directa simplificada, que es lo habitual, puedes restar un porcentaje de tu
+        rendimiento neto como gastos de difícil justificación. No necesitas ningún justificante: se aplica al
+        calcular la declaración.
+      </p>
+      <p>
+        Para 2026 es el 10 %, con un máximo de 3.000 € al año, en vez del 5 % y 2.000 € habituales. Lo subió el Real
+        Decreto-ley 43/2026, que el Congreso convalidó el 22 de diciembre de 2026. Se aplica en la Renta de 2026, que
+        se presenta en 2027, y ya en el pago fraccionado del cuarto trimestre de 2026. Para 2027, si no se prorroga,
+        vuelve al 5 % y 2.000 €.
       </p>
 
       <p>

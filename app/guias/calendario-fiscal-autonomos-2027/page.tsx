@@ -20,7 +20,7 @@ export default function Calendario2027() {
       titulo="Calendario fiscal de 2027"
       entradilla="Todos los plazos de 2027 para autónomos y sociedades limitadas, mes a mes, y un calendario para descargar en el móvil con aviso cinco días antes de cada uno."
       tema="Autónomos"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Que los plazos sean cosa nuestra",
         texto: "Te avisamos antes de cada uno, te llamamos para revisar las cifras y presentamos los modelos. Por una cuota fija y sin permanencia.",
@@ -28,6 +28,7 @@ export default function Calendario2027() {
         boton: "Calcula tu cuota",
       }}
       fuentes={[
+        { nombre: "Real Decreto-ley 43/2026: IVA anual y pagos fraccionados desde 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
         { nombre: "Agencia Tributaria: calendario del contribuyente", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente.html" },
         { nombre: "Reglamento del IRPF, artículo 110: plazos de los pagos fraccionados", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" },
         { nombre: "Reglamento del IVA, artículo 71: plazos de las autoliquidaciones", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925" },
@@ -87,6 +88,30 @@ export default function Calendario2027() {
       <p className="nota-tabla">
         Fechas calculadas con las reglas generales. La Agencia Tributaria publica el calendario oficial de 2027 a
         finales de año: si cambia algo, actualizamos esta tabla.
+      </p>
+
+      <h2>Dos decisiones para marzo de 2027</h2>
+      <p>
+        El Real Decreto-ley 43/2026, convalidado el 22 de diciembre de 2026, abre durante marzo de 2027 dos opciones
+        con efectos desde el 1 de enero, que se piden con una declaración censal:
+      </p>
+      <ul>
+        <li>
+          <strong>IVA anual.</strong> Si eres persona física y tu volumen de operaciones de 2026 no pasó de 85.000 €,
+          puedes presentar una sola declaración de IVA al año. En abril, julio y octubre se carga en tu cuenta un pago
+          a cuenta de una cuarta parte del IVA del año anterior; si no hubo resultado a ingresar o empiezas ahora, ese
+          pago es cero. No pueden elegirlo quienes están en módulos o en criterio de caja.
+        </li>
+        <li>
+          <strong>Pagos fraccionados del IRPF por domiciliación.</strong> Si en tu última Renta te devolvieron todo o
+          parte de lo adelantado, puedes pagar cada trimestre una cuarta parte de la cuota del último año, sin
+          presentar el 130. Si no lo eliges, el 130 baja al 19 % cuando facturaste menos de 250.000 €. Lo explicamos en
+          la <Link href="/guias/modelo-130-retenciones/">guía del 130</Link>.
+        </li>
+      </ul>
+      <p>
+        Si quieres renunciar a módulos o al régimen simplificado del IVA para 2027, el plazo acaba el 31 de diciembre
+        de 2026.
       </p>
 
       <h2>Si tienes una sociedad limitada</h2>

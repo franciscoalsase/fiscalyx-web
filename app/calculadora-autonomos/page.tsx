@@ -24,7 +24,9 @@ const script = `(function(){
     var ret=parseFloat(f.elements.retencion.value);
     var repercutido=ingresos*tipo, soportado=gIva*0.21, iva=repercutido-soportado;
     var rendimiento=ingresos-gIva-gSin, exento130=ret>0;
-    var irpf=exento130?0:Math.max(0,rendimiento*0.2);
+    var pct=new Date()>=new Date(2027,3,1)?0.19:0.2;
+    var irpf=exento130?0:Math.max(0,rendimiento*pct);
+    set("r-130-pct",pct===0.19?"19 %":"20 %");
     set("r-repercutido",eur(repercutido)); set("r-soportado","− "+eur(soportado));
     set("r-303",iva<0?eur(iva)+" a compensar":eur(iva));
     set("r-rendimiento",eur(rendimiento)); set("r-130",eur(irpf));
@@ -146,7 +148,7 @@ export default function Calculadora() {
                     </td>
                   </tr>
                   <tr className="calc-subtotal">
-                    <th scope="row">Pago del 130 (20 %)</th>
+                    <th scope="row">Pago del 130 (<span id="r-130-pct">20 %</span>)</th>
                     <td className="importe" id="r-130">
                       0,00 €
                     </td>
@@ -168,8 +170,9 @@ export default function Calculadora() {
                 hay que revisar cada factura.
               </p>
               <p className="aclaracion parametros">
-                Parámetros revisados el 2 de diciembre de 2026, según la Ley 37/1992 del IVA (artículo 90) y la Ley
-                35/2006 del IRPF y su reglamento (artículo 110 del RIRPF: el 20 % del rendimiento acumulado).
+                Parámetros revisados el 22 de diciembre de 2026, según la Ley 37/1992 del IVA (artículo 90) y la Ley
+                35/2006 del IRPF y su reglamento (artículo 110 del RIRPF: el 20 % del rendimiento acumulado; desde los pagos
+                de 2027, el 19 % si facturaste menos de 250.000 €, según el Real Decreto-ley 43/2026).
               </p>
             </div>
           </div>

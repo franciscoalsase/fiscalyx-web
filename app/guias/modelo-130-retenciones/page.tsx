@@ -13,11 +13,11 @@ export default function Modelo130() {
   return (
     <Articulo
       slug="modelo-130-retenciones"
-      resumen="Si eres autónomo en estimación directa, adelantas tu IRPF cada trimestre con el modelo 130: el 20 % del beneficio acumulado del año, menos lo ya pagado y las retenciones. No lo presentas si el año anterior al menos el 70 % de tus ingresos llevó retención."
+      resumen="Si eres autónomo en estimación directa, adelantas tu IRPF cada trimestre con el modelo 130: el 20 % del beneficio acumulado del año (el 19 % desde 2027 si facturas menos de 250.000 €), menos lo ya pagado y las retenciones. No lo presentas si el año anterior al menos el 70 % de tus ingresos llevó retención."
       titulo="Modelo 130 y retenciones: cómo adelanta el IRPF un autónomo"
       entradilla="Un autónomo no espera a la Renta para pagar su IRPF: lo va adelantando durante el año, con las retenciones de sus facturas o con el modelo 130 cada trimestre. Te explicamos cuál te toca y cómo se calcula."
       tema="Autónomos"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Que tu Renta no te pille por sorpresa",
         texto: "Cada trimestre revisamos si te toca el 130, aplicamos las deducciones y te decimos cómo va tu IRPF del año antes de llegar a la Renta.",
@@ -27,6 +27,7 @@ export default function Modelo130() {
       fuentes={[
         { nombre: "Agencia Tributaria: instrucciones del modelo 130", url: "https://sede.agenciatributaria.gob.es/Sede/impuestos-tasas/impuesto-sobre-renta-personas-fisicas/modelo-130-irpf______esionales-estimacion-directa-fraccionado_/instrucciones.html" },
         { nombre: "Agencia Tributaria: cuadro de tipos de retención del IRPF de 2026", url: "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/CUADRO_TIPOS_RETENCION_IRPF_2026.pdf" },
+        { nombre: "Real Decreto-ley 43/2026: pagos fraccionados desde 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
         { nombre: "Reglamento del IRPF, artículos 95, 109 y 110", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820" },
       ]}
     >
@@ -76,6 +77,30 @@ export default function Modelo130() {
         no se retiene ahora se paga en la Renta.
       </p>
 
+      <h2>Lo que cambia en 2027</h2>
+      <p>
+        El Real Decreto-ley 43/2026, convalidado por el Congreso el 22 de diciembre de 2026, cambia los pagos
+        fraccionados desde el primer trimestre de 2027, que se presenta en abril:
+      </p>
+      <ul>
+        <li>
+          <strong>Baja al 19 %</strong> si tu cifra de negocios fue inferior a 250.000 € en el último año declarado.
+          Para los pagos de 2027 cuenta la Renta de 2025, la última presentada antes de abril.
+        </li>
+        <li>
+          <strong>Dejas de estar obligado</strong> si esa cifra fue inferior a 85.000 € y en esa Renta te devolvieron
+          todo lo que habías adelantado con el 130.
+        </li>
+        <li>
+          <strong>Puedes pagar una cantidad fija</strong> si te devolvieron todo o parte de los pagos: una cuarta parte
+          de la cuota de tu último año, cargada en tu cuenta cada trimestre, sin presentar el 130. Se elige con una
+          declaración censal; para 2027 hay plazo en marzo de 2027, con efectos desde enero.
+        </li>
+      </ul>
+      <p>
+        El cuarto trimestre de 2026, que se presenta en enero de 2027, sigue al 20 %.
+      </p>
+
       <h2>Cuándo no tienes que presentar el 130</h2>
       <p>
         Si en el año anterior al menos el 70 % de los ingresos de tu actividad llevaron retención, no tienes que
@@ -91,8 +116,8 @@ export default function Modelo130() {
 
       <h2>Cómo se calcula el 130</h2>
       <p>
-        Es el 20 % del rendimiento neto acumulado desde el 1 de enero, menos lo que ya pagaste en los 130 anteriores del
-        año y las retenciones que te practicaron. Un ejemplo de segundo trimestre:
+        En 2026 es el 20 % del rendimiento neto acumulado desde el 1 de enero, menos lo que ya pagaste en los 130
+        anteriores del año y las retenciones que te practicaron. Un ejemplo de segundo trimestre de 2026:
       </p>
       <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">

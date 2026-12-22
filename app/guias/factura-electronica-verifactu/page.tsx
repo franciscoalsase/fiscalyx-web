@@ -4,7 +4,7 @@ import { Articulo } from "@/components/Articulo";
 export const metadata: Metadata = {
   title: "VeriFactu: 2027 o 2028, qué fecha te toca",
   description:
-    "Un real decreto-ley retrasa VeriFactu al 6 de octubre de 2028, pendiente de convalidación. Las dos fechas posibles para sociedades y autónomos y qué hacer ya.",
+    "VeriFactu se retrasa al 6 de octubre de 2028 para sociedades y autónomos: el Congreso convalidó el decreto el 22 de diciembre de 2026. Fechas y qué hacer ya.",
   alternates: { canonical: "/guias/factura-electronica-verifactu/" },
 };
 
@@ -13,9 +13,9 @@ export default function FacturaElectronica() {
     <Articulo
       slug="factura-electronica-verifactu"
       titulo="VeriFactu y factura electrónica: qué cambia y cuándo te toca"
-      entradilla="Un real decreto-ley publicado el 25 de noviembre de 2026 retrasa VeriFactu al 6 de octubre de 2028. Ya está en vigor, pero tiene que convalidarse en los próximos 30 días: si no se convalida, vuelven las fechas de 2027. Te contamos las dos posibilidades y qué conviene hacer mientras tanto."
+      entradilla="VeriFactu llega el 6 de octubre de 2028, a la vez para sociedades y autónomos. La fecha es firme: el Congreso convalidó el 22 de diciembre de 2026 el real decreto-ley que la retrasaba. Te contamos qué cambia, a quién afecta y qué conviene hacer ya."
       tema="Autónomos"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Llega a tu fecha con todo preparado",
         texto: "Te ayudamos a elegir un programa de facturación adaptado y revisamos tus primeras facturas para que salgan bien desde el primer día.",
@@ -24,6 +24,7 @@ export default function FacturaElectronica() {
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
+        { nombre: "Convalidación por la Diputación Permanente, 22/12/2026 (elEconomista)", url: "https://www.eleconomista.es/legal/noticias/14039172/12/26/el-congreso-confirma-el-retraso-de-la-puesta-en-marcha-de-verifactu-al-1-de-octubre-de-2028.html" },
         { nombre: "Agencia Tributaria: medidas del Real Decreto-ley 43/2026", url: "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html" },
         { nombre: "Nota de Hacienda del 5 de octubre de 2026 y calendario anterior", url: "https://www.infoautonomos.com/blog/retraso-verifactu/" },
         { nombre: "Orden HAC/1028/2026, de 2 de octubre: solución pública de facturación electrónica (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20587" },
@@ -44,12 +45,12 @@ export default function FacturaElectronica() {
             <tr>
               <th scope="row">VeriFactu</th>
               <td>Sociedades (Impuesto sobre Sociedades)</td>
-              <td>6 de octubre de 2028 si se convalida el decreto; si no, 1 de enero de 2027</td>
+              <td>6 de octubre de 2028</td>
             </tr>
             <tr>
               <th scope="row">VeriFactu</th>
               <td>Autónomos y demás obligados</td>
-              <td>6 de octubre de 2028 si se convalida el decreto; si no, 1 de julio de 2027</td>
+              <td>6 de octubre de 2028</td>
             </tr>
             <tr>
               <th scope="row">Factura electrónica</th>
@@ -89,7 +90,7 @@ export default function FacturaElectronica() {
         no generan los registros que exige el reglamento.
       </p>
 
-      <h3>El retraso a 2028 está en vigor, pero pendiente de convalidación</h3>
+      <h3>El retraso a 2028 ya es firme</h3>
       <p>
         El calendario inicial preveía julio de 2025; el Real Decreto 254/2025 lo aplazó a 2026 y el Real Decreto-ley 15/2025 lo llevó al 1 de enero de 2027 para las
         sociedades y al 1 de julio de 2027 para los autónomos. El Real Decreto-ley 43/2026, de 24 de noviembre,
@@ -97,14 +98,13 @@ export default function FacturaElectronica() {
         programas de facturación tienen que cumplir el reglamento antes del 6 de octubre de 2028.
       </p>
       <p>
-        Un real decreto-ley es provisional: el Congreso tiene 30 días para convalidarlo o derogarlo. Con las Cortes
-        disueltas por las elecciones generales, esa votación corresponde a la Diputación Permanente, que vota el
-        decreto entero, sin separar medidas. Si se convalida, la fecha de 2028 queda firme. Si se deroga, vuelven las
-        fechas anteriores: el 1 de enero de 2027 para las sociedades y el 1 de julio de 2027 para los autónomos.
+        Como todo real decreto-ley, tenía que convalidarlo el Congreso en 30 días. Con las Cortes disueltas por las
+        elecciones, lo hizo la Diputación Permanente el 22 de diciembre de 2026, con 36 votos a favor y 6 en contra.
+        Las fechas de 2027 ya no se aplican.
       </p>
       <p>
-        Hasta que se vote, lo prudente, sobre todo si tienes una sociedad, es no parar la adaptación: elegir ya el
-        programa de facturación y tenerlo listo para enero. Actualizaremos esta guía en cuanto haya votación.
+        La nueva fecha coincide con la de la factura electrónica entre empresas, de la que hablamos abajo. Así, la
+        mayoría de autónomos y pymes harán un solo cambio de programa para las dos obligaciones.
       </p>
 
       <h2>Factura electrónica entre empresas: la Ley Crea y Crece</h2>
@@ -132,8 +132,8 @@ export default function FacturaElectronica() {
       </ul>
       <p>
         Las facturas a particulares no entran en esta obligación. Si solo trabajas con consumidores finales, te
-        afecta VeriFactu, pero no la factura electrónica entre empresas. Si el aplazamiento se convalida, para la
-        mayoría de autónomos y pymes las dos obligaciones llegarán a la vez, en octubre de 2028.
+        afecta VeriFactu, pero no la factura electrónica entre empresas. Para la mayoría de autónomos y pymes, las dos
+        obligaciones llegan a la vez, en octubre de 2028.
       </p>
 
       <h2>Qué hacer ahora</h2>
@@ -143,9 +143,9 @@ export default function FacturaElectronica() {
           incluye la modalidad VeriFactu. Muchos programas de facturación ya lo ofrecen.
         </li>
         <li>
-          <strong>No cuentes todavía con 2028.</strong> Hasta que se convalide el decreto, la fecha segura es la
-          de 2027. Además, cambiar de programa a mitad de un trimestre complica la numeración y los libros. Lo más limpio es empezar un 1 de enero o al
-          comienzo de un trimestre.
+          <strong>No lo dejes para septiembre de 2028.</strong> Cambiar de programa a mitad de un trimestre
+          complica la numeración y los libros. Lo más limpio es empezar un 1 de enero o al comienzo de un trimestre,
+          por ejemplo el 1 de julio de 2028.
         </li>
         <li>
           <strong>Revisa tus series de facturas.</strong> Facturas rectificativas, abonos y facturas simplificadas
