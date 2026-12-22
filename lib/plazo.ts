@@ -20,7 +20,7 @@ export const PLAZO_JS = String.raw`function fiscalyxAgenda(hoy){
   h+='<p class="agenda-mes">'+meses[me].charAt(0).toUpperCase()+meses[me].slice(1)+' de '+an+'</p>';
   h+='<p class="agenda-sub">Cierre del '+q.t+'</p><div class="agenda-rejilla" aria-hidden="true">';
   "LMXJVSD".split("").forEach(function(d){h+='<span class="agenda-dia-semana">'+d+'</span>'});
-  c.forEach(function(d,i){var m=d>0&&d<=ult,cl="agenda-dia";if(m)cl+=" marcado";if(m&&(i%7===0||d===1))cl+=" inicio";if(m&&(i%7===6||d===ult))cl+=" fin";if(d===ult&&!desp)cl+=" limite";
+  c.forEach(function(d,i){var m=d>0&&d<=ult&&d>=Math.max(1,ult-4),cl="agenda-dia";if(m)cl+=" marcado";if(m&&(i%7===0||d===Math.max(1,ult-4)))cl+=" inicio";if(m&&(i%7===6||d===ult))cl+=" fin";if(d===ult&&!desp)cl+=" limite";
     h+='<span class="'+cl+'"'+(m?' style="animation-delay:'+Math.floor(i/7)*90+'ms"':'')+'>'+(d||"")+'</span>'});
   h+='</div><p class="agenda-limite">Último día: <strong>'+dias[q.fin.getDay()]+' '+q.fin.getDate()+' de '+meses[q.fin.getMonth()]+'</strong></p>';
   if(desp)h+='<p class="agenda-aviso">El '+q.nom.getDate()+' cae en '+dias[q.nom.getDay()]+', así que el plazo pasa al siguiente día hábil.</p>';

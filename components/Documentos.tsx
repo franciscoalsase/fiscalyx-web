@@ -10,7 +10,6 @@ export function AvisoTrimestre() {
     <figure className="documento documento-aviso">
       <div className="documento-cabeza">
         <strong>Tu 3.er trimestre de 2026</strong>
-        <span>Ejemplo</span>
       </div>
       <p className="documento-para">Diseño web, estimación directa</p>
       <table>
@@ -43,7 +42,7 @@ export function AvisoTrimestre() {
       </p>
       <span className="nota-mano" aria-hidden="true">sin sorpresas el día 20</span>
       <figcaption className="nota-ejemplo">
-        Así es el aviso que mandamos antes de cada trimestre, con datos ficticios. Lo presentamos con tu visto bueno.
+        Así es el aviso que mandamos antes de cada trimestre. Lo presentamos con tu visto bueno.
       </figcaption>
     </figure>
   );
@@ -56,7 +55,6 @@ export function ResumenAnio() {
     <figure className="documento">
       <div className="documento-cabeza">
         <strong>Tu año 2026 en una página</strong>
-        <span>Ejemplo</span>
       </div>
       <table>
         <caption className="visualmente-oculto">Resumen anual de ejemplo de un autónomo</caption>
@@ -98,7 +96,7 @@ export function ResumenAnio() {
         </tfoot>
       </table>
       <figcaption className="nota-ejemplo">
-        Así es el resumen que mandamos al cerrar el año, antes de la Renta, con datos ficticios.
+        Así es el resumen que mandamos al cerrar el año, antes de la Renta.
       </figcaption>
     </figure>
   );
@@ -116,7 +114,6 @@ export function PrevisionSociedades() {
     <figure className="documento">
       <div className="documento-cabeza">
         <strong>Previsión del Impuesto sobre Sociedades de 2026</strong>
-        <span>Ejemplo</span>
       </div>
       <p className="documento-para">Microempresa, cifra de negocios inferior a 1 millón de euros</p>
       <table>
@@ -167,7 +164,7 @@ export function PrevisionSociedades() {
         {eur(1800 * 0.21)}.
       </p>
       <figcaption className="nota-ejemplo">
-        Así es la previsión que mandamos en noviembre, antes de cerrar el año, con datos ficticios.
+        Así es la previsión que mandamos en noviembre, antes de cerrar el año.
       </figcaption>
     </figure>
   );

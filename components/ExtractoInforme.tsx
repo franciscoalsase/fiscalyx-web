@@ -51,7 +51,7 @@ export function ExtractoInforme() {
         </tfoot>
       </table>
       <figcaption className="nota-ejemplo">
-        Ejemplo con datos ficticios. Cada operación se valora en euros en su fecha y se calcula con el método FIFO,
+        Cada operación se valora en euros en su fecha y se calcula con el método FIFO,
         el criterio de Hacienda.
       </figcaption>
     </figure>
