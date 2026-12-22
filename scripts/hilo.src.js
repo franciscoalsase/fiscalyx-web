@@ -96,16 +96,35 @@ if (!rapido || !tramos.length) tramos = qa('[data-tramo]').map(function (sec) {
 var b = pos(sec), cv = sec.querySelector('canvas');
 return { y: b.y, h: b.h, cv: cv, w: Math.round(b.w * dpr), a: Math.round(b.h * dpr), dpr: dpr, x: cv.getContext('2d'), tipo: sec.getAttribute('data-tramo') };
 });
-// La cifra se dibuja engordando los hilos que la atraviesan
+// La cifra se dibuja engordando los hilos justo donde la atraviesan: de borde a borde de la letra, en un solo trazo
 var clave = [W, alto, letra].join();
 if (mascara && mascara.clave === clave) { mascara.y = cifra.y; return; }
-var mw = Math.ceil(W / 2), mh = Math.ceil(alto / 2), mc = document.createElement('canvas'); mc.width = mw; mc.height = mh;
+var K = movil ? 2 : 1, mw = Math.ceil(W * K), mh = Math.ceil(alto * K), mc = document.createElement('canvas'); mc.width = mw; mc.height = mh;
 var m = mc.getContext('2d', { willReadFrequently: true }), fs = 100;
 m.font = fs + "px " + LETRA; var an = m.measureText(TEXTO).width;
 fs = Math.min(fs * (mw * 0.93) / an, mh * 0.94); m.font = fs + "px " + LETRA;
-m.textAlign = 'center'; m.textBaseline = 'alphabetic'; m.lineJoin = 'round'; m.lineWidth = fs * 0.028;
+m.textAlign = 'center'; m.textBaseline = 'alphabetic'; m.lineJoin = 'round'; m.lineWidth = fs * (movil ? 0.034 : 0.028);
 m.fillText(TEXTO, mw / 2, mh * 0.55 + fs * 0.345); m.strokeText(TEXTO, mw / 2, mh * 0.55 + fs * 0.345);
-mascara = { d: m.getImageData(0, 0, mw, mh).data, w: mw, h: mh, y: cifra.y, alto: alto, clave: clave };
+mascara = { d: m.getImageData(0, 0, mw, mh).data, w: mw, h: mh, k: K, y: cifra.y, alto: alto, clave: clave, col: {} };
+}
+
+// Trozos [desde, hasta] de una columna de la cifra, con el borde afinado por la transparencia
+function trozos(x) {
+var M = mascara, c = Math.round(x * M.k); if (c < 0 || c >= M.w) return [];
+if (M.col[c]) return M.col[c];
+var o = M.col[c] = [], a0 = 0, ini0 = -1;
+for (var y = 0; y <= M.h; y++) {
+var a = y < M.h ? M.d[(y * M.w + c) * 4 + 3] : 0;
+if (a >= 128 && ini0 < 0) ini0 = y - (a - 128) / Math.max(1, a - a0);
+else if (a < 128 && ini0 >= 0) { var f = y - (128 - a) / Math.max(1, a0 - a); if (f - ini0 > M.k * 0.8) o.push([ini0 / M.k, f / M.k]); ini0 = -1; }
+a0 = a;
+}
+return o;
+}
+function empuje(X, y) {
+if (raton.f <= 0.01) return X;
+var dy = y - raton.sy; if (dy < -210 || dy > 210) return X;
+var dx = X - raton.sx, d2 = dx * dx + dy * dy; return d2 < 44100 ? X + dx * raton.f * 1.15 * Math.exp(-d2 / 8200) : X;
 }
 
 var PAL = {
@@ -140,40 +159,53 @@ function pinta(T, t, arriba, abajo) {
 var x = T.x, pal = PAL[T.tipo], y0 = Math.max(T.y, arriba), y1 = Math.min(T.y + T.h, abajo, frente);
 x.clearRect(0, 0, W, T.h);
 if (y1 <= y0) return;
-var P = movil ? 12 : 8, esPrecio = T.tipo === 'precio';
+var P = movil ? 11 : 8, cx = 0, cy = 0, esPrecio = T.tipo === 'precio';
 x.lineCap = 'butt'; x.lineJoin = 'round';
-var cub = null, sepC = W * 1.06 / num[4] / 2, sale = 1;
-if (esPrecio) { cub = []; P = 5; var vis = R.getBoundingClientRect(), esc = vis.width / W || 1, vh = (typeof innerHeight === 'number' ? innerHeight : 900) / esc, techo = -vis.top / esc; sale = quieto && quieto.matches ? 1 : clamp((techo + vh * 0.92 - mascara.y) / (mascara.alto * 0.72), 0, 1); sale = sale * sale * (3 - 2 * sale); }
+var sepC = W * 1.06 / num[4] / (movil ? 4 : 2), sale = 1;
+if (esPrecio) { var vis = R.getBoundingClientRect(), esc = vis.width / W || 1, vh = (typeof innerHeight === 'number' ? innerHeight : 900) / esc, techo = -vis.top / esc; sale = quieto && quieto.matches ? 1 : clamp((techo + vh * 0.92 - mascara.y) / (mascara.alto * 0.72), 0, 1); sale = sale * sale * (3 - 2 * sale); }
 for (var g = 0; g < 5; g++) {
 var tope = fines[g] ? Math.min(y1, fines[g]) : y1, ult = E[g][E[g].length - 1][0];
 if (!fines[g]) tope = Math.min(tope, ult);
 if (tope <= y0) continue;
 x.strokeStyle = pal[g]; x.lineWidth = movil ? 0.58 : W < 1000 ? 0.62 : g === 4 && T.tipo === 'hero' ? 0.85 : g === 4 && T.tipo === 'noche' ? 0.62 : 1; x.beginPath();
-var a = 0;
 var doble = g === 4 && (esPrecio || T.tipo === 'noche') ? 0.5 : 1;
 for (var i = 0; i < S; i += doble) {
 var ie = i | 0;
 if (grupo[ie] !== g) continue;
-var w = paso[ie], de = antes[ie], px = 0, py = 0, prim = true, fino = tope;
+var w = paso[ie], de = antes[ie], prim = true, fino = tope, desde = y0;
+// En el móvil, los hilos de relleno solo viven alrededor de la cifra: en la cinta estrecha emborronan
+if (movil && i !== ie) { if (esPrecio) fino = Math.min(fino, mascara.y + mascara.alto * 0.93 + 70 + ((ie * 0.618034) % 1) * 62); else desde = Math.max(desde, T.y + T.h - 66); if (fino <= desde) continue; }
 if (frente < 1e8) { fino = Math.min(tope, frente - ((ie * 0.618034) % 1) * 340); if (fino <= y0) continue; }
-for (var y = y0; ; y += P) {
+for (var y = desde; ; y += P) {
 if (y > fino) y = fino;
 var X = xHilo(i, g, y, t);
 if (w < 1) { var ww = w * w * (3 - 2 * w); var yd = y; X = xHilo(i, de, yd, t) * (1 - ww) + X * ww; }
-if (raton.f > 0.01) { var dy = y - raton.sy; if (dy > -210 && dy < 210) { var dx = X - raton.sx, d2 = dx * dx + dy * dy; if (d2 < 44100) X += dx * raton.f * 1.15 * Math.exp(-d2 / 8200); } }
+X = empuje(X, y);
 var ly = y - T.y;
-if (esPrecio && !prim) {
-var mx = (X + px) / 4 | 0, my = ((y - P / 2 - mascara.y) / 2) | 0, al = 0;
-if (my >= 0 && my < mascara.h && mx >= 0 && mx < mascara.w) al = mascara.d[(my * mascara.w + mx) * 4 + 3];
-if (al > 24) { var n = Math.min(3, (al / 64) | 0); (cub[n] = cub[n] || []).push(px, py, X, ly + 0.6); }
-else { x.moveTo(px, py); x.lineTo(X, ly); }
-} else if (prim) x.moveTo(X, ly); else x.lineTo(X, ly);
-px = X; py = ly; prim = false;
+if (prim) x.moveTo(X, ly);
+else if (!movil) x.lineTo(X, ly);
+else { x.quadraticCurveTo(cx, cy, (cx + X) / 2, (cy + ly) / 2); if (y >= fino) x.lineTo(X, ly); }
+cx = X; cy = ly; prim = false;
 if (y >= fino) break;
 }
 }
 x.stroke();
-if (cub) for (var b = 0; b < 4; b++) { if (!cub[b]) continue; x.lineWidth = 1.05 + (sepC * 0.72 - 1.05) * sale * (b + 1) / 4; x.beginPath(); for (var s = 0; s < cub[b].length; s += 4) { x.moveTo(cub[b][s], cub[b][s + 1] - 0.6); x.lineTo(cub[b][s + 2], cub[b][s + 3]); } x.stroke(); }
+if (esPrecio && g === 4 && mascara) {
+// Con el doble de hilos en el móvil para que la cifra salga nítida
+var medio = mascara.y + mascara.alto * 0.55, salto = movil ? 0.25 : 0.5;
+x.lineWidth = Math.max(0.6, sepC * 0.74 * sale); x.beginPath();
+for (var h = 0; h < S; h += salto) {
+if (grupo[h | 0] !== 4) continue;
+var X4 = xHilo(h, 4, medio, t), tr = trozos(X4);
+for (var q4 = 0; q4 < tr.length; q4++) {
+var ya = Math.max(tr[q4][0] + mascara.y, y0), yb = Math.min(tr[q4][1] + mascara.y, y1); if (yb <= ya) continue;
+x.moveTo(empuje(X4, ya), ya - T.y);
+if (raton.f > 0.01) for (var yy = ya + 9; yy < yb; yy += 9) x.lineTo(empuje(X4, yy), yy - T.y);
+x.lineTo(empuje(X4, yb), yb - T.y);
+}
+}
+if (sale > 0.02) x.stroke();
+}
 if (fines[g] && fines[g] <= y1 && fines[g] >= T.y && g < 4) {
 x.fillStyle = pal[g]; x.beginPath();
 for (var j = 0; j < S; j++) { if (grupo[j] !== g) continue; var fx = xHilo(j, g, fines[g], t), r = movil ? 1.3 : 2.6; x.moveTo(fx + r, fines[g] - T.y); x.arc(fx, fines[g] - T.y, r, 0, TAU); }
