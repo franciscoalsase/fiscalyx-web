@@ -1,14 +1,14 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
+import { Pausa } from "@/components/Pausa";
 import { Preguntas } from "@/components/Preguntas";
 import { Pie } from "@/components/Pie";
-import { Seguimiento } from "@/components/Garantia";
-import { Ticket } from "@/components/Ticket";
 import { FormularioContacto } from "@/components/FormularioContacto";
-import { FichaProfesional } from "@/components/FichaProfesional";
-import { ResumenAnio } from "@/components/Documentos";
-import { MovilChat } from "@/components/MovilChat";
+import { reparto, trimestre, TRIMESTRE_CLIENTE } from "@/lib/reparto";
 import { prices, site, whatsappLink } from "@/lib/site";
+import "./portada.css";
 
 const preguntas = [
   {
@@ -43,198 +43,220 @@ const faqSchema = {
   })),
 };
 
+const FACTURA = 12000;
+const GASTA = 1500;
+const euro = (n: number) => `${Math.round(n).toLocaleString("es-ES", { useGrouping: "always" as unknown as boolean })} €`;
+
+// El nombre cambia con el contenido, para que nadie se quede con una copia vieja en la caché.
+const guion = `/hilo.js?v=${createHash("md5").update(readFileSync("public/hilo.js")).digest("hex").slice(0, 8)}`;
+
 export default function Inicio() {
+  const t = trimestre(new Date());
+  const c = reparto(FACTURA, GASTA, false, t.pago);
+  const columnas = ["Gastos", "IVA", "IRPF", "Cuota"];
   return (
     <>
-      <Cabecera actual="/" />
-      <main id="contenido">
-        <section className="portada portada-inicio portada-clara">
-          <div className="contenedor">
-            <div className="portada-texto">
-              <p className="portada-credencial">Economistas colegiados · Colaboradores sociales de la Agencia Tributaria</p>
-              <h1>Tu gestoría online: sabrás lo que pagas <span className="trazo">antes</span> de pagarlo</h1>
-              <p className="entradilla">
-                Llevamos los impuestos de autónomos y sociedades de toda España. Te escribe siempre la misma persona, te dice
-                cuánto sale antes de presentar y, si quieres, os veis una vez al mes. Autónomos, {prices.autonomoMes} € al
-                mes + IVA con la Renta incluida.
-              </p>
+      <div className="fx" data-hilo="">
+        <Cabecera actual="/" portada />
+        <main id="contenido">
+          <section className="fx-hero" data-tramo="hero" aria-label="Lo que te queda cada trimestre">
+            <canvas aria-hidden="true" />
+            <h1>Tu gestoría online: sabrás lo que pagas antes de pagarlo</h1>
+
+            <div className="fx-mandos" data-mandos="">
+              <div className="fx-mando">
+                <label htmlFor="fx-factura">
+                  <span>
+                    Facturas<span className="fx-ancho-solo"> al trimestre</span>
+                  </span>{" "}
+                  <strong data-ver="factura">{euro(FACTURA)}</strong>
+                </label>
+                <input id="fx-factura" type="range" min={3000} max={45000} step={500} defaultValue={FACTURA} autoComplete="off" />
+              </div>
+              <div className="fx-mando">
+                <label htmlFor="fx-gasta">
+                  Gastas <strong data-ver="gasta">{euro(GASTA)}</strong>
+                </label>
+                <input id="fx-gasta" type="range" min={0} max={15000} step={250} defaultValue={GASTA} autoComplete="off" />
+              </div>
+              <div className="fx-retencion">
+                <label>
+                  <input id="fx-ret" type="checkbox" autoComplete="off" />
+                  Facturo con retención del 15&nbsp;%
+                </label>
+                <Pausa clase="pausa-movil" />
+              </div>
             </div>
-            <MovilChat />
-            <div className="portada-acciones">
-              <div className="acciones">
-                <Link className="boton boton-principal" href="/empezar/">
-                  Calcula tu cuota en 1 minuto
-                </Link>
-                <a className="enlace-sencillo" href={whatsappLink("Hola, vengo de la web de Fiscalyx y quiero saber si podéis llevar mis impuestos.")} target="_blank" rel="nofollow noopener noreferrer">
-                  Prefiero hablar por WhatsApp
+
+            <div className="fx-reparto">
+              {columnas.map((nombre, i) => (
+                <div data-col={i} key={nombre} className={`fx-c${i}`}>
+                  <p>{nombre}</p>
+                  <p data-ver={`c${i}`}>{euro(c[i])}</p>
+                </div>
+              ))}
+              <div data-col="4" className="fx-tuyo">
+                <p>
+                  De <span data-ver="cobras">{euro(FACTURA * 1.21)}</span> con IVA al trimestre, tuyos son
+                </p>
+                <p data-ver="c4">{euro(c[4])}</p>
+                <a className="fx-boton" data-lleva="" href="/empezar/">
+                  Llevádmelo por {prices.autonomoMes}&nbsp;€ al mes + IVA
                 </a>
               </div>
-              <p className="portada-condiciones">
-                Sin permanencia. Si un error nuestro te cuesta un recargo, lo pagamos nosotros (está en nuestras{" "}
-                <Link href="/condiciones/">condiciones</Link>).
-              </p>
             </div>
-          </div>
-        </section>
+            <p className="visualmente-oculto" data-voz="" aria-live="polite" />
+          </section>
 
-        <section className="franja-sellos" aria-label="Quién lleva tus impuestos">
-          <div className="contenedor">
-            <ul className="sellos">
-              <li>
-                <span>
-                  <b>Economista colegiado</b>
-                  N.º {site.colegiado} del Colegio de Economistas de Alicante. 10 años con autónomos y empresas.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <b>Colaboradores de Hacienda</b>
-                  Colaboradores sociales de la Agencia Tributaria.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <b>Autorizados en el Sistema RED</b>
-                  Altas, bajas y nóminas sin ir a ninguna oficina.
-                </span>
-              </li>
-              <li>
-                <span>
-                  <b>Si nos equivocamos, pagamos</b>
-                  Con nuestro seguro de responsabilidad civil.
-                </span>
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section className="seccion seccion-banda" aria-labelledby="trimestre-titulo">
-          <div className="contenedor trimestre">
-            <div>
-              <h2 id="trimestre-titulo">Un trimestre con nosotros</h2>
-              <p className="trimestre-intro">
-                Así es un trimestre de una diseñadora web. Mira el{" "}
-                <a href="/ejemplos/aviso-trimestral-ejemplo.pdf">aviso que recibiría, en PDF</a> o{" "}
-                <Link href="/guias/modelo-303-iva-trimestral/">cómo funciona el IVA trimestral</Link>.
+          <section className="fx-noche" data-tramo="noche" aria-labelledby="fx-trimestre">
+            <canvas aria-hidden="true" />
+            <div className="fx-dentro fx-pasos">
+              <h2 id="fx-trimestre">Así va un trimestre con nosotros</h2>
+              <p className="fx-quien">
+                Gestoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
               </p>
-              <ol className="cronologia">
-                <li>
-                  <span className="cronologia-cuando">Julio a septiembre</span>
-                  <div>
-                    <strong>Nos reenvías facturas y tickets cuando los tengas</strong>
-                    <p>Una foto o el PDF, por WhatsApp o correo. Sin ordenar.</p>
-                  </div>
+              <ol>
+                <li className="fx-paso fx-paso-1" data-paso="1">
+                  <h3 data-tri="lleno">{t.lleno}</h3>
+                  <p>Nos mandas facturas y tickets por WhatsApp. Sin ordenar.</p>
                 </li>
-                <li>
-                  <span className="cronologia-cuando">Primeros de octubre</span>
-                  <div>
-                    <strong>Cerramos tus números</strong>
-                    <p>Y te pedimos lo que falte, con nombre y fecha.</p>
-                  </div>
+                <li className="fx-paso fx-paso-2" data-paso="2">
+                  <h3 data-tri="cierre">{t.cierre}</h3>
+                  <p>Cerramos tus números y te pedimos lo que falte.</p>
                 </li>
-                <li>
-                  <span className="cronologia-cuando">Antes del día 15</span>
-                  <div>
-                    <strong>Te mandamos el aviso con los importes</strong>
-                    <p>Lo que pagarás de IVA y de IRPF, y qué puede bajarlo.</p>
-                  </div>
+                <li className="fx-paso fx-paso-3" data-paso="3">
+                  <h3 data-tri="aviso">{t.aviso}</h3>
+                  <p>
+                    Te decimos cuánto vas a pagar y por qué sale eso.{" "}
+                    <a href="/ejemplos/aviso-trimestral-ejemplo.pdf">Mira cómo es el aviso</a>.
+                  </p>
                 </li>
-                <li>
-                  <span className="cronologia-cuando">Hasta el 20 de octubre</span>
-                  <div>
-                    <strong>Presentamos con tu visto bueno</strong>
-                    <p>Y te mandamos el justificante de Hacienda.</p>
-                  </div>
+                <li className="fx-fecha" data-fecha="">
+                  <h3 data-tri="limite">{t.limite}</h3>
+                  <p>Lo presentamos con tu visto bueno y te mandamos el justificante.</p>
                 </li>
               </ol>
             </div>
-            <div className="trimestre-anio">
-              <ResumenAnio />
-              <p>Y al cerrar el año, todo en una página: lo que has ganado, lo que has pagado y cómo saldrá tu Renta.</p>
-            </div>
-          </div>
-        </section>
+          </section>
 
-        <section className="seccion" aria-labelledby="ticket-titulo">
-          <div className="contenedor ticket-bloque">
-            <div>
-              <h2 id="ticket-titulo">Un precio, todo dentro</h2>
-              <p className="trimestre-intro">
-                Trimestres, resúmenes del año y tu Renta, por una cuota fija de {prices.autonomoMes} € al mes + IVA. Sin
-                «esto va aparte» en mayo y sin permanencia.
+          <section className="fx-precio" data-tramo="precio" aria-labelledby="fx-precio">
+            <canvas aria-hidden="true" />
+            <div className="fx-dentro">
+              <h2 id="fx-precio" className="visualmente-oculto">
+                Gestoría para autónomos, {prices.autonomoMes} € al mes más IVA
+              </h2>
+              <div className="fx-cifra" data-cifra={`${prices.autonomoMes} €`} aria-hidden="true" />
+              <div className="fx-estrecho">
+                <p className="fx-lema">al mes más IVA, con tu Renta dentro.</p>
+                <p className="fx-texto">
+                  Para <Link href="/autonomos/">autónomos</Link>. Trimestres, resúmenes del año y una persona que te conoce. Sin
+                  permanencia.
+                </p>
+                <ul className="fx-lista">
+                  <li>
+                    <Link href="/sociedades/">Sociedades</Link>
+                    <span>desde {prices.sociedadMes} € al mes + IVA</span>
+                  </li>
+                  <li>
+                    <Link href="/criptomonedas/">Renta con criptomonedas</Link>
+                    <span>desde {prices.cripto[0].tiers[0].price}, IVA incluido</span>
+                  </li>
+                  <li>
+                    <b>Nóminas</b>
+                    <span>{prices.nominaMes} € al mes por trabajador + IVA</span>
+                  </li>
+                </ul>
+                <p className="fx-texto">
+                  <Link href="/precios/">Todos los precios</Link>
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section className="fx-garantia" data-tramo="garantia" aria-labelledby="fx-garantia">
+            <canvas aria-hidden="true" />
+            <div className="fx-dentro fx-estrecho">
+              <h2 id="fx-garantia">Si nos equivocamos, lo pagamos nosotros</h2>
+              <p className="fx-texto">
+                El recargo de un error nuestro lo cubre nuestro seguro de responsabilidad civil profesional. Está en
+                nuestras <Link href="/condiciones/">condiciones</Link>.
               </p>
-              <Seguimiento />
-              <ul className="otras-tarifas">
+              <ul className="fx-lista fx-lista-fuerte">
+                <li>Economistas colegiados en Alicante, n.º {site.colegiado}, con 10 años de experiencia</li>
+                <li>Colaboradores sociales de la Agencia Tributaria</li>
+                <li>Autorizados en el Sistema RED de la Seguridad Social</li>
+              </ul>
+
+              <h2 className="fx-segundo">Antes de empezar</h2>
+              <Preguntas lista={preguntas} />
+
+              <h2 className="fx-segundo">Haz tus números</h2>
+              <ul className="fx-lista fx-enlaces">
                 <li>
-                  <Link href="/sociedades/">Sociedades</Link>
-                  <span>desde {prices.sociedadMes} € al mes + IVA</span>
+                  <Link href="/calculadora-autonomos/">Cuánto pagarás este trimestre</Link>
                 </li>
                 <li>
-                  <Link href="/criptomonedas/">Renta con criptomonedas</Link>
-                  <span>desde {prices.cripto[0].tiers[0].price}, IVA incluido</span>
+                  <Link href="/calculadora-cuota-autonomos/">Tu cuota de autónomos</Link>
                 </li>
                 <li>
-                  <span>Nóminas</span>
-                  <span>{prices.nominaMes} € al mes + IVA por trabajador</span>
+                  <Link href="/calculadora-autonomo-o-sociedad/">Si te compensa una sociedad</Link>
+                </li>
+                <li>
+                  <Link href="/guias/gastos-deducibles-autonomos/">Qué gastos puedes deducir</Link>
+                </li>
+                <li>
+                  <Link href="/guias/modelo-303-iva-trimestral/">Cómo funciona el IVA trimestral</Link>
+                </li>
+                <li>
+                  <Link href="/guias/renta-autonomos/">La Renta del autónomo</Link>
+                </li>
+                <li>
+                  <Link href="/guias/requerimiento-hacienda/">Qué hacer con una carta de Hacienda</Link>
+                </li>
+                <li>
+                  <Link href="/guias/">Todas las guías</Link>
                 </li>
               </ul>
-              <p className="carta-nota">
-                <Link href="/precios/">Todos los precios</Link>. Antes de escribirnos puedes calcular{" "}
-                <Link href="/calculadora-autonomos/">cuánto pagarás este trimestre</Link>,{" "}
-                <Link href="/calculadora-cuota-autonomos/">tu cuota de autónomos</Link> o{" "}
-                <Link href="/calculadora-autonomo-o-sociedad/">si te compensa una sociedad</Link>. Sin registrarte.
-              </p>
             </div>
-            <Ticket />
-          </div>
-        </section>
+          </section>
 
-        <section className="seccion seccion-banda" aria-labelledby="preguntas-titulo">
-          <div className="contenedor">
-            <div className="cabeza-seccion">
-              <h2 id="preguntas-titulo">Preguntas antes de empezar</h2>
-            </div>
-            <Preguntas lista={preguntas} />
-            <p className="carta-nota">
-              Más en nuestras guías: <Link href="/guias/gastos-deducibles-autonomos/">gastos deducibles</Link>,{" "}
-              <Link href="/guias/renta-autonomos/">la Renta del autónomo</Link>,{" "}
-              <Link href="/guias/requerimiento-hacienda/">qué hacer con una carta de Hacienda</Link> y{" "}
-              <Link href="/guias/">todas las guías</Link>.
-            </p>
-          </div>
-        </section>
-
-        <section className="seccion" id="contacto" aria-labelledby="contacto-titulo">
-          <div className="contenedor contacto">
-            <div>
-              <h2 id="contacto-titulo">Cuéntanos tu caso</h2>
-              <p style={{ marginTop: "1rem", color: "var(--grafito)" }}>
-                Te contestamos en 24 horas laborables. La primera conversación es gratuita y sin compromiso.
-              </p>
-              <ul className="vias">
+          <section className="fx-final" data-tramo="final" id="contacto" aria-label="Contacto">
+            <canvas aria-hidden="true" />
+            <div className="fx-dentro">
+              <details className="fx-caso">
+                <summary data-enchufe="">Cuéntanos tu caso</summary>
+                <div className="fx-formulario">
+                  <p className="fx-texto">Te contestamos en 24 horas laborables. La primera conversación es gratuita.</p>
+                  <FormularioContacto />
+                </div>
+              </details>
+              <ul className="fx-vias">
                 <li>
-                  <span className="via-nombre">Teléfono y WhatsApp</span>
-                  <a href={`tel:+${site.phoneIntl}`}>{site.phoneDisplay}</a>
-                  <span className="via-extra">
-                    o <a href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">escríbenos por WhatsApp</a>
-                  </span>
+                  <a href={whatsappLink("Hola, vengo de la web de Fiscalyx y quiero saber si podéis llevar mis impuestos.")} target="_blank" rel="nofollow noopener noreferrer">
+                    WhatsApp {site.phoneDisplay}
+                  </a>
                 </li>
                 <li>
-                  <span className="via-nombre">Correo</span>
+                  <a href={site.reservaLlamada} target="_blank" rel="noopener noreferrer">
+                    Reserva una llamada de 15 minutos
+                  </a>
+                </li>
+                <li>
                   <a href={`mailto:${site.email}`}>{site.email}</a>
                 </li>
-                <li>
-                  <span className="via-nombre">Horario</span>
-                  <span>{site.horario}</span>
-                </li>
               </ul>
-              <FichaProfesional conNombre={false} />
+              <p className="fx-nota">
+                Reparto estimado del <span data-tri="nombre">{t.nombre}</span>: IVA al 21 %, modelo 130 al{" "}
+                <span data-tri="pago">{Math.round(t.pago * 100)} %</span> o retención del 15 %, y cuota de autónomos según tu
+                tramo. Lo tuyo es antes de la declaración de la Renta.
+              </p>
             </div>
-            <FormularioContacto />
-          </div>
-        </section>
-      </main>
+          </section>
+        </main>
+      </div>
       <Pie contacto="/empezar/" />
+      <script id="trimestre" dangerouslySetInnerHTML={{ __html: TRIMESTRE_CLIENTE }} />
+      <script id="hilo" src={guion} defer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </>
   );

@@ -79,6 +79,13 @@ const script = `(function(){
   function inicio(){
     var q=(location.search.match(/[?&]plan=(autonomo|sociedad|cripto)/)||[])[1];
     var r=q&&document.querySelector("#alta input[name=plan][value="+q+"]"); if(r) r.checked=true;
+    var h=location.hash.match(/^#f=(\\d{1,6})&g=(\\d{1,6})(&r=1)?$/);
+    if(h){
+      var t="Facturas "+eur(+h[1])+" y gastas "+eur(+h[2])+" al trimestre"+(h[3]?", con retención del 15 %":"")+".";
+      document.getElementById("alta-reparto").value=t; document.getElementById("traido-texto").textContent=t; document.getElementById("traido").hidden=false;
+      history.replaceState(null,"",location.pathname+location.search);
+    }
+    document.getElementById("traido-quitar").addEventListener("click",function(){document.getElementById("alta-reparto").value="";document.getElementById("traido").hidden=true;document.querySelector("#alta input[name=plan]:checked").focus()});
     calcula();
   }
   if(document.readyState!=="loading")inicio();else document.addEventListener("DOMContentLoaded",inicio);
@@ -104,6 +111,15 @@ export default function Empezar() {
         <section className="seccion" style={{ paddingTop: 0, borderTop: "none" }}>
           <div className="contenedor calculadora alta">
             <form id="alta" className="calc-formulario" action={`https://formspree.io/f/${site.formspreeId}`} method="POST">
+              <div className="traido" id="traido" hidden>
+                <p>
+                  <strong id="traido-texto" /> Lo recibimos con tu solicitud, para llamarte con los números mirados.
+                </p>
+                <button type="button" className="traido-quitar" id="traido-quitar">
+                  Quitarlo
+                </button>
+              </div>
+
               <fieldset>
                 <legend>1. ¿Qué necesitas?</legend>
                 <div className="opciones opciones-columna">
@@ -203,6 +219,7 @@ export default function Empezar() {
               <input type="hidden" name="_subject" value="Nueva solicitud de alta desde fiscalyx.com" />
               <input type="hidden" name="tema" value="alta" />
               <input type="hidden" name="presupuesto" defaultValue="" />
+              <input type="hidden" id="alta-reparto" name="reparto" defaultValue="" />
 
               <p className="estado estado-error" role="alert" hidden>
                 No se ha podido enviar. Revisa tu conexión y vuelve a intentarlo, o escríbenos a{" "}
