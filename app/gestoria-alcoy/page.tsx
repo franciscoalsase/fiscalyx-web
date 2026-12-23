@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Alcoy para empresas",
   description:
-    "Gestoría online para empresas industriales, sociedades y autónomos de Alcoy y l'Alcoià: cuentas anuales, auditoría, IVA y crecimiento.",
+    "Asesoría y gestoría online para empresas industriales, sociedades y autónomos de Alcoy y l'Alcoià: cuentas anuales, auditoría, IVA y crecimiento.",
   alternates: { canonical: "/gestoria-alcoy/" },
 };
 

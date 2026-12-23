@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Lorca: empresa familiar",
   description:
-    "Gestoría online para autónomos y empresas familiares de Lorca: cómo pasar el negocio a tus hijos en la Región de Murcia, donaciones, herencias e IRPF.",
+    "Asesoría y gestoría online para autónomos y empresas familiares de Lorca: cómo pasar el negocio a tus hijos, donaciones, herencias e IRPF.",
   alternates: { canonical: "/gestoria-lorca/" },
 };
 

@@ -7,7 +7,7 @@ import { prices } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Gestoría y asesoría online en Torrevieja para autónomos",
   description:
-    "Gestoría online para autónomos y sociedades de Torrevieja: negocios de temporada, autónomos extranjeros, residencia fiscal y modelo 720.",
+    "Gestoría y asesoría online para autónomos y sociedades de Torrevieja: negocios de temporada, autónomos extranjeros, residencia fiscal y modelo 720.",
   alternates: { canonical: "/gestoria-torrevieja/" },
 };
 

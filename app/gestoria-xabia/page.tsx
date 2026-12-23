@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Xàbia (Jávea)",
   description:
-    "Gestoría online en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
+    "Asesoría y gestoría online en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
   alternates: { canonical: "/gestoria-xabia/" },
 };
 

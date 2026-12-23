@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en el Mar Menor",
   description:
-    "Gestoría online para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
+    "Asesoría y gestoría online para propietarios y negocios del Mar Menor: alquiler turístico, registro, IVA, Renta y propietarios no residentes.",
   alternates: { canonical: "/gestoria-mar-menor/" },
 };
 

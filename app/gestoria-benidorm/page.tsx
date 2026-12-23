@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Benidorm para hostelería",
   description:
-    "Gestoría online para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
+    "Asesoría y gestoría online para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos y temporada.",
   alternates: { canonical: "/gestoria-benidorm/" },
 };
 

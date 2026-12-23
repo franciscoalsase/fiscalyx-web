@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Villena para autónomos",
   description:
-    "Gestoría online para autónomos, talleres y empresas de Villena y el Alto Vinalopó: impuestos, contabilidad y qué pagar al comprar o ampliar una nave.",
+    "Asesoría y gestoría online para autónomos, talleres y empresas de Villena y el Alto Vinalopó: impuestos, contabilidad y comprar o ampliar una nave.",
   alternates: { canonical: "/gestoria-villena/" },
 };
 

@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría fiscal y gestoría en Murcia para autónomos",
   description:
-    "Gestoría online para autónomos, sociedades e inversores en criptomonedas de la Región de Murcia. Economistas colegiados, cuota fija y el mismo asesor siempre.",
+    "Asesoría fiscal y gestoría online para autónomos, sociedades e inversores en cripto de la Región de Murcia. Economistas colegiados y cuota fija.",
   alternates: { canonical: "/gestoria-murcia/" },
 };
 

@@ -67,7 +67,7 @@ export default function Zonas() {
               {alicante.map((z) => (
                 <li key={z.ruta}>
                   <h3>
-                    <Link href={z.ruta}>Gestoría en {z.nombre}</Link>
+                    <Link href={z.ruta}>Asesoría y gestoría en {z.nombre}</Link>
                   </h3>
                   <p>{z.tema}</p>
                 </li>
@@ -81,7 +81,7 @@ export default function Zonas() {
               {murcia.map((z) => (
                 <li key={z.ruta}>
                   <h3>
-                    <Link href={z.ruta}>Gestoría en {z.nombre}</Link>
+                    <Link href={z.ruta}>Asesoría y gestoría en {z.nombre}</Link>
                   </h3>
                   <p>{z.tema}</p>
                 </li>
@@ -100,7 +100,7 @@ export default function Zonas() {
               {todas.map((c) => (
                 <li key={c.ruta}>
                   <h3>
-                    <Link href={c.ruta}>Gestoría en {c.nombre}</Link>
+                    <Link href={c.ruta}>Asesoría y gestoría en {/^(Comuni|Región)/.test(c.nombre) ? "la " : ""}{c.nombre}</Link>
                   </h3>
                   <p>
                     Tipo máximo del IRPF: {pct(Math.round((c.max + ESTATAL_MAX) * 100) / 100)}

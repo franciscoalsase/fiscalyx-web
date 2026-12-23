@@ -12,10 +12,10 @@ export function tituloComunidad(slug: string) {
   return {
     title: `Asesoría y gestoría online en ${c.corto}`,
     description: (() => {
-      const larga = `Gestoría para autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
+      const larga = `Asesoría y gestoría para autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
       return larga.length <= 160
         ? larga
-        : `Gestoría para autónomos y sociedades de ${c.ciudades[0]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
+        : `Asesoría y gestoría para autónomos y sociedades de ${c.ciudades[0]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
     })(),
     alternates: { canonical: `/gestoria-${c.slug}/` },
   };

@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Gestoría y asesoría online en Orihuela y Orihuela Costa",
   description:
-    "Gestoría online para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
+    "Gestoría y asesoría online para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
   alternates: { canonical: "/gestoria-orihuela/" },
 };
 

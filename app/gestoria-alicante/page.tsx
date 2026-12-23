@@ -7,7 +7,7 @@ import { prices } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Alicante para autónomos",
   description:
-    "Gestoría online con sede en Alicante para autónomos, sociedades e inversores en criptomonedas de Alicante y su área. Economistas colegiados y cuota fija.",
+    "Asesoría y gestoría online con sede en Alicante para autónomos, sociedades e inversores en cripto. Asesoría fiscal y contable con cuota fija.",
   alternates: { canonical: "/gestoria-alicante/" },
 };
 

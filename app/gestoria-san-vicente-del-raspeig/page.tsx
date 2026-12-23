@@ -5,7 +5,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en San Vicente del Raspeig",
   description:
-    "Gestoría online para autónomos, profesionales y empresas de base tecnológica de San Vicente del Raspeig: impuestos, sociedades y la ley de empresas emergentes.",
+    "Asesoría y gestoría online para autónomos, profesionales y empresas de San Vicente del Raspeig: impuestos, sociedades y empresas emergentes.",
   alternates: { canonical: "/gestoria-san-vicente-del-raspeig/" },
 };
 

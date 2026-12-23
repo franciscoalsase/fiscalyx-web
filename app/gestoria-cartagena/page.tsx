@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Cartagena: subcontratas",
   description:
-    "Gestoría online para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
+    "Asesoría y gestoría online para autónomos y empresas subcontratistas de Cartagena: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
   alternates: { canonical: "/gestoria-cartagena/" },
 };
 

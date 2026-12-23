@@ -7,7 +7,7 @@ import { prices } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Gestoría y asesoría online en la Vega Baja",
   description:
-    "Gestoría online para autónomos y sociedades de la Vega Baja: Orihuela, Torrevieja, Callosa de Segura, Almoradí y Pilar de la Horadada. Economistas colegiados.",
+    "Gestoría y asesoría online para autónomos y sociedades de la Vega Baja: Orihuela, Torrevieja, Callosa de Segura, Almoradí y Pilar de la Horadada.",
   alternates: { canonical: "/gestoria-vega-baja/" },
 };
 

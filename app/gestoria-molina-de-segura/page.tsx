@@ -6,7 +6,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 export const metadata: Metadata = {
   title: "Asesoría y gestoría online en Molina de Segura",
   description:
-    "Gestoría online para sociedades y autónomos de Molina de Segura: tipos del Impuesto sobre Sociedades en 2026 y 2027, empresas nuevas y reserva de capitalización.",
+    "Asesoría y gestoría online para sociedades y autónomos de Molina de Segura: Impuesto sobre Sociedades en 2026 y 2027 y reserva de capitalización.",
   alternates: { canonical: "/gestoria-molina-de-segura/" },
 };
 
