@@ -81,9 +81,9 @@ export function ResumenAnio() {
           </tr>
           <tr>
             <th scope="row">
-              Tu cuota de autónomos prevista para 2027<span>Tramo General 9 de la tabla de 2026, a falta de la de 2027</span>
+              Tu cuota de autónomos prevista para 2027<span>Tramo General 9 de la tabla de 2027</span>
             </th>
-            <td>{eur(478.68)} al mes</td>
+            <td>{eur(480.2)} al mes</td>
           </tr>
         </tbody>
         <tfoot>

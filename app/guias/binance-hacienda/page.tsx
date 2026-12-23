@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Articulo } from "@/components/Articulo";
 
 export const metadata: Metadata = {
-  title: "Binance y Hacienda: qué hacer antes del cierre",
+  title: "Binance cierra en España: qué declarar a Hacienda",
   description:
-    "Binance cierra cuentas en España el 31 de diciembre de 2026. Qué tributa al sacar tu dinero, qué sabe ya Hacienda y por qué descargar ahora tu historial.",
+    "Binance cierra sus cuentas en España el 31 de diciembre de 2026 y ya no envía euros al banco. Qué tributa al salir, qué no y qué tienes que guardar.",
   alternates: { canonical: "/guias/binance-hacienda/" },
 };
 
@@ -13,11 +13,11 @@ export default function BinanceHacienda() {
   return (
     <Articulo
       slug="binance-hacienda"
-      resumen="Sacar tus criptomonedas de Binance a tu propio monedero o a otra plataforma no tributa. Lo que tributa es venderlas o cambiarlas por otra, incluso por USDC: la ganancia va a la Renta de 2026, del 19 % al 30 %. Antes del cierre del 31 de diciembre, descarga el historial completo, porque lo vas a necesitar."
+      resumen="Sacar tus criptomonedas de Binance a tu propio monedero o a otra plataforma no tributa. Lo que tributa es venderlas o cambiarlas por otra, incluso por USDC: la ganancia va a la Renta de 2026, del 19 % al 30 %. Antes del 31 de diciembre, saca tu saldo y descarga el historial completo, porque lo vas a necesitar."
       titulo="Binance y Hacienda: qué declarar si cierras tu cuenta"
       entradilla="Binance no obtuvo la autorización europea para seguir operando en España y ha anunciado el cierre de las cuentas afectadas el 31 de diciembre de 2026. Antes de mover nada, conviene saber qué paga impuestos y qué no, y guardar los datos que te van a hacer falta para la Renta."
       tema="Criptomonedas"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Sal de Binance sin sorpresas en la Renta",
         texto: "Calculamos lo que vas a declarar antes de que muevas nada, guardamos tu historial y, si hay años anteriores sin declarar, los regularizamos.",
@@ -27,6 +27,8 @@ export default function BinanceHacienda() {
       fuentes={[
         { nombre: "CNMV: MiCA, fin del periodo transitorio el 1 de julio de 2026", url: "https://www.cnmv.es/portal/mica/regulacion-criptoactivos?lang=es" },
         { nombre: "crypto.news: Binance confirma el cierre de las cuentas afectadas el 31 de diciembre y las comisiones desde el 29 de noviembre", url: "https://crypto.news/binance-europe-account-closures-december-31-mica/" },
+        { nombre: "BilbaoHiria: el correo de Binance a sus clientes en España, con las transferencias SEPA suspendidas y la comisión adelantada al 22 de diciembre", url: "https://bilbaohiria.com/actualidad/binance-espana-cierra-cuentas-retirar-dinero-sepa/" },
+        { nombre: "Finanzas24: fechas del cierre y conversión a USDC desde el 26 de diciembre", url: "https://www.finanzas24.com/cierre-de-cuentas-de-binance-en-espana-fechas-y-como-retirar/" },
         { nombre: "Agencia Tributaria: preguntas frecuentes de los modelos 172 y 173", url: "https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-172-declaracion-informativa-sobre-virtuales/preguntas-frecuentes.html" },
         { nombre: "Ley 58/2003 General Tributaria, artículo 27 (recargos)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186" },
       ]}
@@ -37,11 +39,11 @@ export default function BinanceHacienda() {
         },
         {
           p: "¿Tengo que pagar impuestos por sacar mi dinero de Binance al banco?",
-          r: "La transferencia al banco no tributa. Lo que tributa es la venta que haces antes, al pasar tus criptomonedas a euros: la diferencia entre lo que te costaron y lo que obtienes va a la Renta de 2026 como ganancia o pérdida patrimonial.",
+          r: "La transferencia no tributa; además, desde principios de diciembre Binance ya no envía euros al banco y hay que sacarlos como USDC. Lo que tributa es la venta que haces antes, al pasar tus criptomonedas a euros: la diferencia entre lo que te costaron y lo que obtienes va a la Renta de 2026 como ganancia o pérdida patrimonial.",
         },
         {
           p: "¿Qué pasa si dejo el saldo dentro y Binance lo convierte después del cierre?",
-          r: "Si Binance vende o convierte tus criptomonedas, para Hacienda es una venta o una permuta tuya, con su ganancia o pérdida, aunque no la hayas decidido tú. Además pagas las comisiones mensuales hasta entonces. Es mejor decidir tú qué vendes y qué te llevas.",
+          r: "Si Binance vende o convierte tus criptomonedas, para Hacienda es una venta o una permuta tuya, con su ganancia o pérdida, aunque no la hayas decidido tú. Además, Binance no ha explicado a dónde irá ese saldo ni cómo se recupera. Es mejor decidir tú qué vendes y qué te llevas antes del 31 de diciembre.",
         },
         {
           p: "¿Sirve el informe fiscal de Binance para la declaración de la Renta?",
@@ -49,7 +51,7 @@ export default function BinanceHacienda() {
         },
         {
           p: "¿Cómo descargo el extracto de Binance para Hacienda?",
-          r: "Desde la web de Binance, en el apartado de órdenes e historial de transacciones, puedes generar informes de operaciones, de depósitos y retiradas y de Earn. Pídelos desde que abriste la cuenta, en tramos de fechas si hace falta, y guarda los archivos fuera del ordenador.",
+          r: "Desde la web de Binance, en el apartado de órdenes e historial de transacciones, puedes generar informes de operaciones, de depósitos y retiradas y de Earn. En Billetera, Estado de cuenta, puedes exportar además tus saldos. Pídelos desde que abriste la cuenta, año a año, descárgalos el mismo día, porque el enlace caduca, y guarda una copia fuera del ordenador.",
         },
       ]}
     >
@@ -58,19 +60,47 @@ export default function BinanceHacienda() {
         El periodo transitorio del reglamento europeo MiCA terminó en España el 1 de julio de 2026: desde entonces solo
         pueden prestar servicios con criptomonedas las plataformas autorizadas por la CNMV o por otro supervisor
         europeo. Binance no consiguió esa autorización y, desde esa fecha, los usuarios españoles no pueden hacer
-        depósitos ni abrir nuevas operaciones; sí pueden convertir a euros o a la stablecoin USDC y retirar.
+        depósitos ni abrir nuevas operaciones; solo pueden convertir a euros o a la stablecoin USDC y retirar criptomonedas.
       </p>
+      <p>Estas son las fechas, según los correos que ha enviado a sus clientes en España y ha recogido la prensa:</p>
+      <div className="tabla-scroll" tabIndex={0}>
+        <table className="tabla tabla-guia">
+          <thead>
+            <tr>
+              <th scope="col">Fecha</th>
+              <th scope="col">Qué pasa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Desde principios de diciembre</th>
+              <td>
+                Las transferencias SEPA están suspendidas: no puedes mandar euros de Binance a tu banco. Binance propone
+                pasarlos a USDC y enviarlos a otra plataforma o a tu wallet.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">22 de diciembre</th>
+              <td>
+                Se calcula la segunda comisión: el 0,025 % del saldo o 10 USDC, lo que sea mayor. Se cobra en los tres
+                días siguientes.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Desde el 26 de diciembre</th>
+              <td>Binance empieza a convertir en USDC los saldos que ya no se pueden retirar, como los euros.</td>
+            </tr>
+            <tr>
+              <th scope="row">31 de diciembre</th>
+              <td>Cierre de las cuentas. Lo que quede dentro pasa a estar inactivo y Binance podrá convertirlo o transferirlo.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        En noviembre, usuarios de España, Francia, Italia y Polonia empezaron a recibir avisos de cierre, y Binance
-        confirmó que las cuentas afectadas se cerrarán con efecto el 31 de diciembre de 2026. Desde el 29 de noviembre
-        cobra una comisión mensual a los saldos que sigan dentro, el 0,025 % o 10 USDC, lo que sea mayor, con un segundo
-        cobro después del 24 de diciembre. Y lo que quede tras el cierre, según sus condiciones, Binance podrá
-        convertirlo o transferirlo. Antes de enviar, comprueba en la aplicación que la red que vas a usar admite
-        retiradas en ese momento.
-      </p>
-      <p>
-        Esto es lo publicado a finales de noviembre de 2026. Revisa siempre el aviso que te haya llegado a ti, desde la
-        propia aplicación, por si tus condiciones son distintas.
+        Es lo publicado a 23 de diciembre de 2026. Mira siempre el aviso que te haya llegado a ti dentro de la
+        aplicación, comprueba que la red que vas a usar admite retiradas y desconfía de cualquier enlace que te llegue
+        por correo o por mensaje.
       </p>
 
       <h2>Lo primero: descarga tu historial completo</h2>
@@ -103,7 +133,12 @@ export default function BinanceHacienda() {
           siendo tuyas. Guarda el justificante del envío para poder demostrarlo.
         </li>
         <li>
-          <strong>Retirar euros al banco</strong>: no tributa por sí mismo; lo que tributa es la venta de antes. Lo
+          <strong>Pasar tus euros a USDC</strong> para poder sacarlos: es una compra, así que en ese momento no tributa.
+          Apunta cuántos euros te costaron, porque al cambiarlos otra vez a euros puede haber una pequeña ganancia o
+          pérdida.
+        </li>
+        <li>
+          <strong>Llevar euros al banco</strong>: no tributa por sí mismo; lo que tributa es la venta de antes. Lo
           contamos en <Link href="/guias/retirar-dinero-binance-hacienda/">Retirar dinero de Binance al banco</Link>.
         </li>
         <li>
@@ -170,7 +205,7 @@ export default function BinanceHacienda() {
           No guardar el justificante del envío a la wallet propia. Sin él, cuando vendas, no podrás demostrar cuánto te
           costó.
         </li>
-        <li>Dejar el saldo dentro: pagas las comisiones mensuales y la conversión que haga Binance también tributa.</li>
+        <li>Dejar criptomonedas dentro: si Binance las convierte en USDC, para Hacienda es una permuta tuya y también tributa.</li>
       </ul>
 
       <h2>Qué sabe ya Hacienda de tu Binance</h2>

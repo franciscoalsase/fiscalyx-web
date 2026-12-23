@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { site, whatsappLink } from "@/lib/site";
+import { prices, site, whatsappLink } from "@/lib/site";
 import fechasJson from "@/lib/fechas.json";
 
 const fechas = fechasJson as Record<string, { m: string; p: string }>;
@@ -24,6 +24,9 @@ const slug = (t: string) =>
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+
+// Guías de cripto cuyo servicio no es la Renta y tiene otro precio.
+const OTRO_SERVICIO = new Set(["modelo-721", "regularizar-criptomonedas", "informe-origen-fondos-criptomonedas"]);
 
 export function Articulo({
   slug: ruta,
@@ -48,6 +51,10 @@ export function Articulo({
   resumen?: string;
   children: React.ReactNode;
 }) {
+  // En las guías de cripto, el botón dice el precio y abre directamente esa opción.
+  const cripto = tema === "Criptomonedas";
+  const botonCripto = `Declara tus criptos desde ${prices.cripto[0].tiers[0].price}`;
+  const llamada = cripto && !OTRO_SERVICIO.has(ruta ?? "") ? { ...cta, href: "/empezar/?plan=cripto", boton: botonCripto } : cta;
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -171,12 +178,12 @@ export function Articulo({
             </div>
 
             <aside className="articulo-cta" aria-label="Contacto">
-              <h2>{cta.titulo}</h2>
-              <p>{cta.texto}</p>
+              <h2>{llamada.titulo}</h2>
+              <p>{llamada.texto}</p>
               <div className="acciones">
-                <Link className="boton boton-principal" href={cta.href}>
-                  {cta.boton}
-                  {cta.boton === "Empezar" && <span className="visualmente-oculto"> con Fiscalyx</span>}
+                <Link className="boton boton-principal" href={llamada.href}>
+                  {llamada.boton}
+                  {llamada.boton === "Empezar" && <span className="visualmente-oculto"> con Fiscalyx</span>}
                 </Link>
                 <a className="enlace-sencillo" href={whatsappLink(`Hola, he leído la guía «${titulo}» y tengo una duda: `)} target="_blank" rel="nofollow noopener noreferrer">
                   Escríbenos por WhatsApp
@@ -206,7 +213,11 @@ export function Articulo({
           </div>
         </article>
       </main>
-      <Pie cierre />
+      {cripto ? (
+        <Pie cierre contacto="/empezar/?plan=cripto" boton={botonCripto} botonCorto={`Cripto desde ${prices.cripto[0].tiers[0].price}`} />
+      ) : (
+        <Pie cierre />
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq ? [schema, migas, faq] : [schema, migas]) }} />
     </>
   );

@@ -66,7 +66,7 @@ export default function AltaAutonomo() {
   return (
     <Articulo
       slug="darse-de-alta-autonomo"
-      resumen="Primero el alta en Hacienda con el modelo 036 y después en la Seguridad Social, como tarde el día que empiezas. Pide la tarifa plana en ese momento: 80 € al mes más el Mecanismo de Equidad Intergeneracional, 88,64 € en 2026, durante doce meses. Si quieres capitalizar el paro, eso va antes."
+      resumen="Primero el alta en Hacienda con el modelo 036 y después en la Seguridad Social, como tarde el día que empiezas. Pide la tarifa plana en ese momento: 80 € al mes más el Mecanismo de Equidad Intergeneracional, unos 89,51 € en 2027, durante doce meses. Si quieres capitalizar el paro, eso va antes."
       titulo="Cómo darse de alta como autónomo, paso a paso"
       entradilla="Darse de alta es gratis y se hace en una mañana. Lo difícil es hacerlo en el orden correcto: un paso fuera de sitio te puede costar el paro capitalizado o la tarifa plana."
       tema="Autónomos"
@@ -86,7 +86,7 @@ export default function AltaAutonomo() {
       preguntas={[
         {
           p: "¿Cuánto cuesta darse de alta como autónomo?",
-          r: "El alta en sí es gratis, tanto en Hacienda como en la Seguridad Social. Lo que pagas es la cuota mensual: con la tarifa plana, 80 € más el Mecanismo de Equidad Intergeneracional, 88,64 € al mes en 2026, durante los primeros doce meses.",
+          r: "El alta en sí es gratis, tanto en Hacienda como en la Seguridad Social. Lo que pagas es la cuota mensual: con la tarifa plana, 80 € más el Mecanismo de Equidad Intergeneracional, unos 89,51 € al mes en 2027 (88,64 € en 2026), durante los primeros doce meses.",
         },
         {
           p: "¿Qué va primero, el alta en Hacienda o en la Seguridad Social?",
@@ -115,8 +115,7 @@ export default function AltaAutonomo() {
       <h2>La tarifa plana</h2>
       <p>
         Durante los primeros doce meses pagas una cuota reducida de 80 € al mes, más el Mecanismo de Equidad
-        Intergeneracional: 88,64 € al mes en 2026. En 2027 subirá un poco porque sube el MEI; la cifra exacta
-        depende de la orden de cotización, que aún no se ha publicado.
+        Intergeneracional: 88,64 € al mes en 2026 y unos 89,51 € en 2027.
       </p>
       <p>
         Si en ese primer año tus rendimientos netos quedan por debajo del salario mínimo, puedes pedir otros doce meses

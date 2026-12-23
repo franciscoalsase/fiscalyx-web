@@ -11,7 +11,7 @@
 
 ## Guías clave
 
-- [Binance y Hacienda: qué declarar si cierras tu cuenta](https://www.fiscalyx.com/guias/binance-hacienda/): Binance cierra cuentas en España el 31 de diciembre. Qué tributa al sacar tu dinero y por qué descargar ya tu historial.
+- [Binance y Hacienda: qué declarar si cierras tu cuenta](https://www.fiscalyx.com/guias/binance-hacienda/): Binance cierra sus cuentas en España el 31 de diciembre y ya no envía euros al banco. Qué tributa al salir, qué no y qué tienes que guardar.
 - [Retirar dinero de Binance al banco: qué ve Hacienda](https://www.fiscalyx.com/guias/retirar-dinero-binance-hacienda/): La transferencia no tributa, la venta sí. Qué te puede pedir el banco y cómo regularizar años sin declarar.
 - [Coinbase y Hacienda: qué informa y cómo declararlo](https://www.fiscalyx.com/guias/coinbase-hacienda/): Qué llega a Hacienda con DAC8, por qué el informe de ganancias de Coinbase no sirve en España y cómo sacar tu historial.
 - [Cómo declarar criptomonedas en la Renta](https://www.fiscalyx.com/guias/declarar-criptomonedas-renta/): Qué operaciones tributan, cómo se calcula la ganancia con FIFO, cuánto se paga, cómo compensar pérdidas y qué documentación guardar.
@@ -21,7 +21,7 @@
 - [Modelo 721: quién tiene que presentarlo y cuándo](https://www.fiscalyx.com/guias/modelo-721/): El umbral de 50.000 €, el plazo de enero a marzo, cuándo hay que repetirlo y qué sanciones tiene no presentarlo.
 - [Regularizar criptomonedas no declaradas: cómo y cuánto cuesta](https://www.fiscalyx.com/guias/regularizar-criptomonedas/): Qué años siguen abiertos, el recargo si lo haces antes de una carta, cómo se presenta y qué pasa con las pérdidas.
 - [DAC8: qué sabrá Hacienda de tus criptomonedas y desde cuándo](https://www.fiscalyx.com/guias/dac8-criptomonedas/): Qué datos van a enviar los exchanges, a partir de qué fecha, y qué conviene revisar antes de presentar la Renta de 2026.
-- [Gastos deducibles de autónomos en 2026](https://www.fiscalyx.com/guias/gastos-deducibles-autonomos/): Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 5 % sin factura.
+- [Gastos deducibles de autónomos en 2026](https://www.fiscalyx.com/guias/gastos-deducibles-autonomos/): Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 10 % sin factura de este año.
 - [Programas de facturación gratis para autónomos](https://www.fiscalyx.com/guias/programas-facturacion-gratis-autonomos/): Cuáles son gratis, hasta cuántas facturas llegan, cuáles cumplen VeriFactu y a cuál pasar si te quedas corto.
 - [IVA trimestral: el modelo 303, explicado con un ejemplo](https://www.fiscalyx.com/guias/modelo-303-iva-trimestral/): Cómo se calcula con un ejemplo, qué IVA puedes deducir, los plazos de 2027 y qué pasa si sale a devolver o a cero.
 - [Modelo 130 y retenciones: cómo adelanta el IRPF un autónomo](https://www.fiscalyx.com/guias/modelo-130-retenciones/): Retención del 15 % o del 7 %, cuándo no te toca el 130, cómo se calcula y la deducción de hasta 100 € por trimestre.
@@ -35,7 +35,7 @@
 - [Deducciones de la Comunitat Valenciana en la Renta 2026](https://www.fiscalyx.com/guias/deducciones-comunitat-valenciana-renta/): Hijos, alquiler, vivienda, dentista, gimnasio y música: importes, límites de renta y cómo no dejarte ninguna.
 - [Pérdidas con criptomonedas: cómo compensarlas](https://www.fiscalyx.com/guias/compensar-perdidas-criptomonedas/): Cómo restar tus pérdidas de las ganancias de este año y de los cuatro siguientes, y por qué diciembre es el momento de revisarlo.
 - [Calendario fiscal de 2027 para autónomos y sociedades](https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/): Todos los plazos del año, mes a mes, y un calendario para descargar en el móvil con aviso cinco días antes de cada uno.
-- [Cuota de autónomos en 2027: tramos y cómo se calcula](https://www.fiscalyx.com/guias/cuota-autonomos-2027/): Los 15 tramos por rendimientos, la tarifa plana, la cuota del autónomo societario y cómo funciona la regularización anual.
+- [Cuota de autónomos en 2027: tramos y cómo se calcula](https://www.fiscalyx.com/guias/cuota-autonomos-2027/): La tabla de 2027, ya aprobada: los 15 tramos, la tarifa plana, la cuota del autónomo societario y la regularización.
 - [VeriFactu y factura electrónica: qué cambia y cuándo te toca](https://www.fiscalyx.com/guias/factura-electronica-verifactu/): VeriFactu llega el 6 de octubre de 2028 para sociedades y autónomos, ya convalidado. Qué cambia y qué hacer ya.
 - [Wallet propia (MetaMask, Ledger) y Hacienda: qué ve y qué declarar](https://www.fiscalyx.com/guias/wallet-propia-hacienda/): No cuenta para el Modelo 721, pero Hacienda ve lo que entra y sale de los exchanges. Qué declarar y cómo justificar los envíos.
 - [Airdrops y NFT: cómo tributan en la Renta](https://www.fiscalyx.com/guias/airdrops-nft-impuestos/): El airdrop tributa al recibirlo, en la base general. Vender un NFT es ganancia patrimonial; crearlo puede llevar IVA.

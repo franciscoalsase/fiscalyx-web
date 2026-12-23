@@ -104,7 +104,7 @@ export default function CobrarSociedad() {
         funciones de dirección y gerencia, contando también las participaciones de familiares que convivan contigo.
       </p>
       <p>
-        La base mínima del autónomo societario en 2026 es de 1.424,40 € al mes, lo que da una cuota de unos 449 €. Si la
+        La base mínima del autónomo societario en 2026 es de 1.424,40 € al mes, lo que da una cuota de unos 449 €; para 2027 está previsto que suba a 1.500,33 €, unos 474 €. Si la
         paga la sociedad, para ti es retribución en especie y tiene que figurar como tal. Puedes ver tu tramo en la{" "}
         <Link href="/calculadora-cuota-autonomos/">calculadora de cuota de autónomos</Link>.
       </p>

@@ -31,7 +31,7 @@ export const guias: Guia[] = [
   {
     slug: "gastos-deducibles-autonomos",
     titulo: "Gastos deducibles de autónomos en 2026",
-    resumen: "Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 5 % sin factura.",
+    resumen: "Qué gastos entran en el IRPF y en el IVA, con sus límites: suministros de casa, comidas, vehículo, seguro médico y el 10 % sin factura de este año.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
   },
@@ -87,7 +87,7 @@ export const guias: Guia[] = [
   {
     slug: "cuota-autonomos-2027",
     titulo: "Cuota de autónomos en 2027: tramos y cómo se calcula",
-    resumen: "Los 15 tramos por rendimientos, la tarifa plana, la cuota del autónomo societario y cómo funciona la regularización anual.",
+    resumen: "La tabla de 2027, ya aprobada: los 15 tramos, la tarifa plana, la cuota del autónomo societario y la regularización.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
   },
@@ -136,7 +136,7 @@ export const guias: Guia[] = [
   {
     slug: "binance-hacienda",
     titulo: "Binance y Hacienda: qué declarar si cierras tu cuenta",
-    resumen: "Binance cierra cuentas en España el 31 de diciembre. Qué tributa al sacar tu dinero y por qué descargar ya tu historial.",
+    resumen: "Binance cierra sus cuentas en España el 31 de diciembre y ya no envía euros al banco. Qué tributa al salir, qué no y qué tienes que guardar.",
     tema: "Criptomonedas",
     fecha: "noviembre de 2026",
   },

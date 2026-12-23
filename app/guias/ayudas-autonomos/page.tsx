@@ -29,7 +29,7 @@ export default function AyudasAutonomos() {
     <Articulo
       slug="ayudas-autonomos"
       titulo="Ayudas para hacerte autónomo: Comunitat Valenciana, Murcia y Madrid"
-      entradilla="En toda España, tu primer año como autónomo pagas la tarifa plana: 88,64 € al mes en 2026. En Madrid y en Murcia, además, la comunidad te devuelve esa cuota, así que puedes empezar pagando cero. En la Comunitat Valenciana no hay ahora ninguna ayuda autonómica abierta para darte de alta. Aquí tienes cada una, con su importe y cuándo se pide, revisadas el 14 de diciembre de 2026."
+      entradilla="En toda España, tu primer año como autónomo pagas la tarifa plana: unos 89,51 € al mes en 2027 (88,64 € en 2026). En Madrid y en Murcia, además, la comunidad te devuelve esa cuota, así que puedes empezar pagando cero. En la Comunitat Valenciana no hay ahora ninguna ayuda autonómica abierta para darte de alta. Aquí tienes cada una, con su importe y cuándo se pide, revisadas el 14 de diciembre de 2026."
       tema="Autónomos"
       fecha="diciembre de 2026"
       preguntas={preguntas}
@@ -61,7 +61,7 @@ export default function AyudasAutonomos() {
             <tr>
               <th scope="row">Toda España</th>
               <td>Tarifa plana</td>
-              <td>Cuota de 88,64 € al mes en 2026, durante 12 meses</td>
+              <td>Cuota de unos 89,51 € al mes en 2027 (88,64 € en 2026), durante 12 meses</td>
               <td>Al darte de alta</td>
             </tr>
             <tr>
@@ -89,9 +89,8 @@ export default function AyudasAutonomos() {
       <h2>En toda España: la tarifa plana</h2>
       <p>
         Si te das de alta por primera vez, o no has sido autónomo en los dos últimos años, pagas una cuota reducida durante
-        12 meses. En 2026 son 80 € más el mecanismo de equidad intergeneracional: 88,64 € al mes. Si ese primer año tus
-        rendimientos netos quedan por debajo del salario mínimo, puedes pedir otros 12 meses. La cifra de 2027 cambiará un
-        poco cuando se publique la orden de cotización del año.
+        12 meses. Son 80 € más el mecanismo de equidad intergeneracional: 88,64 € al mes en 2026 y unos 89,51 € en 2027. Si ese primer año tus
+        rendimientos netos quedan por debajo del salario mínimo, puedes pedir otros 12 meses.
       </p>
       <p>
         Si cobras el paro, también puedes capitalizarlo o compatibilizarlo con el alta durante unos meses. Lo explicamos en{" "}

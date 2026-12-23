@@ -17,7 +17,7 @@ export default function RetirarBinance() {
       titulo="Retirar dinero de Binance al banco: qué ve Hacienda"
       entradilla="Mover tus euros de un exchange a tu cuenta bancaria no es lo que paga impuestos. Lo que tributa es haber vendido tus criptomonedas, y eso hay que declararlo lo retires o no. Esto es lo que conviene saber antes de hacer la transferencia."
       tema="Criptomonedas"
-      fecha="noviembre de 2026"
+      fecha="diciembre de 2026"
       cta={{
         titulo: "Antes de retirar una cantidad grande, háblalo con nosotros",
         texto: "Calculamos lo que debes declarar, te preparamos el informe de origen de fondos que suele pedir el banco y, si hay años sin declarar, te decimos cómo regularizarlos.",
@@ -48,8 +48,9 @@ export default function RetirarBinance() {
       ]}
     >
       <p>
-        <strong>Si tienes cuenta de Binance en España:</strong> Binance ha anunciado el cierre de las cuentas afectadas
-        el 31 de diciembre de 2026. Lo que conviene hacer antes, y qué tributa al salir, está en{" "}
+        <strong>Si tienes cuenta de Binance en España:</strong> desde principios de diciembre de 2026 no envía euros a los
+        bancos, así que hay que pasarlos a USDC, llevarlos a otra plataforma y venderlos allí. Las cuentas se cierran el
+        31 de diciembre. Las fechas, y qué tributa al salir, están en{" "}
         <Link href="/guias/binance-hacienda/">Binance y Hacienda: qué declarar si cierras tu cuenta</Link>.
       </p>
 
