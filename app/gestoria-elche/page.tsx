@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Elche para autónomos y empresas",
+  title: "Gestoría y asesoría online en Elche para autónomos",
   description:
     "Gestoría online para autónomos y empresas de Elche que venden fuera: IVA intracomunitario, modelo 349, exportaciones y ventas por internet.",
   alternates: { canonical: "/gestoria-elche/" },
@@ -14,7 +14,7 @@ export default function GestoriaElche() {
   return (
     <PaginaLocal
       zona="Elche"
-      titulo="Gestoría en Elche para autónomos y empresas"
+      titulo="Gestoría y asesoría en Elche para autónomos y empresas"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Elche, también de los que venden fuera de España: calzado, componentes, textil o comercio por internet. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Torrellano", "El Altet", "Santa Pola", "Crevillent", "Aspe", "Elda", "Petrer"]}
       areaServida={["Elche", "Baix Vinalopó", "Provincia de Alicante"]}

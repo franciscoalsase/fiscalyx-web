@@ -12,6 +12,10 @@ import "./portada.css";
 
 const preguntas = [
   {
+    p: "¿Sois gestoría o asesoría?",
+    r: "Las dos cosas. Como gestoría presentamos tus impuestos, tus altas y tus cuentas. Como asesoría te decimos antes cuánto vas a pagar, qué puedes deducir y qué te conviene. Todo online, con un economista colegiado y por la misma cuota.",
+  },
+  {
     p: "Ya tengo gestoría. ¿Es complicado cambiarse?",
     r: "No. Nos autorizas y pedimos la documentación a tu gestoría actual. Lo habitual es empezar a llevarte desde el trimestre siguiente, sin dejar nada a medias.",
   },
@@ -62,7 +66,7 @@ export default function Inicio() {
           <section className="fx-hero" data-tramo="hero" aria-label="Lo que te queda cada trimestre">
             <canvas aria-hidden="true" />
             <p className="fx-aval">Economistas colegiados y colaboradores sociales de la Agencia Tributaria</p>
-            <h1>Tu gestoría online: sabrás lo que pagas antes de pagarlo</h1>
+            <h1>Tu gestoría y asesoría online: sabrás lo que pagas antes de pagarlo</h1>
             <div className="fx-entrada">
               <p>
                 <strong>{prices.autonomoMes}&nbsp;€ al mes + IVA</strong> con tu Renta dentro y sin permanencia
@@ -122,7 +126,7 @@ export default function Inicio() {
             <div className="fx-dentro fx-pasos">
               <h2 id="fx-trimestre">Así va un trimestre con nosotros</h2>
               <p className="fx-quien">
-                Gestoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
+                Gestoría y asesoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
               </p>
               <ol>
                 <li className="fx-paso fx-paso-1" data-paso="1">

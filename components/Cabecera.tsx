@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import { Pausa } from "@/components/Pausa";
+import { Llamadme } from "@/components/Llamadme";
+import { site } from "@/lib/site";
 
 const enlaces = [
   { href: "/autonomos/", label: "Autónomos" },
@@ -13,6 +15,7 @@ const enlaces = [
 
 export function Cabecera({ actual, portada = false }: { actual?: string; portada?: boolean }) {
   return (
+    <>
     <header className={portada ? "cabecera cabecera-portada" : "cabecera"}>
       <div className="contenedor">
         <Link href="/" className="marca" aria-label="Fiscalyx, ir al inicio">
@@ -32,9 +35,12 @@ export function Cabecera({ actual, portada = false }: { actual?: string; portada
           <Link href="/area-cliente/" className="cabecera-area" aria-current={actual === "/area-cliente/" ? "page" : undefined}>
             Área de cliente
           </Link>
-          <Link href="/empezar/" className="boton boton-principal boton-pequeno">
-            Empezar<span className="visualmente-oculto"> con Fiscalyx</span>
-          </Link>
+          <a href={site.reservaLlamada} className="boton boton-secundario boton-pequeno cabecera-reserva" target="_blank" rel="noopener noreferrer">
+            Reservar llamada
+          </a>
+          <a href={`tel:+${site.phoneIntl}`} className="boton boton-principal boton-pequeno" data-llamadme="">
+            Llamadme ahora
+          </a>
           <details className="menu-movil">
             <summary>
               <span className="menu-abrir">Menú</span>
@@ -49,11 +55,19 @@ export function Cabecera({ actual, portada = false }: { actual?: string; portada
               <Link href="/area-cliente/" aria-current={actual === "/area-cliente/" ? "page" : undefined}>
                 Área de cliente
               </Link>
-              <Link href="/empezar/">Empezar<span className="visualmente-oculto"> con Fiscalyx</span></Link>
+              <Link href="/empezar/">Mira tu precio</Link>
+              <a href={site.reservaLlamada} target="_blank" rel="noopener noreferrer">
+                Reservar llamada
+              </a>
+              <a href={`tel:+${site.phoneIntl}`} data-llamadme="">
+                Llamadme ahora
+              </a>
             </nav>
           </details>
         </div>
       </div>
     </header>
+    <Llamadme />
+    </>
   );
 }

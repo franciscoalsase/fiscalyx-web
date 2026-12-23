@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Cartagena: subcontratas y autónomos",
+  title: "Gestoría y asesoría online en Cartagena: subcontratas",
   description:
     "Gestoría online para autónomos y empresas de Cartagena que trabajan como subcontrata: IVA en obras, certificado de contratistas, Seguridad Social y REA.",
   alternates: { canonical: "/gestoria-cartagena/" },
@@ -15,7 +15,7 @@ export default function GestoriaCartagena() {
     <PaginaLocal
       zona="Cartagena"
       titulo="Gestoría en Cartagena para subcontratas, autónomos y pymes"
-      entradilla="Llevamos los impuestos y la contabilidad de autónomos y sociedades de Cartagena y el Campo de Cartagena: montaje, mantenimiento, electricidad, construcción, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
+      entradilla="Asesoría fiscal y contable para autónomos y sociedades de Cartagena y el Campo de Cartagena: montaje, mantenimiento, electricidad, construcción, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["La Unión", "Fuente Álamo", "Torre-Pacheco", "Mazarrón", "Los Alcázares", "San Javier"]}
       areaServida={["Cartagena", "Campo de Cartagena", "Región de Murcia"]}
       intro={

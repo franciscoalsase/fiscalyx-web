@@ -60,7 +60,7 @@ export function Pie({
             <Logo />
           </Link>
           <p>
-            Gestoría online para autónomos y sociedades, y fiscalidad de criptomonedas. Economistas colegiados, con sede
+            Gestoría y asesoría online para autónomos y sociedades, y fiscalidad de criptomonedas. Economistas colegiados, con sede
             en {site.city}.
           </p>
           <p>
@@ -79,10 +79,10 @@ export function Pie({
           <h2>Servicios</h2>
           <ul>
             <li>
-              <Link href="/autonomos/">Gestoría para autónomos</Link>
+              <Link href="/autonomos/">Asesoría de autónomos</Link>
             </li>
             <li>
-              <Link href="/sociedades/">Gestoría para sociedades</Link>
+              <Link href="/sociedades/">Asesoría de sociedades</Link>
             </li>
             <li>
               <Link href="/criptomonedas/">Criptomonedas</Link>

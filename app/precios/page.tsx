@@ -7,7 +7,7 @@ import { Garantia } from "@/components/Garantia";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Tarifas de la gestoría: autónomos a ${prices.autonomoMes} € al mes`,
+  title: `Tarifas de gestoría y asesoría: autónomos a ${prices.autonomoMes} € al mes`,
   description: `Autónomos, ${prices.autonomoMes} € al mes con la Renta. Sociedades, desde ${prices.sociedadMes} €. Criptomonedas, precio por caso. Todo lo que incluye cada cuota, por escrito.`,
   alternates: { canonical: "/precios/" },
 };

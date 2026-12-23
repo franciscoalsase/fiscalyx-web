@@ -47,7 +47,7 @@ export default function QuienesSomos() {
             <div>
               <h1 style={{ maxWidth: "16ch" }}>Una gestoría online con <span className="trazo">el oficio</span> de un despacho</h1>
               <p className="entradilla">
-                Fiscalyx nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
+                Fiscalyx es una gestoría y asesoría online. Nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
                 despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados, y quien lo dirige, graduado en Economía,
                 lleva diez años de oficio.
               </p>

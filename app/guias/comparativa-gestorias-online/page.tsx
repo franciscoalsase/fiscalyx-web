@@ -4,7 +4,7 @@ import { Articulo } from "@/components/Articulo";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestorías online para autónomos: comparativa de precios",
+  title: "Gestorías y asesorías online para autónomos: comparativa",
   description:
     "Precios publicados, Renta, permanencia y software de las gestorías online para autónomos más conocidas, con lo que conviene preguntar antes de contratar.",
   alternates: { canonical: "/guias/comparativa-gestorias-online/" },
@@ -65,7 +65,7 @@ export default function ComparativaGestorias() {
   return (
     <Articulo
       slug="comparativa-gestorias-online"
-      titulo="Gestorías online para autónomos: comparativa de precios"
+      titulo="Gestorías y asesorías online para autónomos: comparativa"
       entradilla="Las cuotas van de unos 25 a 80 euros al mes, pero no se pueden comparar a pelo: unas incluyen la Renta y otras no, unas tienen permanencia y otras no, y algunas anuncian el precio de un plan que no presenta tus impuestos. Esta es la comparativa con lo que cada una publica en su web."
       tema="Autónomos"
       fecha="diciembre de 2026"

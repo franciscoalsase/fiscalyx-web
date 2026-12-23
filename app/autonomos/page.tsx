@@ -10,7 +10,7 @@ import { Check } from "@/components/Iconos";
 import { prices, site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestoría online para autónomos, Renta incluida",
+  title: "Asesoría y gestoría online para autónomos, con la Renta",
   description: `Trimestrales, resúmenes anuales y tu Renta por ${prices.autonomoMes} € al mes, con un economista colegiado asignado y sin permanencia.`,
   alternates: { canonical: "/autonomos/" },
 };
@@ -71,7 +71,7 @@ const schema = [
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Gestoría online para autónomos",
+    name: "Asesoría y gestoría online para autónomos",
     serviceType: "Asesoría fiscal y contable para autónomos",
     provider: { "@id": `${site.url}/#organizacion` },
     areaServed: { "@type": "Country", name: "España" },
@@ -130,7 +130,7 @@ export default function Autonomos() {
             <div>
               <h1 style={{ maxWidth: "16ch" }}>Tus impuestos de autónomo, presentados y <span className="trazo">explicados</span></h1>
               <p className="entradilla">
-                Trimestrales, resúmenes anuales y tu declaración de la Renta por {prices.autonomoMes} € al mes. Con un
+                Asesoría online para autónomos: trimestrales, resúmenes anuales y tu Renta por {prices.autonomoMes} € al mes. Con un
                 economista colegiado que conoce tu actividad y te dice cuánto vas a pagar antes de pagarlo.
               </p>
               <div className="acciones">

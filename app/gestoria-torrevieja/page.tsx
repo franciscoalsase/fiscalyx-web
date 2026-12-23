@@ -5,7 +5,7 @@ import { SeccionAyudas } from "@/components/SeccionAyudas";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Torrevieja: gestoría online para autónomos y SL",
+  title: "Gestoría y asesoría online en Torrevieja para autónomos",
   description:
     "Gestoría online para autónomos y sociedades de Torrevieja: negocios de temporada, autónomos extranjeros, residencia fiscal y modelo 720.",
   alternates: { canonical: "/gestoria-torrevieja/" },
@@ -15,7 +15,7 @@ export default function GestoriaTorrevieja() {
   return (
     <PaginaLocal
       zona="Torrevieja"
-      titulo="Gestoría en Torrevieja para autónomos y sociedades"
+      titulo="Gestoría y asesoría en Torrevieja para autónomos y sociedades"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Torrevieja, vengan de donde vengan: negocios de temporada, profesionales extranjeros que trabajan aquí y empresas de la costa. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["La Mata", "Los Balcones", "Rojales", "Guardamar del Segura", "Los Montesinos", "San Miguel de Salinas", "Pilar de la Horadada"]}
       areaServida={["Torrevieja", "Vega Baja del Segura", "Provincia de Alicante"]}

@@ -26,21 +26,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   authors: [{ name: site.owner, url: `${site.url}/quienes-somos/` }],
   title: {
-    default: "Gestoría online para autónomos y sociedades | Fiscalyx",
+    default: "Gestoría y asesoría online para autónomos y SL | Fiscalyx",
     template: "%s | Fiscalyx",
   },
   description:
-    "Gestoría online para autónomos y SL con un economista colegiado asignado. Renta incluida y sin permanencia, desde 49 €/mes + IVA. También tu Renta con cripto.",
+    "Gestoría y asesoría online para autónomos y SL, con un economista colegiado asignado. Renta incluida y sin permanencia, desde 49 €/mes + IVA.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Gestoría online para autónomos y sociedades | Fiscalyx",
+    title: "Gestoría y asesoría online para autónomos y SL | Fiscalyx",
     description:
       "Economistas colegiados. Impuestos y contabilidad por una cuota fija, con un asesor asignado.",
     url: site.url,
     siteName: "Fiscalyx",
     locale: "es_ES",
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Fiscalyx, gestoría online para autónomos y sociedades" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Fiscalyx, gestoría y asesoría online para autónomos y sociedades" }],
   },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
@@ -51,6 +51,7 @@ const datosEstructurados = {
   "@type": "AccountingService",
   "@id": `${site.url}/#organizacion`,
   name: "Fiscalyx",
+  description: "Gestoría y asesoría online para autónomos y sociedades: impuestos, contabilidad, Renta y criptomonedas.",
   url: site.url,
   email: site.email,
   telephone: `+${site.phoneIntl}`,

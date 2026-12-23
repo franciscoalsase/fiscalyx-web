@@ -205,7 +205,7 @@ export const guias: Guia[] = [
   },
   {
     slug: "comparativa-gestorias-online",
-    titulo: "Gestorías online para autónomos: comparativa de precios",
+    titulo: "Gestorías y asesorías online para autónomos: comparativa",
     resumen: "Precios publicados, Renta, permanencia y programa de seis gestorías online, y seis preguntas antes de contratar.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",
@@ -233,7 +233,7 @@ export const guias: Guia[] = [
   },
   {
     slug: "cuanto-cuesta-una-gestoria",
-    titulo: "Cuánto cuesta una gestoría para autónomos y sociedades",
+    titulo: "Cuánto cuesta una gestoría o asesoría para autónomos y SL",
     resumen: "Cuotas reales de gestorías online y tradicionales, lo que suele ir aparte y una calculadora del coste de verdad al año.",
     tema: "Autónomos",
     fecha: "noviembre de 2026",

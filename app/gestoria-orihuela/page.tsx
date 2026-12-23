@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría en Orihuela y Orihuela Costa: gestoría online",
+  title: "Gestoría y asesoría online en Orihuela y Orihuela Costa",
   description:
     "Gestoría online para autónomos y sociedades de Orihuela y Orihuela Costa: régimen agrario del IVA, negocios de costa y residentes extranjeros.",
   alternates: { canonical: "/gestoria-orihuela/" },
@@ -14,7 +14,7 @@ export default function GestoriaOrihuela() {
   return (
     <PaginaLocal
       zona="Orihuela"
-      titulo="Gestoría en Orihuela, de la huerta a la costa"
+      titulo="Gestoría y asesoría en Orihuela, de la huerta a la costa"
       entradilla="Asesoría fiscal y contable para autónomos, agricultores y sociedades de Orihuela, sus pedanías y Orihuela Costa. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Orihuela Costa", "La Murada", "La Aparecida", "Desamparados", "Bigastro", "Jacarilla", "Redován", "Callosa de Segura"]}
       areaServida={["Orihuela", "Orihuela Costa", "Vega Baja del Segura"]}

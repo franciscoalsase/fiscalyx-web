@@ -10,7 +10,7 @@ const FUENTE = {
 export function tituloComunidad(slug: string) {
   const c = comunidades.find((x) => x.slug === slug)!;
   return {
-    title: `Gestoría online en ${c.corto}`,
+    title: `Gestoría y asesoría online en ${c.corto}`,
     description: (() => {
       const larga = `Gestoría para autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda ${c.corto}, con la escala del IRPF de 2026 aplicada. Economistas colegiados.`;
       return larga.length <= 160
@@ -39,7 +39,7 @@ export function PaginaComunidad({ slug }: { slug: string }) {
   return (
     <PaginaLocal
       zona={c.corto}
-      titulo={`Gestoría online en ${c.corto}`}
+      titulo={`Gestoría y asesoría online en ${c.corto}`}
       entradilla={`Impuestos y contabilidad de autónomos y sociedades de ${c.ciudades[0]}, ${c.ciudades[1]} y toda la comunidad. Online, con cuota fija y con las deducciones de tu comunidad en la Renta.`}
       municipios={c.ciudades}
       servicios={false}

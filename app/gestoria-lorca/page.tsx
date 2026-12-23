@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría online en Lorca: empresa familiar y relevo",
+  title: "Gestoría y asesoría online en Lorca: empresa familiar",
   description:
     "Gestoría online para autónomos y empresas familiares de Lorca: cómo pasar el negocio a tus hijos en la Región de Murcia, donaciones, herencias e IRPF.",
   alternates: { canonical: "/gestoria-lorca/" },
@@ -15,7 +15,7 @@ export default function GestoriaLorca() {
     <PaginaLocal
       zona="Lorca"
       titulo="Gestoría en Lorca para empresas familiares y autónomos"
-      entradilla="Llevamos los impuestos y la contabilidad de autónomos y sociedades de Lorca y el Guadalentín: explotaciones agrícolas y ganaderas, industria alimentaria, transporte, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
+      entradilla="Asesoría fiscal y contable para autónomos y sociedades de Lorca y el Guadalentín: explotaciones agrícolas y ganaderas, industria alimentaria, transporte, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Puerto Lumbreras", "Águilas", "Totana", "Aledo", "Alhama de Murcia"]}
       areaServida={["Lorca", "Alto y Bajo Guadalentín", "Región de Murcia"]}
       intro={

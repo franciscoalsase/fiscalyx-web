@@ -12,7 +12,7 @@ import { PrevisionSociedades } from "@/components/Documentos";
 import { prices, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Gestoría online para sociedades limitadas",
+  title: "Asesoría y gestoría online para sociedades limitadas",
   description: `Contabilidad, impuestos, Impuesto sobre Sociedades y cuentas anuales de tu SL, con economistas colegiados. Desde ${prices.sociedadMes} € al mes, sin permanencia.`,
   alternates: { canonical: "/sociedades/" },
 };
@@ -97,7 +97,7 @@ export default function Sociedades() {
             <div>
               <h1 style={{ maxWidth: "17ch" }}>La gestoría de tu sociedad, con un economista <span className="trazo">que la conoce</span></h1>
               <p className="entradilla">
-                Contabilidad, impuestos y cuentas anuales de tu SL, desde {prices.sociedadMes} € al mes y siempre con el
+                Asesoría online para sociedades: contabilidad, impuestos y cuentas anuales de tu SL, desde {prices.sociedadMes} € al mes y siempre con el
                 mismo asesor.
               </p>
               <div className="acciones">
