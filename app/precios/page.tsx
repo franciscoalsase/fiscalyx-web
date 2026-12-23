@@ -3,9 +3,8 @@ import Link from "next/link";
 import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, Seguimiento } from "@/components/Garantia";
-import { Ticket } from "@/components/Ticket";
-import { prices, whatsappLink } from "@/lib/site";
+import { Garantia } from "@/components/Garantia";
+import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `Tarifas de la gestoría: autónomos a ${prices.autonomoMes} € al mes`,
@@ -14,6 +13,10 @@ export const metadata: Metadata = {
 };
 
 const preguntas = [
+  {
+    p: "¿Los precios llevan IVA?",
+    r: "Las cuotas de autónomos, sociedades y nóminas, no: hay que sumarles el 21 % de IVA, que normalmente te puedes deducir. Los precios de criptomonedas ya lo llevan.",
+  },
   {
     p: "¿Trabajáis con clientes de cualquier comunidad?",
     r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
@@ -27,32 +30,12 @@ const preguntas = [
     r: "No. El alta como autónomo está incluida y puedes darte de baja cuando quieras. Te entregamos toda tu documentación.",
   },
   {
-    p: "¿Los precios llevan IVA?",
-    r: "No. A todos los precios de esta página hay que sumarles el 21 % de IVA, que como autónomo o sociedad normalmente puedes deducirte.",
-  },
-  {
     p: "¿Qué pasa si tengo muchas facturas?",
     r: "La cuota de autónomo incluye hasta 100 facturas al trimestre, sumando las que emites y las que recibes, que cubren la actividad de casi todos los profesionales y pequeños negocios. Si pasas de 100, te damos una cuota cerrada por escrito antes de empezar.",
   },
 ];
 
-const eur = (n: number) =>
-  `${n.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: "always" } as Intl.NumberFormatOptions)} €`;
-
-const detalle: [string, string, string][] = [
-  ["IVA y retenciones trimestrales", "303, 111 y 115", "303, 111 y 115"],
-  ["Pago a cuenta trimestral", "130, si te toca", "202, si te toca"],
-  ["Resúmenes anuales", "390, 190, 180 y 347", "390, 190, 180 y 347"],
-  ["Contabilidad", "Libros de ingresos y gastos", "Contabilidad completa y libros oficiales"],
-  ["Impuesto anual", "Tu declaración de la Renta", "Impuesto sobre Sociedades"],
-  ["Cuentas anuales", "No aplica", "Formulación, acta de la junta y depósito"],
-  ["Altas y cambios", "Alta, cambios y baja en Hacienda y Seguridad Social", "Cambios censales en Hacienda"],
-  ["Cuota de autónomos", "Revisión de tu base de cotización", "Revisión de la base del administrador"],
-  ["Antes de pagar", "Aviso con las cifras antes de cada trimestre", "Aviso trimestral y previsión del impuesto en noviembre"],
-  ["Tu asesor", "Economista colegiado asignado, WhatsApp y llamada trimestral", "Economista colegiado asignado, WhatsApp y llamada trimestral"],
-  ["Cartas de Hacienda", "Te explicamos qué piden; la respuesta, con presupuesto cerrado", "Te explicamos qué piden; la respuesta, con presupuesto cerrado"],
-  ["Nóminas", `${prices.nominaMes} € al mes por trabajador`, `${prices.nominaMes} € al mes por trabajador`],
-];
+const eur = (n: number) => `${n.toLocaleString("es-ES", { useGrouping: "always" } as Intl.NumberFormatOptions)} €`;
 
 const puntuales: [string, string, string][] = [
   ["Cambiarte desde otra gestoría", "/cambiar-de-gestoria/", "Sin coste si contratas una cuota"],
@@ -80,25 +63,29 @@ export default function Precios() {
             <div>
               <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, <span className="trazo">por escrito</span> y sin permanencia</h1>
               <p className="entradilla">
-                Cuota fija mensual, más IVA, para autónomos y sociedades. Criptomonedas, un precio por caso con el IVA ya incluido.
+                Cuotas más IVA. Criptomonedas, un precio por caso con el IVA ya incluido.
               </p>
             </div>
-            <ol className="precio-pasos">
+            <ul className="precio-rapido">
               <li>
-                <strong>Calculas tu cuota</strong>
+                <a href="#plan-autonomo">Autónomo</a>
                 <span>
-                  En <Link href="/empezar/">el presupuesto al momento</Link> ves lo que pagarías al mes y al año.
+                  <strong>{prices.autonomoMes}&nbsp;€</strong> al mes
                 </span>
               </li>
               <li>
-                <strong>Te lo confirmamos por escrito</strong>
-                <span>En 24 horas laborables, con lo que incluye y lo que no.</span>
+                <a href="#plan-sociedad">Sociedad</a>
+                <span>
+                  desde <strong>{prices.sociedadMes}&nbsp;€</strong> al mes
+                </span>
               </li>
               <li>
-                <strong>Empiezas cuando quieras</strong>
-                <span>Pagas mes a mes y te puedes ir cuando quieras, con tu documentación.</span>
+                <a href="#plan-cripto">Renta con cripto</a>
+                <span>
+                  desde <strong>{prices.cripto[0].tiers[0].price.replace(" ", "\u00a0")}</strong>
+                </span>
               </li>
-            </ol>
+            </ul>
           </div>
         </section>
 
@@ -114,7 +101,7 @@ export default function Precios() {
                 <p>Cuotas sin permanencia. IVA aparte, salvo en criptomonedas.</p>
               </div>
               <ul className="honorarios-lista">
-                <li>
+                <li id="plan-autonomo">
                   <div className="honorarios-linea">
                     <h3>Autónomo</h3>
                     <span className="honorarios-puntos" aria-hidden="true" />
@@ -123,7 +110,7 @@ export default function Precios() {
                     </p>
                   </div>
                   <p>
-                    <mark>La Renta va dentro.</mark> En algunas gestorías online se paga aparte; mira cuánto en nuestra <Link href="/guias/comparativa-gestorias-online/">comparativa</Link>.
+                    <mark>La Renta va dentro.</mark> En algunas gestorías online se paga aparte; mira cuánto en nuestra <Link href="/guias/comparativa-gestorias-online/">comparativa</Link>. Son {eur(prices.autonomoMes * 12)} al año sin IVA.
                   </p>
                   <ul className="honorarios-incluye">
                     <li>Modelos 303, 130, 111 y 115</li>
@@ -137,7 +124,7 @@ export default function Precios() {
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=autonomo">Calcular y empezar como autónomo</Link>
                 </li>
-                <li>
+                <li id="plan-sociedad">
                   <div className="honorarios-linea">
                     <h3>Sociedad limitada</h3>
                     <span className="honorarios-puntos" aria-hidden="true" />
@@ -147,7 +134,7 @@ export default function Precios() {
                     </p>
                   </div>
                   <p>
-                    <mark>Las cuentas anuales van dentro</mark>, y en noviembre te decimos cuánto saldrá el impuesto.
+                    <mark>Las cuentas anuales van dentro</mark>, y en noviembre te decimos cuánto saldrá el impuesto. Son desde {eur(prices.sociedadMes * 12)} al año sin IVA, más las tasas del Registro.
                   </p>
                   <ul className="honorarios-incluye">
                     <li>Contabilidad y libros oficiales</li>
@@ -159,7 +146,7 @@ export default function Precios() {
                   </ul>
                   <Link className="honorarios-enlace" href="/empezar/?plan=sociedad">Calcular y empezar con tu SL</Link>
                 </li>
-                <li>
+                <li id="plan-cripto">
                   <div className="honorarios-linea">
                     <h3>Criptomonedas</h3>
                     <span className="honorarios-puntos" aria-hidden="true" />
@@ -200,51 +187,7 @@ export default function Precios() {
                 Los requerimientos e inspecciones van aparte, con el precio por escrito antes de empezar.
               </p>
             </div>
-            <Seguimiento clase="garantia-destacada" />
             <Garantia clase="garantia-destacada" />
-            </div>
-          </div>
-        </section>
-
-        <section className="seccion" aria-labelledby="ticket-precios">
-          <div className="contenedor ticket-bloque">
-            <div>
-              <h2 id="ticket-precios">
-                Lo que entra en los {prices.autonomoMes} €, <span className="trazo">en un ticket</span>
-              </h2>
-              <p className="trimestre-intro">
-                Para que compares con otras gestorías: todos los modelos del año y tu Renta van dentro de la cuota del
-                autónomo. Lo único aparte son las nóminas, si tienes trabajadores, y los requerimientos e inspecciones.
-              </p>
-            </div>
-            <Ticket />
-          </div>
-        </section>
-
-        <section className="seccion seccion-banda" aria-labelledby="anual-precios">
-          <div className="contenedor">
-            <div className="cabeza-seccion">
-              <h2 id="anual-precios">Cuánto pagas en un año completo</h2>
-              <p>Sin extras en abril ni en julio. El IVA, como autónomo o sociedad, normalmente te lo deduces.</p>
-            </div>
-            <div className="anual">
-              <div>
-                <p className="ayuda-campo">Autónomo</p>
-                <p className="anual-cifra">
-                  <mark>{eur(prices.autonomoMes * 12)}</mark>
-                </p>
-                <p className="ayuda-campo">al año sin IVA; {eur(prices.autonomoMes * 12 * 1.21)} con IVA</p>
-              </div>
-              <div>
-                <p className="ayuda-campo">Sociedad limitada</p>
-                <p className="anual-cifra">
-                  <span className="anual-desde">desde </span>
-                  <mark>{eur(prices.sociedadMes * 12)}</mark>
-                </p>
-                <p className="ayuda-campo">
-                  al año sin IVA; {eur(prices.sociedadMes * 12 * 1.21)} con IVA, más las tasas del Registro
-                </p>
-              </div>
             </div>
           </div>
         </section>
@@ -253,7 +196,6 @@ export default function Precios() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="puntuales-precios">Trámites sueltos</h2>
-              <p>Si no necesitas una cuota mensual, o además de ella.</p>
             </div>
             <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla tabla-guia">
@@ -288,17 +230,9 @@ export default function Precios() {
             </div>
             <Preguntas lista={preguntas} />
             <p style={{ marginTop: "2rem" }}>
-              ¿Comparando presupuestos? Te explicamos <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría en un año completo</Link>, con lo que suele ir aparte, y tienes una{" "}
-              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link> con sus precios publicados.
+              ¿Comparando? Mira <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría en un año completo</Link> y la{" "}
+              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link>.
             </p>
-            <div className="acciones" style={{ marginTop: "2.5rem" }}>
-              <Link className="boton boton-principal" href="/empezar/">
-                Calcular mi presupuesto
-              </Link>
-              <a className="enlace-sencillo" href={whatsappLink("Hola, he visto los precios y quería un presupuesto.")} target="_blank" rel="nofollow noopener noreferrer">
-                Escríbenos por WhatsApp
-              </a>
-            </div>
           </div>
         </section>
       </main>

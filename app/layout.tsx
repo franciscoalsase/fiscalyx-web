@@ -108,7 +108,7 @@ addEventListener("DOMContentLoaded",function(){
   if(cp){var pg=function(){cp.classList.toggle("pegada",scrollY>12)};addEventListener("scroll",pg,{passive:true});pg()}
   document.addEventListener("keydown",function(e){var m=e.key==="Escape"&&document.querySelector(".menu-movil[open]");if(m){m.removeAttribute("open");m.querySelector("summary").focus()}});
   if(location.hash==="#contacto"){var ca=document.querySelector(".fx-caso");if(ca)ca.open=true}
-  var pa=document.querySelector(".portada .acciones, .fx-tuyo"),bm=document.querySelector(".barra-movil");
+  var pa=document.querySelector(".portada .acciones, .fx-entrada .fx-boton"),bm=document.querySelector(".barra-movil");
   if(pa&&bm&&("IntersectionObserver" in window)){new IntersectionObserver(function(es){bm.classList.toggle("oculta",es[0].isIntersecting)}).observe(pa)}
   if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("visible")});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}})},{threshold:0.35});

@@ -33,7 +33,8 @@ q('[data-ver=factura]').textContent = euro(F); q('[data-ver=gasta]').textContent
 }
 
 // Estaciones: por dónde pasa cada grupo de hilos. [y, centro, semiancho, torsión, índice: 0 mezclado, 1 su grupo, 2 impuestos juntos]
-var lento = false, cuenta = 0, suma = 0, par = 0, W = 0, movil = false, E = [], fines = [], tramos = [], mascara = null, letra = 0, sep = 1.5;
+// nitido: en el móvil se empieza con menos detalle, para no frenar la carga, y se afina al comprobar que el equipo va suelto
+var lento = false, nitido = false, vueltas = 0, cuenta = 0, suma = 0, par = 0, W = 0, movil = false, E = [], fines = [], tramos = [], mascara = null, letra = 0, sep = 1.5;
 var P0 = null;
 function mide(rapido) {
 if (!rapido || !P0) { P0 = {}; W = R.offsetWidth; movil = W < 780; }
@@ -93,8 +94,8 @@ fines[4] = enc.y - 3;
 
 var dpr = Math.min(typeof devicePixelRatio === 'number' ? devicePixelRatio : 1, lento ? (movil ? 1.5 : 1) : movil ? 2 : 1.75);
 if (!rapido || !tramos.length) tramos = qa('[data-tramo]').map(function (sec) {
-var b = pos(sec), cv = sec.querySelector('canvas');
-return { y: b.y, h: b.h, cv: cv, w: Math.round(b.w * dpr), a: Math.round(b.h * dpr), dpr: dpr, x: cv.getContext('2d'), tipo: sec.getAttribute('data-tramo') };
+var b = pos(sec), cv = sec.querySelector('canvas'), d = movil && !nitido ? Math.min(dpr, 1.5) : dpr;
+return { y: b.y, h: b.h, cv: cv, w: Math.round(b.w * d), a: Math.round(b.h * d), dpr: d, x: cv.getContext('2d'), tipo: sec.getAttribute('data-tramo') };
 });
 // La cifra se dibuja engordando los hilos justo donde la atraviesan: de borde a borde de la letra, en un solo trazo
 var clave = [W, alto, letra].join();
@@ -230,7 +231,7 @@ if (raton.sx < -5000) { raton.sx = raton.x; raton.sy = raton.y; }
 raton.sx += (raton.x - raton.sx) * Math.min(1, dt * 9); raton.sy += (raton.y - raton.sy) * Math.min(1, dt * 9); raton.f += (raton.on ? 1 - raton.f : -raton.f) * Math.min(1, dt * 5);
 if (frente < 1e8) { frente += dt * (620 + frente * 1.7); if (frente > 9000) frente = 1e9; }
 // En equipos lentos baja el detalle y dibuja uno de cada dos cuadros
-if (!lento && tAnt) { suma += dt; if (++cuenta === 90) { if (suma / 90 > 0.03) { lento = true; mide(); } cuenta = 0; suma = 0; } }
+if (!lento && tAnt) { suma += dt; if (++cuenta === 90) { if (suma / 90 > 0.03) { lento = true; mide(); } else if (movil && !nitido && ++vueltas === 4) { nitido = true; mide(); sucio = true; } cuenta = 0; suma = 0; } }
 if (lento || movil) { par = (par + 1) % (movil ? 3 : 2); if (par && !(sucio && par === 1)) return; }
 if (!calma && !parado) tt += dt;
 if (parado && !sucio && raton.f < 0.01 && scrollY === scrAnt) return;

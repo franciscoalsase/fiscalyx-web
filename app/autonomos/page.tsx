@@ -3,9 +3,8 @@ import Link from "next/link";
 import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, Seguimiento } from "@/components/Garantia";
+import { Garantia } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
-import { FormularioContacto } from "@/components/FormularioContacto";
 import { ProximoPlazo } from "@/components/ProximoPlazo";
 import { Check } from "@/components/Iconos";
 import { prices, site, whatsappLink } from "@/lib/site";
@@ -17,57 +16,33 @@ export const metadata: Metadata = {
 };
 
 const modelos = [
-  { t: "IVA trimestral (modelo 303)", d: "Te enseñamos la cifra antes y lo presentamos en plazo." },
-  { t: "Pago fraccionado del IRPF (modelo 130)", d: "Solo si te toca: con retenciones en el 70 % de tus ingresos, no." },
-  { t: "Retenciones (modelos 111 y 115)", d: "Si tienes trabajadores, pagas a profesionales o alquilas un local." },
-  { t: "Resúmenes anuales (390, 190, 180 y 347)", d: "En enero y febrero, con el año ya cuadrado." },
-  { t: "Tu declaración de la Renta", d: "La del titular, incluida. Con el año revisado, no con el borrador." },
-  { t: "Alta, cambios y baja", d: "En Hacienda y en la Seguridad Social." },
+  { t: "IVA de cada trimestre (303)", d: "Te enseñamos la cifra antes de presentarlo." },
+  { t: "Pago a cuenta del IRPF (130)", d: "Si el 70 % de tus ingresos lleva retención, no te toca." },
+  { t: "Retenciones (111 y 115)", d: "Si tienes trabajadores, pagas a profesionales o alquilas un local." },
+  { t: "Resúmenes del año (390, 190, 180 y 347)", d: "En enero y febrero, con el año ya cuadrado." },
+  { t: "Tu declaración de la Renta", d: "Con el año revisado, no con el borrador." },
 ];
 
 const trato = [
-  { t: "Revisamos tu cuota de autónomo", d: "Para que no te llegue una regularización de golpe." },
   { t: "Una llamada antes de cada trimestre", d: "Quince minutos para saber cuánto vas a pagar." },
-  { t: "WhatsApp con tu asesor", d: "La misma persona, en 24 horas laborables." },
-  { t: "Tu programa de facturas, puesto", d: "Lo elegimos contigo, ponemos tu logo y hacemos juntos la primera." },
+  { t: "WhatsApp con tu asesor", d: "La misma persona, en 24 horas laborables. Y una reunión al mes, si la pides." },
+  { t: "Tu programa de facturas, puesto", d: "Lo elegimos contigo y hacemos juntos la primera." },
+  { t: "Altas y cuota de autónomo", d: "Las gestionamos y revisamos tu cuota para evitar regularizaciones." },
   { t: "Cartas de Hacienda explicadas", d: "Nos la reenvías y te decimos qué hacer." },
-];
-
-const perfiles = [
-  {
-    t: "Si acabas de empezar",
-    d: "Te damos de alta, pedimos la tarifa plana si te corresponde y te explicamos qué facturar y qué guardar desde el primer día. Si cobras el paro, te ayudamos a capitalizarlo antes del alta.",
-  },
-  {
-    t: "Si trabajas para empresas",
-    d: "Diseño, consultoría, programación, formación. Facturas con retención, el 130 a veces no te toca y los gastos deducibles marcan la diferencia.",
-  },
-  {
-    t: "Si tienes un negocio con local",
-    d: "Comercio, hostelería o taller: alquiler con retención, trabajadores, IVA de compras y ventas, y en su caso recargo de equivalencia.",
-  },
-  {
-    t: "Si además inviertes en cripto",
-    d: "Tu Renta con criptomonedas la hace el mismo asesor que lleva tu actividad, con su propio presupuesto.",
-  },
 ];
 
 const preguntas = [
   {
-    p: `¿Qué incluye exactamente la cuota de ${prices.autonomoMes} €?`,
-    r: "Los modelos trimestrales (303, 130, 111 y 115 si te tocan), los resúmenes anuales (390, 190, 180 y 347), tu declaración de la Renta, el alta o los cambios en Hacienda y la Seguridad Social, y la atención de tu asesor por WhatsApp y teléfono. Aparte van las nóminas de tus trabajadores y la respuesta a requerimientos, siempre con precio cerrado antes.",
+    p: "¿Hay un límite de facturas?",
+    r: "La cuota incluye hasta 100 facturas al trimestre, sumando las que emites y las que recibes. Si pasas de 100, te damos una cuota cerrada por escrito antes de empezar.",
   },
   {
     p: "¿Tengo que estar en Alicante o en Murcia?",
-    r: "No. Todo se hace en remoto, por WhatsApp, teléfono, correo y videollamada, y atendemos a toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos (en Canarias sí hacemos la Renta con criptomonedas). Para presentar en tu nombre basta con que nos autorices ante Hacienda y la Seguridad Social, y te guiamos para hacerlo.",
+    r: "No. Todo se hace en remoto, por WhatsApp, teléfono, correo y videollamada. Atendemos a toda España salvo el País Vasco, Navarra, Canarias, Ceuta y Melilla, que tienen otros impuestos (en Canarias sí hacemos la Renta con criptomonedas).",
   },
   {
     p: "Me he retrasado con un trimestre. ¿Qué hago?",
     r: "Presentarlo cuanto antes, sin esperar a que Hacienda te escriba. Si lo presentas por tu cuenta antes de un requerimiento, no hay sanción: hay un recargo del 1 % más otro 1 % por cada mes completo de retraso. A partir de doce meses, el recargo es del 15 % más intereses. Lo revisamos contigo y lo presentamos.",
-  },
-  {
-    p: "¿Me ayudáis a elegir la base de cotización?",
-    r: "Sí. Desde 2023 la cuota depende de tus rendimientos netos, y puedes cambiar de base hasta seis veces al año. Cada trimestre comparamos tu base con lo que vas ganando, para que la regularización de la Seguridad Social no te pille por sorpresa.",
   },
   {
     p: "¿Qué programa de facturación tengo que usar?",
@@ -88,14 +63,6 @@ const preguntas = [
   {
     p: "Trabajo por cuenta ajena y quiero darme de alta como autónomo. ¿Puedo?",
     r: "Sí. Cotizas en los dos regímenes a la vez, presentas los modelos de tu actividad y en la Renta se suman la nómina y lo que ganas como autónomo. Al empezar puedes aplicar la retención reducida del 7 % en tus facturas a empresas. Te explicamos qué te conviene antes del alta.",
-  },
-  {
-    p: "¿Hay un límite de facturas?",
-    r: "La cuota incluye hasta 100 facturas al trimestre, sumando las que emites y las que recibes. Si pasas de 100, te damos una cuota cerrada por escrito antes de empezar.",
-  },
-  {
-    p: "¿Hay permanencia?",
-    r: "No. Pagas mes a mes y puedes irte cuando quieras. Te entregamos toda tu documentación.",
   },
 ];
 
@@ -178,9 +145,11 @@ export default function Autonomos() {
                   Escríbenos por WhatsApp
                 </a>
               </div>
-              <p className="portada-condiciones">La Renta va dentro de la cuota, no hay permanencia y, si la pides, tenemos una reunión al mes contigo.</p>
+              <p className="portada-condiciones">La Renta va dentro de la cuota y no hay permanencia.</p>
             </div>
-            <ProximoPlazo />
+            <div className="plazo-breve">
+              <ProximoPlazo />
+            </div>
           </div>
         </section>
 
@@ -188,11 +157,10 @@ export default function Autonomos() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="incluye-aut">Todo lo que presenta un autónomo, dentro de la cuota</h2>
-              <p>Sin un precio por cada modelo ni una factura aparte en abril por la Renta.</p>
             </div>
             <div className="dos-columnas">
               <div>
-                <h3>Modelos que presentamos</h3>
+                <h3>Lo que presentamos</h3>
                 <Lista items={modelos} />
                 <p className="ayuda-campo" style={{ marginTop: "1rem" }}>
                   Cada modelo, explicado: <Link href="/guias/modelo-303-iva-trimestral/">el 303</Link>,{" "}
@@ -201,7 +169,7 @@ export default function Autonomos() {
                 </p>
               </div>
               <div>
-                <h3>Además de los modelos</h3>
+                <h3>Cómo te atendemos</h3>
                 <Lista items={trato} />
               </div>
             </div>
@@ -212,10 +180,6 @@ export default function Autonomos() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="comparar-aut">Incluido aquí, cobrado aparte en otras gestorías</h2>
-              <p>
-                Las cuotas bajas suelen dejar fuera la Renta, las llamadas o la atención de una persona concreta. Aquí
-                está lo que entra en la nuestra.
-              </p>
             </div>
             <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla comparar">
@@ -224,7 +188,7 @@ export default function Autonomos() {
                     <th scope="col">
                       <span className="visualmente-oculto">Concepto</span>
                     </th>
-                    <th scope="col">Lo publicado por otras gestorías online (revisado el 2/12/2026)</th>
+                    <th scope="col">Otras gestorías online</th>
                     <th scope="col" className="comparar-nos">Fiscalyx</th>
                   </tr>
                 </thead>
@@ -236,31 +200,30 @@ export default function Autonomos() {
                   </tr>
                   <tr>
                     <th scope="row">Declaración de la Renta</th>
-                    <td>Incluida en unos planes y aparte en otros</td>
+                    <td>Según el plan</td>
                     <td className="comparar-nos">En la cuota</td>
                   </tr>
                   <tr>
                     <th scope="row">Llamadas con tu asesor</th>
-                    <td>Solo en los planes altos, o por chat</td>
-                    <td className="comparar-nos">Una antes de cada trimestre y cuando la necesites</td>
+                    <td>En planes altos, o por chat</td>
+                    <td className="comparar-nos">Antes de cada trimestre</td>
                   </tr>
                   <tr>
                     <th scope="row">Quién te atiende</th>
                     <td>Depende del plan</td>
-                    <td className="comparar-nos">Un economista colegiado asignado</td>
+                    <td className="comparar-nos">Siempre la misma persona</td>
                   </tr>
                   <tr>
                     <th scope="row">Precio</th>
-                    <td>De 25 a 80 € al mes, según lo que incluya</td>
-                    <td className="comparar-nos">{prices.autonomoMes} € al mes, con todo lo anterior</td>
+                    <td>De 25 a 80 € al mes</td>
+                    <td className="comparar-nos">{prices.autonomoMes} € al mes</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="nota-fuente">
-              Comparación con las tarifas y condiciones publicadas por gestorías online para autónomos, revisadas el 2 de diciembre de
-              2026; el detalle de cada una está en la{" "}
-              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link>. Los rangos de precio del mercado, y cómo calcular lo que pagarás en un año, están en{" "}
+              Según las tarifas publicadas por otras gestorías el 2 de diciembre de 2026. Mira la{" "}
+              <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link> y{" "}
               <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría para autónomos</Link>.
             </p>
           </div>
@@ -276,28 +239,25 @@ export default function Autonomos() {
                 <span className="cronologia-cuando">Hoy</span>
                 <div>
                   <strong>Nos cuentas tu caso</strong>
-                  <p>En el formulario de alta o por WhatsApp. Son dos minutos.</p>
                 </div>
               </li>
               <li>
                 <span className="cronologia-cuando">En 24 horas laborables</span>
                 <div>
-                  <strong>Te llamamos</strong>
-                  <p>Para conocer tu actividad y confirmarte la cuota por escrito.</p>
+                  <strong>Te llamamos y te confirmamos la cuota por escrito</strong>
                 </div>
               </li>
               <li>
                 <span className="cronologia-cuando">Cuando aceptas</span>
                 <div>
                   <strong>Nos autorizas ante Hacienda y la Seguridad Social</strong>
-                  <p>Te guiamos paso a paso. Si vienes de otra gestoría, le pedimos nosotros tu documentación.</p>
+                  <p>Te guiamos. Si tienes gestoría, le pedimos nosotros tus papeles.</p>
                 </div>
               </li>
               <li>
                 <span className="cronologia-cuando">Desde el siguiente plazo</span>
                 <div>
-                  <strong>Llevamos tus impuestos</strong>
-                  <p>Con el aviso de importes antes de cada trimestre y tu Renta en primavera.</p>
+                  <strong>Llevamos tus impuestos y te avisamos antes de pagar</strong>
                 </div>
               </li>
             </ol>
@@ -306,12 +266,11 @@ export default function Autonomos() {
               ¿Cobras el paro? <Link href="/capitalizar-paro/">Puedes capitalizarlo para empezar</Link>.
             </p>
             <p className="carta-nota">
-              Antes de escribirnos puedes calcular{" "}
-              <Link href="/calculadora-autonomos/">cuánto pagarás este trimestre</Link>,{" "}
-              <Link href="/calculadora-cuota-autonomos/">tu cuota de autónomos</Link> o{" "}
-              <Link href="/calculadora-autonomo-o-sociedad/">si te compensa una sociedad</Link>, y añadir{" "}
-              <Link href="/guias/calendario-fiscal-autonomos-2027/">los plazos de 2027 a tu calendario</Link>. Y antes de
-              fin de año, repasa <Link href="/guias/cierre-del-ano-autonomos/">qué conviene hacer antes del 31 de diciembre</Link>.
+              Haz tus números: <Link href="/calculadora-autonomos/">cuánto pagarás este trimestre</Link>,{" "}
+              <Link href="/calculadora-cuota-autonomos/">tu cuota de autónomos</Link>,{" "}
+              <Link href="/calculadora-autonomo-o-sociedad/">si te compensa una sociedad</Link>,{" "}
+              <Link href="/guias/calendario-fiscal-autonomos-2027/">los plazos de 2027</Link> y{" "}
+              <Link href="/guias/cierre-del-ano-autonomos/">qué hacer antes del 31 de diciembre</Link>.
             </p>
           </div>
         </section>
@@ -324,7 +283,6 @@ export default function Autonomos() {
                 {prices.autonomoMes} €<small>al mes + IVA</small>
               </p>
               <p className="precio-nota">Sin permanencia. Si te vas, te entregamos toda tu documentación.</p>
-              <Seguimiento clase="garantia-destacada" />
               <Garantia clase="garantia-destacada" />
               <p style={{ marginTop: "1.5rem" }}>
                 <Link className="boton boton-claro" href="/empezar/?plan=autonomo">
@@ -334,20 +292,8 @@ export default function Autonomos() {
             </div>
             <div className="tarjeta-blanca">
               <table className="tabla">
-                <caption>Qué entra y qué va aparte</caption>
+                <caption>Lo único que va aparte</caption>
                 <tbody>
-                  <tr>
-                    <th scope="row">Trimestrales y resúmenes anuales</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Declaración de la Renta del titular</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Alta, cambios y baja en Hacienda y Seguridad Social</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
                   <tr>
                     <th scope="row">Nóminas y seguros sociales, por trabajador</th>
                     <td className="importe">{prices.nominaMes} € al mes</td>
@@ -372,27 +318,14 @@ export default function Autonomos() {
               <h2 id="preguntas-aut">Dudas de autónomos antes de empezar</h2>
             </div>
             <Preguntas lista={preguntas} />
-            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "programas-facturacion-gratis-autonomos", "renta-autonomos", "requerimiento-hacienda", "gastos-deducibles-autonomos", "cuota-autonomos-2027", "factura-electronica-verifactu"]} />
+            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "gastos-deducibles-autonomos", "renta-autonomos", "cuota-autonomos-2027", "programas-facturacion-gratis-autonomos", "factura-electronica-verifactu", "requerimiento-hacienda"]} />
             <p style={{ marginTop: "2rem" }}>
               ¿Tienes una sociedad? <Link href="/sociedades/">Mira el plan de sociedades</Link>.
             </p>
           </div>
         </section>
-
-        <section className="seccion" id="contacto" aria-labelledby="contacto-aut">
-          <div className="contenedor contacto">
-            <div>
-              <h2 id="contacto-aut">¿Prefieres preguntar primero?</h2>
-              <p style={{ marginTop: "1rem", color: "var(--grafito)" }}>
-                Cuéntanos a qué te dedicas y qué te preocupa. Te contestamos en 24 horas laborables, y la primera
-                conversación es gratuita.
-              </p>
-            </div>
-            <FormularioContacto temaInicial="autonomo" />
-          </div>
-        </section>
       </main>
-      <Pie contacto="/empezar/?plan=autonomo" />
+      <Pie contacto="/empezar/?plan=autonomo" cierre />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </>
   );

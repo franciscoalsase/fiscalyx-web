@@ -40,6 +40,8 @@ export function PaginaLocal({
   foto,
   fotoPie,
   servicios = true,
+  ficha,
+  formulario = true,
 }: {
   zona: string;
   titulo: string;
@@ -55,6 +57,8 @@ export function PaginaLocal({
   preguntas: Pregunta[];
   areaServida: string[];
   servicios?: boolean;
+  ficha?: [string, string][]; // cifras de la cabecera; si no hay, la lista de lo que se revisa
+  formulario?: boolean;
   foto?: NombreFoto;
   fotoPie?: string;
 }) {
@@ -101,12 +105,16 @@ export function PaginaLocal({
               <p className="portada-condiciones">Autónomos desde {prices.autonomoMes} € al mes y sociedades desde {prices.sociedadMes} €. También hacemos la Renta con criptomonedas.</p>
             </div>
             <aside className="documento ficha-local" aria-label={`Lo que revisamos en ${zona}`}>
-              <p className="ficha-local-titulo">Lo que revisamos en {zona}</p>
+              {ficha ? null : <p className="ficha-local-titulo">Lo que revisamos en {zona}</p>}
               <p className="ficha-local-tema">{fiscalTitulo}</p>
               <ul>
-                {fiscalFilas.slice(0, 5).map(([c]) => (
-                  <li key={c}>{c}</li>
-                ))}
+                {ficha
+                  ? ficha.map(([c, v]) => (
+                      <li key={c} className="ficha-local-cifra">
+                        <span>{c}</span> <strong>{v}</strong>
+                      </li>
+                    ))
+                  : fiscalFilas.slice(0, 5).map(([c]) => <li key={c}>{c}</li>)}
               </ul>
               <a className="ficha-local-enlace" href="#local-fiscal">
                 Ver el detalle
@@ -224,6 +232,7 @@ export function PaginaLocal({
           </div>
         </section>
 
+        {formulario ? (
         <section className="seccion seccion-banda" id="contacto" aria-labelledby="local-contacto">
           <div className="contenedor contacto">
             <div>
@@ -235,8 +244,9 @@ export function PaginaLocal({
             <FormularioContacto />
           </div>
         </section>
+        ) : null}
       </main>
-      <Pie />
+      <Pie cierre={!formulario} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </>
   );

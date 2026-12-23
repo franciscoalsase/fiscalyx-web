@@ -61,7 +61,16 @@ export default function Inicio() {
         <main id="contenido">
           <section className="fx-hero" data-tramo="hero" aria-label="Lo que te queda cada trimestre">
             <canvas aria-hidden="true" />
+            <p className="fx-aval">Economistas colegiados y colaboradores sociales de la Agencia Tributaria</p>
             <h1>Tu gestoría online: sabrás lo que pagas antes de pagarlo</h1>
+            <div className="fx-entrada">
+              <p>
+                <strong>{prices.autonomoMes}&nbsp;€ al mes + IVA</strong> con tu Renta dentro y sin permanencia
+              </p>
+              <Link className="fx-boton" href="/empezar/">
+                Quiero empezar
+              </Link>
+            </div>
 
             <div className="fx-mandos" data-mandos="">
               <div className="fx-mando">
@@ -186,6 +195,9 @@ export default function Inicio() {
                 <li>Colaboradores sociales de la Agencia Tributaria</li>
                 <li>Autorizados en el Sistema RED de la Seguridad Social</li>
               </ul>
+              <p className="fx-texto">
+                <Link href="/quienes-somos/">Quiénes somos y cómo comprobarlo</Link>
+              </p>
 
               <h2 className="fx-segundo">Antes de empezar</h2>
               <Preguntas lista={preguntas} />

@@ -34,18 +34,22 @@
 .fx-hero > :not(canvas) { position: relative; z-index: 2; }
 
 .fx .fx-hero h1 {
-  margin-top: clamp(6px, 2.2vh, 32px);
+  margin-top: clamp(4px, 0.9vh, 12px);
   max-width: 9.6em;
-  font-size: clamp(45px, min(7cqw, 19.5vh - 54px), 118px);
+  font-size: clamp(42px, min(6.7cqw, 19.5vh - 76px), 112px);
   text-wrap: balance;
 }
+
+.fx-aval { margin-top: clamp(2px, 1.4vh, 22px); font-weight: 600; font-size: 17px; line-height: 1.3; }
+.fx-entrada { margin-top: clamp(8px, 1.8vh, 20px); font-size: clamp(18px, 1.5cqw, 22px); line-height: 1.35; }
+.fx-entrada .fx-boton { display: none; }
 
 .fx-mandos {
   display: flex;
   flex-wrap: wrap;
   gap: 0 clamp(22px, 3cqw, 44px);
   max-width: min(660px, 56cqw);
-  margin-top: clamp(14px, 2.9vh, 38px);
+  margin-top: clamp(10px, 2.2vh, 30px);
 }
 
 .fx-mando { flex: 1 1 min(280px, 26cqw); }
@@ -187,8 +191,11 @@
 
 @container (max-width: 779px) {
   .fx-hero { height: auto; min-height: 0; padding-bottom: 28px; }
-  .fx .fx-hero h1 { margin-top: 10px; font-size: clamp(36px, max(min(9.6cqw, 46px), 7.2cqw), 56px); }
-  .fx-mandos { max-width: none; row-gap: 8px; }
+  .fx .fx-hero h1 { margin-top: 10px; font-size: clamp(34px, max(min(9.2cqw, 46px), 7.2cqw), 56px); }
+  .fx-aval { max-width: 20rem; margin-top: 8px; font-size: 16px; }
+  .fx-entrada { margin-top: 14px; font-size: 18px; text-wrap: balance; }
+  .fx-entrada .fx-boton { display: flex; justify-content: center; margin-top: 12px; }
+  .fx-mandos { max-width: none; row-gap: 8px; margin-top: 22px; }
   .fx-retencion label { min-height: 46px; }
   .fx-reparto { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 128px; padding-left: 116px; }
   .fx-reparto > div { display: flex; align-items: baseline; justify-content: space-between; height: 50px; }

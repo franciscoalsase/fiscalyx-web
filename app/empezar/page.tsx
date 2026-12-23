@@ -184,7 +184,7 @@ export default function Empezar() {
               </fieldset>
 
               <fieldset>
-                <legend>3. Tus datos</legend>
+                <legend id="tus-datos">3. Tus datos</legend>
                 <div className="fila-campos">
                   <div className="campo">
                     <label htmlFor="alta-nombre">Nombre</label>
@@ -274,7 +274,7 @@ export default function Empezar() {
           </div>
         </section>
       </main>
-      <Pie contacto="#alta" />
+      <Pie contacto="#tus-datos" />
       <script id="alta-script" dangerouslySetInnerHTML={{ __html: script }} />
     </>
   );

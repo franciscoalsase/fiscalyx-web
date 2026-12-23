@@ -3,9 +3,8 @@ import Link from "next/link";
 import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
-import { Garantia, Seguimiento } from "@/components/Garantia";
+import { Garantia } from "@/components/Garantia";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
-import { FormularioContacto } from "@/components/FormularioContacto";
 import { LineaAnio, type MesAnio } from "@/components/LineaAnio";
 import { Check } from "@/components/Iconos";
 import { CierreEjercicio } from "@/components/CierreEjercicio";
@@ -45,12 +44,12 @@ const incluye = [
 
 const preguntas = [
   {
-    p: "¿Trabajáis con clientes de cualquier comunidad?",
-    r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
-  },
-  {
     p: "¿El Impuesto sobre Sociedades y las cuentas anuales van incluidos?",
     r: "Sí, dentro de la cuota mensual. Solo pagas aparte las tasas del Registro Mercantil por el depósito de cuentas y la legalización de libros.",
+  },
+  {
+    p: "¿Trabajáis con clientes de cualquier comunidad?",
+    r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
   },
   {
     p: "¿Por qué el precio es «desde»?",
@@ -128,10 +127,7 @@ export default function Sociedades() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="anio-sl">El año de una sociedad, organizado por nosotros</h2>
-              <p>
-                Impuestos trimestrales, pagos fraccionados, cuentas anuales y el Impuesto sobre Sociedades. Para una
-                sociedad cuyo ejercicio coincide con el año natural.
-              </p>
+              <p>Si tu ejercicio coincide con el año natural.</p>
             </div>
             <LineaAnio meses={anio} leyenda={["Impuestos trimestrales y pagos fraccionados", "Cierre del ejercicio"]} />
           </div>
@@ -141,7 +137,6 @@ export default function Sociedades() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="incluye-sl">Qué incluye la cuota</h2>
-              <p>Todo lo que necesita tu sociedad durante el año, con el mismo asesor.</p>
             </div>
             <ul className="lista-incluye lista-incluye-doble">
               {incluye.map((i) => (
@@ -182,7 +177,6 @@ export default function Sociedades() {
               <p className="precio-nota">
                 Revisamos el volumen de tu sociedad y te damos una cuota fija por escrito. Sin permanencia.
               </p>
-              <Seguimiento clase="garantia-destacada" />
               <Garantia clase="garantia-destacada" />
               <p style={{ marginTop: "1.5rem" }}>
                 <Link className="boton boton-claro" href="/empezar/?plan=sociedad">
@@ -192,20 +186,8 @@ export default function Sociedades() {
             </div>
             <div className="tarjeta-blanca">
               <table className="tabla">
-                <caption>Qué entra y qué va aparte</caption>
+                <caption>Lo único que va aparte</caption>
                 <tbody>
-                  <tr>
-                    <th scope="row">Contabilidad, trimestrales y resúmenes anuales</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Impuesto sobre Sociedades</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Cuentas anuales, acta y depósito</th>
-                    <td className="importe incluido">Incluido</td>
-                  </tr>
                   <tr>
                     <th scope="row">Nóminas y seguros sociales, por trabajador</th>
                     <td className="importe">{prices.nominaMes} € al mes</td>
@@ -237,21 +219,8 @@ export default function Sociedades() {
             </p>
           </div>
         </section>
-
-        <section className="seccion seccion-banda" id="contacto" aria-labelledby="contacto-sl">
-          <div className="contenedor contacto">
-            <div>
-              <h2 id="contacto-sl">Cuéntanos cómo es tu sociedad</h2>
-              <p style={{ marginTop: "1rem", color: "var(--grafito)" }}>
-                A qué se dedica, cuántas facturas emite y recibe al mes y si tiene trabajadores. Te contestamos con una
-                cuota cerrada en 24 horas laborables.
-              </p>
-            </div>
-            <FormularioContacto temaInicial="sociedad" />
-          </div>
-        </section>
       </main>
-      <Pie contacto="/empezar/?plan=sociedad" />
+      <Pie contacto="/empezar/?plan=sociedad" cierre />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </>
   );

@@ -3,7 +3,7 @@ import { site, whatsappLink } from "@/lib/site";
 import { Logo } from "@/components/Logo";
 
 export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: string; cierre?: boolean }) {
-  const alta = contacto.startsWith("/empezar") || contacto === "#alta";
+  const texto = contacto === "#tus-datos" ? "Dejar mis datos" : contacto.startsWith("/empezar") ? "Mira tu precio" : "Pedir presupuesto";
   return (
     <>
     {cierre && (
@@ -18,7 +18,7 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
           </div>
           <div className="cierre-acciones">
             <a className="boton boton-principal" href={contacto}>
-              {alta ? "Mira tu precio" : "Pedir presupuesto"}
+              {texto}
             </a>
             <a className="enlace-sencillo" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
               Escríbenos por WhatsApp
@@ -32,7 +32,7 @@ export function Pie({ contacto = "/empezar/", cierre = false }: { contacto?: str
     )}
     <nav className="barra-movil" aria-label="Contacto rápido">
       <a className="boton boton-principal" href={contacto}>
-        {alta ? "Mira tu precio" : "Pedir presupuesto"}
+        {texto}
       </a>
       <a className="boton boton-secundario" href={whatsappLink()} target="_blank" rel="nofollow noopener noreferrer">
         WhatsApp
