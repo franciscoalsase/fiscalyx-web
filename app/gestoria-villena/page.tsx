@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Villena para autónomos",
+  title: "Asesoría y gestoría online en Villena para autónomos",
   description:
     "Gestoría online para autónomos, talleres y empresas de Villena y el Alto Vinalopó: impuestos, contabilidad y qué pagar al comprar o ampliar una nave.",
   alternates: { canonical: "/gestoria-villena/" },
@@ -14,7 +14,7 @@ export default function GestoriaVillena() {
   return (
     <PaginaLocal
       zona="Villena"
-      titulo="Gestoría en Villena para autónomos, talleres y empresas"
+      titulo="Asesoría y gestoría en Villena para autónomos, talleres y empresas"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Villena y el Alto Vinalopó: calzado, mueble, construcción, agricultura y comercio. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Biar", "Sax", "Cañada", "Beneixama", "Camp de Mirra", "Salinas"]}
       areaServida={["Villena", "Alto Vinalopó", "Provincia de Alicante"]}

@@ -7,7 +7,7 @@ import { Garantia } from "@/components/Garantia";
 import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Tarifas de gestoría y asesoría: autónomos a ${prices.autonomoMes} € al mes`,
+  title: `Tarifas de asesoría y gestoría: autónomos a ${prices.autonomoMes} € al mes`,
   description: `Autónomos, ${prices.autonomoMes} € al mes con la Renta. Sociedades, desde ${prices.sociedadMes} €. Criptomonedas, precio por caso. Todo lo que incluye cada cuota, por escrito.`,
   alternates: { canonical: "/precios/" },
 };
@@ -22,8 +22,8 @@ const preguntas = [
     r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
   },
   {
-    p: "¿Por qué no sois la gestoría más barata?",
-    r: "Porque cada cliente tiene un asesor asignado, economista colegiado, que le llama antes de cada trimestre. Hay gestorías online más baratas que atienden sobre todo por chat; nosotros preferimos conocer tu caso y hablar contigo.",
+    p: "¿Por qué no sois la asesoría más barata?",
+    r: "Porque cada cliente tiene un asesor asignado, economista colegiado, que le llama antes de cada trimestre. Hay asesorías online más baratas que atienden sobre todo por chat; nosotros preferimos conocer tu caso y hablar contigo.",
   },
   {
     p: "¿Hay costes de alta o de salida?",
@@ -61,7 +61,7 @@ export default function Precios() {
         <section className="portada portada-corta">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "20ch" }}>Precios de la gestoría, <span className="trazo">por escrito</span> y sin permanencia</h1>
+              <h1 style={{ maxWidth: "20ch" }}>Precios de asesoría y gestoría, <span className="trazo">por escrito</span> y sin permanencia</h1>
               <p className="entradilla">
                 Cuotas más IVA. Criptomonedas, un precio por caso con el IVA ya incluido.
               </p>

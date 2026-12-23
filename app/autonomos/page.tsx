@@ -180,7 +180,7 @@ export default function Autonomos() {
         <section className="seccion" aria-labelledby="comparar-aut">
           <div className="contenedor">
             <div className="cabeza-seccion">
-              <h2 id="comparar-aut">Incluido aquí, cobrado aparte en otras gestorías</h2>
+              <h2 id="comparar-aut">Incluido aquí, cobrado aparte en otras asesorías</h2>
             </div>
             <div className="tabla-scroll" tabIndex={0}>
               <table className="tabla comparar">
@@ -189,7 +189,7 @@ export default function Autonomos() {
                     <th scope="col">
                       <span className="visualmente-oculto">Concepto</span>
                     </th>
-                    <th scope="col">Otras gestorías online</th>
+                    <th scope="col">Otras asesorías online</th>
                     <th scope="col" className="comparar-nos">Fiscalyx</th>
                   </tr>
                 </thead>
@@ -223,7 +223,7 @@ export default function Autonomos() {
               </table>
             </div>
             <p className="nota-fuente">
-              Según las tarifas publicadas por otras gestorías el 2 de diciembre de 2026. Mira la{" "}
+              Según las tarifas publicadas por otras asesorías el 2 de diciembre de 2026. Mira la{" "}
               <Link href="/guias/comparativa-gestorias-online/">comparativa de gestorías online</Link> y{" "}
               <Link href="/guias/cuanto-cuesta-una-gestoria/">cuánto cuesta una gestoría para autónomos</Link>.
             </p>
@@ -252,7 +252,7 @@ export default function Autonomos() {
                 <span className="cronologia-cuando">Cuando aceptas</span>
                 <div>
                   <strong>Nos autorizas ante Hacienda y la Seguridad Social</strong>
-                  <p>Te guiamos. Si tienes gestoría, le pedimos nosotros tus papeles.</p>
+                  <p>Te guiamos. Si tienes asesoría, le pedimos nosotros tus papeles.</p>
                 </div>
               </li>
               <li>
@@ -263,7 +263,7 @@ export default function Autonomos() {
               </li>
             </ol>
             <p style={{ marginTop: "2rem" }}>
-              ¿Ya tienes gestoría? Te explicamos <Link href="/cambiar-de-gestoria/">cómo cambiarte sin dejar nada a medias</Link>.
+              ¿Ya tienes gestoría o asesoría? Te explicamos <Link href="/cambiar-de-gestoria/">cómo cambiarte sin dejar nada a medias</Link>.
               ¿Cobras el paro? <Link href="/capitalizar-paro/">Puedes capitalizarlo para empezar</Link>.
             </p>
             <p className="carta-nota">

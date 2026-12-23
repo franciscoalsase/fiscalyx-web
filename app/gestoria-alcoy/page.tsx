@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Alcoy para empresas",
+  title: "Asesoría y gestoría online en Alcoy para empresas",
   description:
     "Gestoría online para empresas industriales, sociedades y autónomos de Alcoy y l'Alcoià: cuentas anuales, auditoría, IVA y crecimiento.",
   alternates: { canonical: "/gestoria-alcoy/" },
@@ -14,7 +14,7 @@ export default function GestoriaAlcoy() {
   return (
     <PaginaLocal
       zona="Alcoy"
-      titulo="Gestoría en Alcoy para empresas industriales y autónomos"
+      titulo="Asesoría y gestoría en Alcoy para empresas industriales y autónomos"
       entradilla="Llevamos la contabilidad, los impuestos y las cuentas anuales de sociedades y autónomos de Alcoy, l'Alcoià y el Comtat. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Cocentaina", "Muro d'Alcoi", "Banyeres de Mariola", "Ibi", "Onil", "Castalla", "Benilloba"]}
       areaServida={["Alcoy", "L'Alcoià", "El Comtat", "Provincia de Alicante"]}

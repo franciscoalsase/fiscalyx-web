@@ -5,7 +5,7 @@ import { Pie } from "@/components/Pie";
 import { comunidades, otrasComunidades, pct, ESTATAL_MAX } from "@/lib/comunidades";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online por zonas: Alicante y España",
+  title: "Asesoría y gestoría online por zonas: Alicante y España",
   description:
     "Trabajamos online con autónomos y sociedades de toda España. Lo que cambia en cada ciudad de Alicante y de la Región de Murcia, y en cada comunidad autónoma.",
   alternates: { canonical: "/zonas/" },
@@ -50,7 +50,7 @@ export default function Zonas() {
             <div>
               <h1 style={{ maxWidth: "22ch" }}>Dónde trabajamos y <span className="trazo">qué cambia</span> en tu zona</h1>
               <p className="entradilla">
-                Somos una gestoría y asesoría online: llevamos autónomos y sociedades de toda España por WhatsApp, correo y
+                Somos una asesoría y gestoría online: llevamos autónomos y sociedades de toda España por WhatsApp, correo y
                 videollamada, con la sede en Alicante. Lo que cambia de un sitio a otro son los impuestos autonómicos y
                 los negocios de cada zona, y eso es lo que explicamos en cada página.
               </p>

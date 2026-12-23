@@ -77,7 +77,7 @@ const preguntas = [
   },
   {
     p: "¿Puedo cambiarme a mitad de año?",
-    r: "Sí. Recogemos la contabilidad de tu gestoría actual, la revisamos y seguimos desde ahí. Te avisamos si encontramos algo que haya que corregir.",
+    r: "Sí. Recogemos la contabilidad de tu asesoría actual, la revisamos y seguimos desde ahí. Te avisamos si encontramos algo que haya que corregir.",
   },
 ];
 
@@ -95,7 +95,7 @@ export default function Sociedades() {
         <section className="portada portada-cripto portada-oscura">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "17ch" }}>La gestoría de tu sociedad, con un economista <span className="trazo">que la conoce</span></h1>
+              <h1 style={{ maxWidth: "17ch" }}>La asesoría de tu sociedad, con un economista <span className="trazo">que la conoce</span></h1>
               <p className="entradilla">
                 Asesoría online para sociedades: contabilidad, impuestos y cuentas anuales de tu SL, desde {prices.sociedadMes} € al mes y siempre con el
                 mismo asesor.

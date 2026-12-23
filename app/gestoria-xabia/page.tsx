@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Xàbia (Jávea)",
+  title: "Asesoría y gestoría online en Xàbia (Jávea)",
   description:
     "Gestoría online en Xàbia/Jávea: autónomos, negocios de temporada y familias extranjeras, con herencias, donaciones y la casa en España.",
   alternates: { canonical: "/gestoria-xabia/" },
@@ -14,7 +14,7 @@ export default function GestoriaXabia() {
   return (
     <PaginaLocal
       zona="Xàbia"
-      titulo="Gestoría en Xàbia para autónomos, familias y propietarios extranjeros"
+      titulo="Asesoría y gestoría en Xàbia para autónomos, familias y propietarios extranjeros"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Xàbia/Jávea y, sobre todo, las cuestiones fiscales de las familias que tienen aquí su casa: la Renta, la vivienda, las herencias y las donaciones. Online y con el mismo asesor."
       municipios={["Dénia", "Benitatxell", "Teulada-Moraira", "Gata de Gorgos", "Pedreguer", "Benissa"]}
       areaServida={["Xàbia", "Jávea", "Marina Alta", "Provincia de Alicante"]}

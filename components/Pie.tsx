@@ -23,7 +23,7 @@ export function Pie({
           <div>
             <h2 id="cierre-titulo">Cuéntanos tu caso y te decimos cuánto te costaría</h2>
             <p>
-              Te contestamos en 24 horas laborables. La primera conversación es gratuita y, si cambias de gestoría, nos
+              Te contestamos en 24 horas laborables. La primera conversación es gratuita y, si cambias de asesoría, nos
               encargamos del traspaso.
             </p>
           </div>
@@ -60,7 +60,7 @@ export function Pie({
             <Logo />
           </Link>
           <p>
-            Gestoría y asesoría online para autónomos y sociedades, y fiscalidad de criptomonedas. Economistas colegiados, con sede
+            Asesoría y gestoría online para autónomos y sociedades, y fiscalidad de criptomonedas. Economistas colegiados, con sede
             en {site.city}.
           </p>
           <p>
@@ -100,10 +100,10 @@ export function Pie({
               <Link href="/capitalizar-paro/">Capitalizar el paro</Link>
             </li>
             <li>
-              <Link href="/gestoria-alicante/">Gestoría en Alicante</Link>
+              <Link href="/gestoria-alicante/">Asesoría en Alicante</Link>
             </li>
             <li>
-              <Link href="/zonas/">Gestoría en tu zona</Link>
+              <Link href="/zonas/">Asesoría y gestoría en tu zona</Link>
             </li>
           </ul>
         </div>

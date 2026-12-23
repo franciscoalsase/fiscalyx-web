@@ -15,7 +15,7 @@ export default function GestoriaTorrevieja() {
   return (
     <PaginaLocal
       zona="Torrevieja"
-      titulo="Gestoría y asesoría en Torrevieja para autónomos y sociedades"
+      titulo="Asesoría y gestoría en Torrevieja para autónomos y sociedades"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Torrevieja, vengan de donde vengan: negocios de temporada, profesionales extranjeros que trabajan aquí y empresas de la costa. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["La Mata", "Los Balcones", "Rojales", "Guardamar del Segura", "Los Montesinos", "San Miguel de Salinas", "Pilar de la Horadada"]}
       areaServida={["Torrevieja", "Vega Baja del Segura", "Provincia de Alicante"]}

@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Benidorm para hostelería",
+  title: "Asesoría y gestoría online en Benidorm para hostelería",
   description:
     "Gestoría online para autónomos y empresas de Benidorm: bares, restaurantes y alojamientos, IVA del 10 %, módulos, temporada y cuota de autónomo.",
   alternates: { canonical: "/gestoria-benidorm/" },
@@ -14,7 +14,7 @@ export default function GestoriaBenidorm() {
   return (
     <PaginaLocal
       zona="Benidorm"
-      titulo="Gestoría y asesoría en Benidorm para hostelería, comercio y autónomos"
+      titulo="Asesoría y gestoría en Benidorm para hostelería, comercio y autónomos"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Benidorm y la Marina Baixa: bares, restaurantes, alojamientos, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["L'Alfàs del Pi", "La Nucía", "Finestrat", "Villajoyosa", "Altea", "Polop", "Callosa d'en Sarrià"]}
       areaServida={["Benidorm", "Marina Baixa", "Provincia de Alicante"]}

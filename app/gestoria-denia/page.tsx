@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Dénia para autónomos",
+  title: "Asesoría y gestoría online en Dénia para autónomos",
   description:
     "Gestoría online en Dénia y la Marina Alta: autónomos, negocios de temporada y propietarios extranjeros que compran, alquilan o venden su casa.",
   alternates: { canonical: "/gestoria-denia/" },
@@ -14,7 +14,7 @@ export default function GestoriaDenia() {
   return (
     <PaginaLocal
       zona="Dénia"
-      titulo="Gestoría en Dénia para autónomos, negocios de temporada y extranjeros"
+      titulo="Asesoría y gestoría en Dénia para autónomos, negocios de temporada y extranjeros"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Dénia y la Marina Alta, y los impuestos de los propietarios extranjeros que viven aquí o pasan aquí parte del año. Online, con cuota fija y el mismo asesor."
       municipios={["Xàbia", "Pedreguer", "Ondara", "El Verger", "Els Poblets", "Benissa", "Calp"]}
       areaServida={["Dénia", "Marina Alta", "Provincia de Alicante"]}

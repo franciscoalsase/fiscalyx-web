@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en Molina de Segura",
+  title: "Asesoría y gestoría online en Molina de Segura",
   description:
     "Gestoría online para sociedades y autónomos de Molina de Segura: tipos del Impuesto sobre Sociedades en 2026 y 2027, empresas nuevas y reserva de capitalización.",
   alternates: { canonical: "/gestoria-molina-de-segura/" },
@@ -14,7 +14,7 @@ export default function GestoriaMolinaDeSegura() {
   return (
     <PaginaLocal
       zona="Molina de Segura"
-      titulo="Gestoría en Molina de Segura para pymes industriales y autónomos"
+      titulo="Asesoría y gestoría en Molina de Segura para pymes industriales y autónomos"
       entradilla="Llevamos la contabilidad y los impuestos de sociedades y autónomos de Molina de Segura y la Vega Media: industria alimentaria, transporte, talleres, distribución y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Alguazas", "Las Torres de Cotillas", "Lorquí", "Ceutí", "Archena", "Alcantarilla"]}
       areaServida={["Molina de Segura", "Vega Media del Segura", "Región de Murcia"]}

@@ -7,13 +7,13 @@ import { FichaProfesional } from "@/components/FichaProfesional";
 
 export const metadata: Metadata = {
   title: "Quiénes somos: economistas colegiados",
-  description: `Fiscalyx es una gestoría online dirigida por ${site.owner}, economista colegiado. Trabajamos con autónomos e inversores de toda España desde Alicante.`,
+  description: `Asesoría y gestoría online dirigida por ${site.owner}, economista colegiado, para autónomos, sociedades e inversores de toda España.`,
   alternates: { canonical: "/quienes-somos/" },
 };
 
 const pasos = [
   { t: "Nos escribes", d: "Nos cuentas a qué te dedicas y cómo facturas. En una llamada corta vemos si podemos ayudarte." },
-  { t: "Te damos de alta", d: "O pedimos tu documentación a la gestoría que tengas ahora. Empiezas el trimestre siguiente sin perder nada." },
+  { t: "Te damos de alta", d: "O pedimos tu documentación a la asesoría que tengas ahora. Empiezas el trimestre siguiente sin perder nada." },
   { t: "Cada trimestre", d: "Nos mandas facturas y gastos en foto o PDF. Tu asesor te llama, revisáis las cifras y presentamos los modelos." },
   { t: "Al cierre del año", d: "Preparamos la Renta o el Impuesto sobre Sociedades con todo el año ya ordenado, y te enviamos los justificantes." },
 ];
@@ -45,9 +45,9 @@ export default function QuienesSomos() {
         <section className="portada portada-clara">
           <div className="contenedor">
             <div>
-              <h1 style={{ maxWidth: "16ch" }}>Una gestoría online con <span className="trazo">el oficio</span> de un despacho</h1>
+              <h1 style={{ maxWidth: "16ch" }}>Una asesoría online con <span className="trazo">el oficio</span> de un despacho</h1>
               <p className="entradilla">
-                Fiscalyx es una gestoría y asesoría online. Nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
+                Fiscalyx es una asesoría y gestoría online. Nace para que autónomos y pequeñas empresas tengan un economista que les conozca sin pagar lo que cuesta un
                 despacho tradicional ni conformarse con una aplicación. Detrás hay economistas colegiados, y quien lo dirige, graduado en Economía,
                 lleva diez años de oficio.
               </p>

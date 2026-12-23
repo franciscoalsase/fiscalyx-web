@@ -55,7 +55,7 @@ tr.res td {{ font-weight: 700; border-bottom: none; }}
 .pie {{ position: absolute; left: 20mm; right: 20mm; bottom: 12mm; border-top: 1px solid #c3cfce; padding-top: 2.5mm; font-family: S; font-size: 7.5pt; color: #40585b; display: flex; justify-content: space-between; }}
 </style></head><body>
 <div class="cab"><span class="marca"><svg width="31" height="37" viewBox="0 0 34 40" fill="none" stroke-width="1.9"><g stroke="#0b2a2e"><path d="M2 40V14A12 12 0 0 1 14 2H34"/><path d="M5.2 40V14A8.8 8.8 0 0 1 14 5.2H34"/><path d="M8.4 40V14A5.6 5.6 0 0 1 14 8.4H34"/></g><g stroke="#d8321a"><path d="M11.6 40V27.6A9.6 9.6 0 0 1 21.2 18H30"/><path d="M14.8 40V27.6A6.4 6.4 0 0 1 21.2 21.2H30"/><path d="M18 40V27.6A3.2 3.2 0 0 1 21.2 24.4H30"/></g></svg>Fiscalyx</span>
-<p class="datos">Gestoría y asesoría online<br>info@fiscalyx.com · 637 46 08 35<br>fiscalyx.com</p></div>
+<p class="datos">Asesoría y gestoría online<br>info@fiscalyx.com · 637 46 08 35<br>fiscalyx.com</p></div>
 <div class="para"><p>Para: <b>autónoma, diseño web</b>. Estimación directa</p><p>Alicante, 12 de octubre de 2026</p></div>
 <h1>Tu tercer trimestre de 2026</h1>
 <p class="intro">Hola. Estos son los importes del 303 y el 130 de julio a septiembre, calculados con las facturas y tickets que nos has mandado. Si estás de acuerdo, los presentamos y se cargan en tu cuenta el día 20.</p>

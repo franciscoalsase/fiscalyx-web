@@ -17,7 +17,7 @@ export default function GestoriaAlicante() {
       zona="Alicante"
       foto="puerto"
       fotoPie="El puerto de Alicante, la ciudad donde tenemos la sede."
-      titulo="Tu gestoría y asesoría en Alicante, con economistas colegiados"
+      titulo="Tu asesoría y gestoría en Alicante, con economistas colegiados"
       entradilla="Asesoría fiscal y contable para autónomos y sociedades de Alicante y su área, y Renta para quienes invierten en criptomonedas. Online, con cuota fija y siempre el mismo asesor."
       municipios={["Elche", "San Vicente del Raspeig", "Sant Joan d'Alacant", "El Campello", "Mutxamel", "Santa Pola", "Crevillent"]}
       areaServida={["Alicante", "Elche", "Provincia de Alicante"]}

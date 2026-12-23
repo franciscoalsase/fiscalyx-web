@@ -3,7 +3,7 @@ import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en San Vicente del Raspeig",
+  title: "Asesoría y gestoría online en San Vicente del Raspeig",
   description:
     "Gestoría online para autónomos, profesionales y empresas de base tecnológica de San Vicente del Raspeig: impuestos, sociedades y la ley de empresas emergentes.",
   alternates: { canonical: "/gestoria-san-vicente-del-raspeig/" },
@@ -13,7 +13,7 @@ export default function GestoriaSanVicente() {
   return (
     <PaginaLocal
       zona="San Vicente del Raspeig"
-      titulo="Gestoría en San Vicente del Raspeig para autónomos y empresas"
+      titulo="Asesoría y gestoría en San Vicente del Raspeig para autónomos y empresas"
       entradilla="Asesoría fiscal y contable para autónomos, profesionales y sociedades de San Vicente del Raspeig, también de las empresas que nacen alrededor de la universidad. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Alicante", "Sant Joan d'Alacant", "Mutxamel", "El Campello", "Agost", "Tibi"]}
       areaServida={["San Vicente del Raspeig", "L'Alacantí", "Provincia de Alicante"]}

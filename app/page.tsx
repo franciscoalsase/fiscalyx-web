@@ -12,12 +12,12 @@ import "./portada.css";
 
 const preguntas = [
   {
-    p: "¿Sois gestoría o asesoría?",
-    r: "Las dos cosas. Como gestoría presentamos tus impuestos, tus altas y tus cuentas. Como asesoría te decimos antes cuánto vas a pagar, qué puedes deducir y qué te conviene. Todo online, con un economista colegiado y por la misma cuota.",
+    p: "¿Sois asesoría o gestoría?",
+    r: "Las dos cosas. Como asesoría te decimos antes cuánto vas a pagar, qué puedes deducir y qué te conviene. Como gestoría presentamos tus impuestos, tus altas y tus cuentas. Todo online, con un economista colegiado y por la misma cuota.",
   },
   {
-    p: "Ya tengo gestoría. ¿Es complicado cambiarse?",
-    r: "No. Nos autorizas y pedimos la documentación a tu gestoría actual. Lo habitual es empezar a llevarte desde el trimestre siguiente, sin dejar nada a medias.",
+    p: "Ya tengo asesoría o gestoría. ¿Es complicado cambiarse?",
+    r: "No. Nos autorizas y pedimos la documentación a tu asesoría actual. Lo habitual es empezar a llevarte desde el trimestre siguiente, sin dejar nada a medias.",
   },
   {
     p: "¿Tengo que ir a alguna oficina?",
@@ -66,7 +66,7 @@ export default function Inicio() {
           <section className="fx-hero" data-tramo="hero" aria-label="Lo que te queda cada trimestre">
             <canvas aria-hidden="true" />
             <p className="fx-aval">Economistas colegiados y colaboradores sociales de la Agencia Tributaria</p>
-            <h1>Tu gestoría y asesoría online: sabrás lo que pagas antes de pagarlo</h1>
+            <h1>Tu asesoría y gestoría online: sabrás lo que pagas antes de pagarlo</h1>
             <div className="fx-entrada">
               <p>
                 <strong>{prices.autonomoMes}&nbsp;€ al mes + IVA</strong> con tu Renta dentro y sin permanencia
@@ -126,7 +126,7 @@ export default function Inicio() {
             <div className="fx-dentro fx-pasos">
               <h2 id="fx-trimestre">Así va un trimestre con nosotros</h2>
               <p className="fx-quien">
-                Gestoría y asesoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
+                Asesoría y gestoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
               </p>
               <ol>
                 <li className="fx-paso fx-paso-1" data-paso="1">
@@ -156,7 +156,7 @@ export default function Inicio() {
             <canvas aria-hidden="true" />
             <div className="fx-dentro">
               <h2 id="fx-precio" className="fx-lema">
-                <span className="visualmente-oculto">Gestoría para autónomos, </span>
+                <span className="visualmente-oculto">Asesoría para autónomos, </span>
                 <span className="fx-cifra">{prices.autonomoMes}&nbsp;€</span> al mes más IVA, con tu Renta dentro.
               </h2>
               <div className="fx-estrecho">

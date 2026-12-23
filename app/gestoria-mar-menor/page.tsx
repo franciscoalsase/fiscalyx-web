@@ -4,7 +4,7 @@ import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
 
 export const metadata: Metadata = {
-  title: "Gestoría y asesoría online en el Mar Menor",
+  title: "Asesoría y gestoría online en el Mar Menor",
   description:
     "Gestoría online para propietarios y negocios del Mar Menor: alquiler turístico en la Región de Murcia, registro, IVA, Renta y propietarios no residentes.",
   alternates: { canonical: "/gestoria-mar-menor/" },
@@ -14,7 +14,7 @@ export default function GestoriaMarMenor() {
   return (
     <PaginaLocal
       zona="el Mar Menor"
-      titulo="Gestoría en el Mar Menor para alquiler turístico y negocios de costa"
+      titulo="Asesoría y gestoría en el Mar Menor para alquiler turístico y negocios de costa"
       entradilla="Llevamos los impuestos de propietarios, autónomos y sociedades de San Javier, San Pedro del Pinatar, Los Alcázares, La Manga y el resto del Mar Menor: alquiler turístico, hostelería, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["San Javier", "San Pedro del Pinatar", "Los Alcázares", "La Manga", "Torre-Pacheco", "Cartagena"]}
       areaServida={["San Javier", "San Pedro del Pinatar", "Los Alcázares", "Mar Menor", "Región de Murcia"]}
