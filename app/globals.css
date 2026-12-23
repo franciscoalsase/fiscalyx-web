@@ -26,7 +26,7 @@
   --serif: var(--sans);
   --mano: var(--sans);
 
-  --ancho: 96rem;
+  --ancho: 120rem;
   --medida: 40rem;
   --margen: clamp(1.25rem, 3.4vw, 3.5rem);
   --alto-cabecera: 76px;
