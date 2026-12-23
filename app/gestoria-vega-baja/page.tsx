@@ -23,8 +23,8 @@ export default function GestoriaVegaBaja() {
         <>
           <h2>Una gestoría online con raíces en la comarca</h2>
           <p>
-            Detrás de Fiscalyx hay economistas que llevan años trabajando con empresas y autónomos de la Vega Baja desde
-            Callosa de Segura. Conocemos cómo funciona la comarca: el comercio de los pueblos, los negocios de la costa que
+            Detrás de Fiscalyx hay economistas que llevan años trabajando con empresas y autónomos de la Vega Baja.
+            Conocemos cómo funciona la comarca: el comercio de los pueblos, los negocios de la costa que
             viven de la temporada, la agricultura y cada vez más profesionales que trabajan en remoto para clientes de
             fuera.
           </p>
@@ -133,7 +133,7 @@ export default function GestoriaVegaBaja() {
       preguntas={[
         {
           p: "Busco gestoría en Callosa de Segura, Almoradí o Cox. ¿Me lleváis?",
-          r: `Sí. Trabajamos en Callosa de Segura desde hace años y llevamos autónomos y sociedades de toda la comarca: Almoradí, Cox, Redován, Rafal, Catral, Dolores, Albatera, Bigastro o Rojales. Autónomos por ${prices.autonomoMes} € al mes más IVA, con tu Renta incluida, y sociedades desde ${prices.sociedadMes} € al mes más IVA.`,
+          r: `Sí. Tenemos la sede en Alicante y llevamos autónomos y sociedades de toda la comarca: Callosa de Segura, Almoradí, Cox, Redován, Rafal, Catral, Dolores, Albatera, Bigastro o Rojales. Autónomos por ${prices.autonomoMes} € al mes más IVA, con tu Renta incluida, y sociedades desde ${prices.sociedadMes} € al mes más IVA.`,
         },
         {
           p: "¿Hay ayudas para abrir un negocio en la Vega Baja?",
