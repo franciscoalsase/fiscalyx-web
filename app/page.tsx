@@ -151,12 +151,11 @@ export default function Inicio() {
           <section className="fx-precio" data-tramo="precio" aria-labelledby="fx-precio">
             <canvas aria-hidden="true" />
             <div className="fx-dentro">
-              <h2 id="fx-precio" className="visualmente-oculto">
-                Gestoría para autónomos, {prices.autonomoMes} € al mes más IVA
+              <h2 id="fx-precio" className="fx-lema">
+                <span className="visualmente-oculto">Gestoría para autónomos, </span>
+                <span className="fx-cifra">{prices.autonomoMes}&nbsp;€</span> al mes más IVA, con tu Renta dentro.
               </h2>
-              <div className="fx-cifra" data-cifra={`${prices.autonomoMes} €`} aria-hidden="true" />
               <div className="fx-estrecho">
-                <p className="fx-lema">al mes más IVA, con tu Renta dentro.</p>
                 <p className="fx-texto">
                   Para <Link href="/autonomos/">autónomos</Link>. Trimestres, resúmenes del año y una persona que te conoce. Sin
                   permanencia.

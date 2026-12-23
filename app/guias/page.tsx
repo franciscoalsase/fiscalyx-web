@@ -72,10 +72,10 @@ const buscador = `(function(){
   var q=document.getElementById("buscar-guia"),r=document.getElementById("buscar-resultado"),n=document.getElementById("buscar-nada");
   if(!q)return;
   var limpio=function(t){return t.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")};
-  var grupos=[].map.call(document.querySelectorAll(".indice-guias section"),function(s){return{s:s,l:[].map.call(s.querySelectorAll("li"),function(li){return{e:li,t:limpio(li.textContent+" "+(li.getAttribute("data-k")||""))}})}});
+  var grupos=[].map.call(document.querySelectorAll(".indice-guias section"),function(s){return{s:s,l:[].map.call(s.querySelectorAll("li"),function(li){return{e:li,h:limpio(li.querySelector("a").textContent),t:limpio(li.textContent+" "+(li.getAttribute("data-k")||""))}})}});
   function filtra(){
     var p=limpio(q.value).split(/[^a-z0-9ñ]+/).filter(function(w){return w&&!/^(de|la|el|los|las|un|una|en|y|a|que|como|mi|mis|para|por|con|del|al)$/.test(w)}).map(function(w){return w.length>4?w.replace(/(es|s)$/,""):w}),total=0;
-    grupos.forEach(function(g){var v=0;g.l.forEach(function(i){var ok=p.every(function(w){return i.t.indexOf(w)>-1});i.e.hidden=!ok;if(ok)v++});g.s.hidden=!v;total+=v});
+    grupos.forEach(function(g){var v=0,m=0;g.l.forEach(function(i){var ok=p.every(function(w){return i.t.indexOf(w)>-1});i.e.hidden=!ok;if(ok){v++;if(p.length&&p.every(function(w){return i.h.indexOf(w)>-1}))m++}});g.s.hidden=!v;g.s.style.order=m?-1:0;total+=v});
     r.textContent=p.length?(total===1?"1 resultado":total+" resultados"):"";
     n.hidden=total>0;
   }

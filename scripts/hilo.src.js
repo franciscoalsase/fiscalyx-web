@@ -9,7 +9,7 @@ var clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
 var pos = function (el) { var x = 0, y = 0, e = el; while (e && e !== R) { x += e.offsetLeft; y += e.offsetTop; e = e.offsetParent; } return { x: x, y: y, w: el.offsetWidth, h: el.offsetHeight }; };
 
 // Un hilo por cada tercio de punto de lo que cobra el cliente
-var pagoTri = fiscalyxTrimestre(new Date()).pago, LETRA = getComputedStyle(R.querySelector('h1')).fontFamily, TEXTO = q('[data-cifra]').getAttribute('data-cifra');
+var pagoTri = fiscalyxTrimestre(new Date()).pago, LETRA = getComputedStyle(R.querySelector('h1')).fontFamily;
 var S = R.offsetWidth < 780 ? 100 : 300;
 var orden = new Float32Array(S), grupo = new Int8Array(S), antes = new Int8Array(S), paso = new Float32Array(S);
 for (var i = 0; i < S; i++) { orden[i] = (i + 0.5) / S; paso[i] = 1; }
@@ -34,12 +34,12 @@ q('[data-ver=factura]').textContent = euro(F); q('[data-ver=gasta]').textContent
 
 // Estaciones: por dónde pasa cada grupo de hilos. [y, centro, semiancho, torsión, índice: 0 mezclado, 1 su grupo, 2 impuestos juntos]
 // nitido: en el móvil se empieza con menos detalle, para no frenar la carga, y se afina al comprobar que el equipo va suelto
-var lento = false, nitido = false, vueltas = 0, cuenta = 0, suma = 0, par = 0, W = 0, movil = false, E = [], fines = [], tramos = [], mascara = null, letra = 0, sep = 1.5;
+var lento = false, nitido = false, vueltas = 0, cuenta = 0, suma = 0, par = 0, W = 0, movil = false, E = [], fines = [], tramos = [], sep = 1.5;
 var P0 = null;
 function mide(rapido) {
 if (!rapido || !P0) { P0 = {}; W = R.offsetWidth; movil = W < 780; }
 var lee = function (n, sel) { return P0[n] || (P0[n] = pos(q(sel))); };
-var hero = lee('hero', '[data-tramo=hero]'), man = lee('man', '[data-mandos]'), noche = lee('noche', '[data-tramo=noche]'), precio = lee('precio', '[data-tramo=precio]'), cifra = lee('cifra', '[data-cifra]'), gar = lee('gar', '[data-tramo=garantia]'), fin = lee('fin', '[data-tramo=final]'), enc = lee('enc', '[data-enchufe]');
+var hero = lee('hero', '[data-tramo=hero]'), man = lee('man', '[data-mandos]'), noche = lee('noche', '[data-tramo=noche]'), precio = lee('precio', '[data-tramo=precio]'), gar = lee('gar', '[data-tramo=garantia]'), fin = lee('fin', '[data-tramo=final]'), enc = lee('enc', '[data-enchufe]');
 var cols = movil && P0.cols ? P0.cols : (P0.cols = qa('[data-col]').map(pos)), H = hero.h;
 sep = movil ? 0.86 : clamp(W / 1120, 0.6, 1.6);
 E = []; fines = [];
@@ -78,15 +78,13 @@ E[4].push([fe.y + fe.h * 0.8, W * 0.94, W * 0.046, 1, 1]);
 E[4].push([noche.y + 190, W - 34, 26, 1, 1]);
 E[4].push([noche.y + noche.h - 60, W - 34, 26, 1, 1]);
 }
-var alto = cifra.h, y1 = cifra.y + alto * 0.17, y2 = cifra.y + alto * 0.93;
-E[4].push([y1, W * 0.5, W * 0.53, 0, 1, 1]);
-E[4].push([y2, W * 0.5, W * 0.53, 0, 1, 1]);
 if (!movil) {
-E[4].push([y2 + W * 0.13, W * 0.83, W * 0.1, 1, 1]);
+E[4].push([precio.y + precio.h * 0.3, W * 0.8, W * 0.13, 1, 1]);
+E[4].push([precio.y + precio.h * 0.78, W * 0.85, W * 0.08, 1, 1]);
 E[4].push([gar.y + gar.h * 0.25, W * 0.8, W * 0.14, 1, 1]);
 E[4].push([gar.y + gar.h * 0.7, W * 0.83, W * 0.1, 1, 1]);
 } else {
-E[4].push([y2 + 130, W - 30, 24, 1, 1]);
+E[4].push([precio.y + precio.h * 0.5, W - 30, 24, 1, 1]);
 E[4].push([gar.y + gar.h - 40, W - 30, 24, 1, 1]);
 }
 E[4].push([enc.y - 3, enc.x + enc.w / 2, enc.w / 2 - 14, 0, 1]);
@@ -97,31 +95,8 @@ if (!rapido || !tramos.length) tramos = qa('[data-tramo]').map(function (sec) {
 var b = pos(sec), cv = sec.querySelector('canvas'), d = movil && !nitido ? Math.min(dpr, 1.5) : dpr;
 return { y: b.y, h: b.h, cv: cv, w: Math.round(b.w * d), a: Math.round(b.h * d), dpr: d, x: cv.getContext('2d'), tipo: sec.getAttribute('data-tramo') };
 });
-// La cifra se dibuja engordando los hilos justo donde la atraviesan: de borde a borde de la letra, en un solo trazo
-var clave = [W, alto, letra].join();
-if (mascara && mascara.clave === clave) { mascara.y = cifra.y; return; }
-var K = movil ? 2 : 1, mw = Math.ceil(W * K), mh = Math.ceil(alto * K), mc = document.createElement('canvas'); mc.width = mw; mc.height = mh;
-var m = mc.getContext('2d', { willReadFrequently: true }), fs = 100;
-m.font = fs + "px " + LETRA; var an = m.measureText(TEXTO).width;
-fs = Math.min(fs * (mw * 0.93) / an, mh * 0.94); m.font = fs + "px " + LETRA;
-m.textAlign = 'center'; m.textBaseline = 'alphabetic'; m.lineJoin = 'round'; m.lineWidth = fs * (movil ? 0.034 : 0.028);
-m.fillText(TEXTO, mw / 2, mh * 0.55 + fs * 0.345); m.strokeText(TEXTO, mw / 2, mh * 0.55 + fs * 0.345);
-mascara = { d: m.getImageData(0, 0, mw, mh).data, w: mw, h: mh, k: K, y: cifra.y, alto: alto, clave: clave, col: {} };
 }
 
-// Trozos [desde, hasta] de una columna de la cifra, con el borde afinado por la transparencia
-function trozos(x) {
-var M = mascara, c = Math.round(x * M.k); if (c < 0 || c >= M.w) return [];
-if (M.col[c]) return M.col[c];
-var o = M.col[c] = [], a0 = 0, ini0 = -1;
-for (var y = 0; y <= M.h; y++) {
-var a = y < M.h ? M.d[(y * M.w + c) * 4 + 3] : 0;
-if (a >= 128 && ini0 < 0) ini0 = y - (a - 128) / Math.max(1, a - a0);
-else if (a < 128 && ini0 >= 0) { var f = y - (128 - a) / Math.max(1, a0 - a); if (f - ini0 > M.k * 0.8) o.push([ini0 / M.k, f / M.k]); ini0 = -1; }
-a0 = a;
-}
-return o;
-}
 function empuje(X, y) {
 if (raton.f <= 0.01) return X;
 var dy = y - raton.sy; if (dy < -210 || dy > 210) return X;
@@ -139,7 +114,7 @@ var raton = { x: -9999, y: -9999, sx: -9999, sy: -9999, f: 0 }, frente = quieto 
 var TAU = Math.PI * 2;
 
 function xEst(e, i, g, y, t) {
-var u = e[4] === 0 ? orden[i] : e[4] === 1 ? ((e[5] ? i : i | 0) - ini[g] + 0.5) / num[g] : (i - ini[1] + 0.5) / (num[1] + num[2] + num[3]);
+var u = e[4] === 0 ? orden[i] : e[4] === 1 ? (i - ini[g] + 0.5) / num[g] : (i - ini[1] + 0.5) / (num[1] + num[2] + num[3]);
 var l = 2 * u - 1, tw = e[3];
 if (tw > 0) { var a = TAU * u + y * 0.0062 + t * 0.32; l += (Math.cos(a) * (0.86 + 0.14 * Math.sin(y * 0.011 - t * 0.5 + u * 9)) - l) * tw; }
 return e[1] + l * e[2] + (tw > 0 ? Math.sin(y * 0.0042 + t * 0.45) * e[2] * 0.22 * tw : 0);
@@ -160,24 +135,18 @@ function pinta(T, t, arriba, abajo) {
 var x = T.x, pal = PAL[T.tipo], y0 = Math.max(T.y, arriba), y1 = Math.min(T.y + T.h, abajo, frente);
 x.clearRect(0, 0, W, T.h);
 if (y1 <= y0) return;
-var P = movil ? 11 : 8, cx = 0, cy = 0, esPrecio = T.tipo === 'precio';
+var P = movil ? 11 : 8, cx = 0, cy = 0;
 x.lineCap = 'butt'; x.lineJoin = 'round';
-var sepC = W * 1.06 / num[4] / (movil ? 4 : 2), sale = 1;
-if (esPrecio) { var vis = R.getBoundingClientRect(), esc = vis.width / W || 1, vh = (typeof innerHeight === 'number' ? innerHeight : 900) / esc, techo = -vis.top / esc; sale = quieto && quieto.matches ? 1 : clamp((techo + vh * 0.92 - mascara.y) / (mascara.alto * 0.72), 0, 1); sale = sale * sale * (3 - 2 * sale); }
 for (var g = 0; g < 5; g++) {
 var tope = fines[g] ? Math.min(y1, fines[g]) : y1, ult = E[g][E[g].length - 1][0];
 if (!fines[g]) tope = Math.min(tope, ult);
 if (tope <= y0) continue;
-x.strokeStyle = pal[g]; x.lineWidth = movil ? 0.58 : W < 1000 ? 0.62 : g === 4 && T.tipo === 'hero' ? 0.85 : g === 4 && T.tipo === 'noche' ? 0.62 : 1; x.beginPath();
-var doble = g === 4 && (esPrecio || T.tipo === 'noche') ? 0.5 : 1;
-for (var i = 0; i < S; i += doble) {
-var ie = i | 0;
-if (grupo[ie] !== g) continue;
-var w = paso[ie], de = antes[ie], prim = true, fino = tope, desde = y0;
-// En el móvil, los hilos de relleno solo viven alrededor de la cifra: en la cinta estrecha emborronan
-if (movil && i !== ie) { if (esPrecio) fino = Math.min(fino, mascara.y + mascara.alto * 0.93 + 70 + ((ie * 0.618034) % 1) * 62); else desde = Math.max(desde, T.y + T.h - 66); if (fino <= desde) continue; }
-if (frente < 1e8) { fino = Math.min(tope, frente - ((ie * 0.618034) % 1) * 340); if (fino <= y0) continue; }
-for (var y = desde; ; y += P) {
+x.strokeStyle = pal[g]; x.lineWidth = movil ? 0.58 : W < 1000 ? 0.62 : g === 4 && (T.tipo === 'hero' || T.tipo === 'noche') ? 0.85 : 1; x.beginPath();
+for (var i = 0; i < S; i++) {
+if (grupo[i] !== g) continue;
+var w = paso[i], de = antes[i], prim = true, fino = tope;
+if (frente < 1e8) { fino = Math.min(tope, frente - ((i * 0.618034) % 1) * 340); if (fino <= y0) continue; }
+for (var y = y0; ; y += P) {
 if (y > fino) y = fino;
 var X = xHilo(i, g, y, t);
 if (w < 1) { var ww = w * w * (3 - 2 * w); var yd = y; X = xHilo(i, de, yd, t) * (1 - ww) + X * ww; }
@@ -191,22 +160,6 @@ if (y >= fino) break;
 }
 }
 x.stroke();
-if (esPrecio && g === 4 && mascara) {
-// Con el doble de hilos en el móvil para que la cifra salga nítida
-var medio = mascara.y + mascara.alto * 0.55, salto = movil ? 0.25 : 0.5;
-x.lineWidth = Math.max(0.6, sepC * 0.74 * sale); x.beginPath();
-for (var h = 0; h < S; h += salto) {
-if (grupo[h | 0] !== 4) continue;
-var X4 = xHilo(h, 4, medio, t), tr = trozos(X4);
-for (var q4 = 0; q4 < tr.length; q4++) {
-var ya = Math.max(tr[q4][0] + mascara.y, y0), yb = Math.min(tr[q4][1] + mascara.y, y1); if (yb <= ya) continue;
-x.moveTo(empuje(X4, ya), ya - T.y);
-if (raton.f > 0.01) for (var yy = ya + 9; yy < yb; yy += 9) x.lineTo(empuje(X4, yy), yy - T.y);
-x.lineTo(empuje(X4, yb), yb - T.y);
-}
-}
-if (sale > 0.02) x.stroke();
-}
 if (fines[g] && fines[g] <= y1 && fines[g] >= T.y && g < 4) {
 x.fillStyle = pal[g]; x.beginPath();
 for (var j = 0; j < S; j++) { if (grupo[j] !== g) continue; var fx = xHilo(j, g, fines[g], t), r = movil ? 1.3 : 2.6; x.moveTo(fx + r, fines[g] - T.y); x.arc(fx, fines[g] - T.y, r, 0, TAU); }
@@ -264,6 +217,6 @@ var fuera = function () { raton.on = false; };
 R.addEventListener('pointermove', mover); R.addEventListener('pointerleave', fuera);
 var ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(function () { sep = clamp(R.offsetWidth / 1120, 0.6, 1.6); etiqueta(); mide(); sucio = true; }) : null;
 if (ro) ro.observe(R);
-if (document.fonts && document.fonts.load) Promise.all([document.fonts.load("80px " + LETRA.split(",")[0], TEXTO), document.fonts.load("18px " + getComputedStyle(R).fontFamily.split(",")[0])]).then(function () { letra = 1; etiqueta(); mide(); sucio = true; });
+if (document.fonts && document.fonts.load) Promise.all([document.fonts.load("80px " + LETRA.split(",")[0]), document.fonts.load("18px " + getComputedStyle(R).fontFamily.split(",")[0])]).then(function () { etiqueta(); mide(); sucio = true; });
 requestAnimationFrame(cuadro);
 })();
