@@ -35,7 +35,7 @@ body {{ width: 210mm; height: 297mm; padding: 15mm 20mm 14mm; font-family: S; fo
 .para {{ display: flex; justify-content: space-between; margin-top: 5mm; font-family: S; font-size: 9pt; color: #40585b; }}
 .para b {{ color: #0b2a2e; font-weight: 600; }}
 h1 {{ font: 400 30pt/1 G; letter-spacing: -0.025em; margin-top: 7mm; }}
-.intro {{ margin-top: 3mm; max-width: 150mm; }}
+.intro {{ margin-top: 3mm; max-width: 160mm; }}
 .total {{ margin-top: 5mm; display: flex; justify-content: space-between; align-items: baseline; background: #ffc9ad; padding: 4mm 5mm; }}
 .total span {{ font-family: S; font-weight: 600; font-size: 11pt; }}
 .total strong {{ font: 400 27pt/1 G; letter-spacing: -0.02em; }}
@@ -56,7 +56,7 @@ tr.res td {{ font-weight: 700; border-bottom: none; }}
 </style></head><body>
 <div class="cab"><span class="marca"><svg width="31" height="37" viewBox="0 0 34 40" fill="none" stroke-width="1.9"><g stroke="#0b2a2e"><path d="M2 40V14A12 12 0 0 1 14 2H34"/><path d="M5.2 40V14A8.8 8.8 0 0 1 14 5.2H34"/><path d="M8.4 40V14A5.6 5.6 0 0 1 14 8.4H34"/></g><g stroke="#d8321a"><path d="M11.6 40V27.6A9.6 9.6 0 0 1 21.2 18H30"/><path d="M14.8 40V27.6A6.4 6.4 0 0 1 21.2 21.2H30"/><path d="M18 40V27.6A3.2 3.2 0 0 1 21.2 24.4H30"/></g></svg>Fiscalyx</span>
 <p class="datos">Asesoría y gestoría online<br>info@fiscalyx.com · 637 46 08 35<br>fiscalyx.com</p></div>
-<div class="para"><p>Para: <b>autónoma, diseño web</b>. Estimación directa</p><p>Alicante, 12 de octubre de 2026</p></div>
+<div class="para"><p>Para: <b>autónoma, diseño web</b>. Estimación directa</p><p>Alicante, 8 de octubre de 2026</p></div>
 <h1>Tu tercer trimestre de 2026</h1>
 <p class="intro">Hola. Estos son los importes del 303 y el 130 de julio a septiembre, calculados con las facturas y tickets que nos has mandado. Si estás de acuerdo, los presentamos y se cargan en tu cuenta el día 20.</p>
 <div class="total"><span>A pagar el 20 de octubre</span><strong>{e(iva + irpf)}</strong></div>
@@ -77,9 +77,9 @@ tr.res td {{ font-weight: 700; border-bottom: none; }}
 <tr><td>Pagados en el primer y el segundo trimestre</td><td class="n">−{e(anteriores)}</td></tr>
 <tr class="res"><td>Resultado a ingresar</td><td class="n">{e(irpf)}</td></tr>
 </table>
-<div class="sug"><b>Para pagar menos:</b> la factura de la impresora del 2 de septiembre (290 € más IVA) aún no nos ha llegado. Si nos la pasas antes del día 15, el 303 baja {e(290*0.21)}.</div>
+<div class="sug"><b>Para pagar menos:</b> la factura de la impresora del 2 de septiembre (290 € más IVA) aún no nos ha llegado. Si nos la pasas antes del día 13, el 303 baja {e(290*0.21)}.</div>
 <ol class="pasos">
-<li>Revisa las cifras y respóndenos «de acuerdo» por correo o WhatsApp antes del día 17.</li>
+<li>Respóndenos «de acuerdo» por correo o WhatsApp antes del día 15, el último para domiciliar.</li>
 <li>Presentamos los dos modelos y te mandamos los justificantes con su código seguro de verificación.</li>
 <li>El día 20 Hacienda carga el importe en tu cuenta domiciliada.</li>
 </ol>

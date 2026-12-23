@@ -20,7 +20,7 @@ export default function Modelo303() {
       fecha="noviembre de 2026"
       cta={{
         titulo: "Te decimos la cifra antes de presentarlo",
-        texto: "Preparamos tu 303 con tus facturas, te enseñamos el resultado antes del día 20 y revisamos qué IVA puedes deducir. Dentro de la cuota de autónomo.",
+        texto: "Preparamos tu 303 con tus facturas, te enseñamos el resultado antes de presentarlo y revisamos qué IVA puedes deducir. Dentro de la cuota de autónomo.",
         href: "/empezar/?plan=autonomo",
         boton: "Mira tu precio",
       }}
@@ -175,32 +175,36 @@ export default function Modelo303() {
           <thead>
             <tr>
               <th scope="col">Trimestre</th>
+              <th scope="col">Si domicilias</th>
               <th scope="col">Último día</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <th scope="row">4.º de 2026</th>
+              <td>27 de enero</td>
               <td>1 de febrero, junto con el resumen anual 390</td>
             </tr>
             <tr>
               <th scope="row">1.º de 2027</th>
+              <td>15 de abril</td>
               <td>20 de abril</td>
             </tr>
             <tr>
               <th scope="row">2.º de 2027</th>
+              <td>15 de julio</td>
               <td>20 de julio</td>
             </tr>
             <tr>
               <th scope="row">3.º de 2027</th>
+              <td>15 de octubre</td>
               <td>20 de octubre</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p className="nota-tabla">
-        Si lo pagas domiciliado, el plazo para presentarlo termina unos días antes, normalmente el día 15. Todas las
-        fechas, en el <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
+        Todas las fechas, en el <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
       </p>
       <p>
         Si en 2026 no pasas de 85.000 €, en marzo de 2027 puedes pedir declarar el IVA una sola vez al año, con tres pagos

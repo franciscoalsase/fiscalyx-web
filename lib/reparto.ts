@@ -1,14 +1,15 @@
 // Reparto de un trimestre de autónomo y fechas del trimestre que toca.
 // El mismo JavaScript genera el HTML al compilar y se ejecuta en el navegador de cada visitante,
 // para que la portada siga siendo correcta aunque cambie el trimestre sin volver a publicar.
+// La fecha del último paso es el último día para domiciliar el pago (AEAT, plazos de 2027: 27 de enero y día 15
+// de abril, julio y octubre). Hay que revisar la de enero cada año, cuando la AEAT publica el calendario.
 // Desde 2027 el pago a cuenta es del 19 % y la cuota, del 31,6 % de la base (MEI del 1 %).
 
 export const REPARTO_JS = String.raw`function fiscalyxTrimestre(hoy){
   var M=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
   var N=["primer","segundo","tercer","cuarto"];
-  function habil(d){var r=new Date(d.getTime());if(r.getDay()===6)r.setDate(r.getDate()+2);if(r.getDay()===0)r.setDate(r.getDate()+1);return r}
   var dia=new Date(hoy.getFullYear(),hoy.getMonth(),hoy.getDate()),a=dia.getFullYear();
-  var l=[[a-1,3,habil(new Date(a,0,30))],[a,0,habil(new Date(a,3,20))],[a,1,habil(new Date(a,6,20))],[a,2,habil(new Date(a,9,20))],[a,3,habil(new Date(a+1,0,30))]];
+  var l=[[a-1,3,new Date(a,0,27)],[a,0,new Date(a,3,15)],[a,1,new Date(a,6,15)],[a,2,new Date(a,9,15)],[a,3,new Date(a+1,0,27)]];
   var q=l.filter(function(x){return x[2]>=dia})[0],i=q[1]*3,s=M[(i+3)%12];
   return{lleno:"De "+M[i]+" a "+M[i+2],cierre:"Primeros de "+s,aviso:"Antes del 15 de "+s,limite:q[2].getDate()+" de "+M[q[2].getMonth()],nombre:N[q[1]]+" trimestre de "+q[0],pago:q[0]>=2027?0.19:0.2}
 }

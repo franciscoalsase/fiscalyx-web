@@ -149,9 +149,11 @@ export default function Calendario2027() {
 
       <h2>Si pagas por domiciliación</h2>
       <p>
-        Si quieres que el pago se cargue en tu cuenta el último día, la declaración se presenta unos días antes del
-        final del plazo. En los trimestres ordinarios suele ser hasta el día 15. Si no domicilias, puedes presentar
-        hasta el último día y pagar con el número de referencia del banco.
+        Hay que presentar antes: en 2027, el 303 y el 130 se domicilian hasta el <strong>27 de enero</strong>, el{" "}
+        <strong>15 de abril</strong>, el <strong>15 de julio</strong> y el <strong>15 de octubre</strong>, según los{" "}
+        <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/plazos-presentacion-autoliquidaciones-domiciliacion-bancaria.html">plazos
+        de la Agencia Tributaria</a>. El cargo llega a tu cuenta el último día del plazo general. Si no domicilias,
+        puedes presentar hasta ese día y pagar con el número de referencia del banco.
       </p>
 
       <h2>Qué modelos te tocan</h2>

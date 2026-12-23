@@ -205,7 +205,8 @@ export default function Modelo130() {
       <h2>Plazos</h2>
       <p>
         Los mismos que el IVA: del 1 al 20 de abril, julio y octubre, y hasta el 30 de enero el del cuarto trimestre.
-        En 2027 ese último pasa al 1 de febrero, porque el 30 de enero cae en sábado. Todas las fechas, en el{" "}
+        En 2027 ese último pasa al 1 de febrero, porque el 30 de enero cae en sábado. Si
+        domicilias el pago, acaban antes: el 27 de enero y el 15 de abril, julio y octubre. Todas las fechas, en el{" "}
         <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
       </p>
 

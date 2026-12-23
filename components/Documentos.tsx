@@ -38,7 +38,7 @@ export function AvisoTrimestre() {
         </tfoot>
       </table>
       <p className="documento-nota">
-        Si nos pasas antes del día 15 la factura de la impresora (290 € más IVA), el 303 baja {eur(290 * 0.21)}.
+        Si nos pasas antes del día 13 la factura de la impresora (290 € más IVA), el 303 baja {eur(290 * 0.21)}.
       </p>
       <span className="nota-mano" aria-hidden="true">sin sorpresas el día 20</span>
       <figcaption className="nota-ejemplo">

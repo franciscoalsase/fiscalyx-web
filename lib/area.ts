@@ -44,12 +44,20 @@ const nombres: [RegExp, string][] = [
 
 const modelos = (titulo: string) => (titulo.match(/\b\d{3}\b/g) ?? []).join(", ").replace(/, (\d+)$/, " y $1");
 
-// f: fecha, n: nombre, m: modelos, p: qué necesitamos, s: solo a algunos, q: a autónomo, sociedad o ambos, v: fecha prevista
+// Último día para domiciliar el 303 y el 130 (AEAT, plazos de 2027).
+const domiciliar: Record<string, string> = {
+  "2027-02-01": "2027-01-27",
+  "2027-04-20": "2027-04-15",
+  "2027-07-20": "2027-07-15",
+  "2027-10-20": "2027-10-15",
+};
+
+// f: fecha, d: último día para domiciliar, n: nombre, m: modelos, p: qué necesitamos, s: solo a algunos, q: a autónomo, sociedad o ambos, v: fecha prevista
 export const fechasArea = plazos.map((x) => {
   const regla = pide.find(([r]) => r.test(x.titulo));
   const nombre = nombres.find(([r]) => r.test(x.titulo));
   if (!regla || !nombre) throw new Error(`Falta el texto de «${x.titulo}» en lib/area.ts`);
-  return { f: x.fecha, n: nombre[1], m: modelos(x.titulo), p: regla[1], s: regla[2] ? 1 : 0, q: x.para.map((q) => q[0]).join(""), v: /previsto/.test(x.titulo) ? 1 : 0 };
+  return { f: x.fecha, n: nombre[1], m: modelos(x.titulo), p: regla[1], d: (/303/.test(x.titulo) && domiciliar[x.fecha]) || "", s: regla[2] ? 1 : 0, q: x.para.map((q) => q[0]).join(""), v: /previsto/.test(x.titulo) ? 1 : 0 };
 });
 
 const AREA_JS = String.raw`function fiscalyxFechas(hoy,quien,datos){
@@ -57,12 +65,14 @@ const AREA_JS = String.raw`function fiscalyxFechas(hoy,quien,datos){
   var D=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
   var dia=new Date(hoy.getFullYear(),hoy.getMonth(),hoy.getDate());
   function fecha(t){var a=t.split("-");return new Date(+a[0],a[1]-1,+a[2])}
+  function cuando(x){return x.d&&fecha(x.d)>=dia?fecha(x.d):fecha(x.f)}
+  function pide(x){var f=fecha(x.f);return x.p+(x.d&&fecha(x.d)>=dia?" Es el último día para domiciliar; sin domiciliar, hasta el "+f.getDate()+" de "+M[f.getMonth()]+".":"")}
   var v=datos.filter(function(x){return x.q.indexOf(quien)>=0&&fecha(x.f)>=dia});
   if(!v.length)return{grande:"",lista:"",resto:"",n:0};
-  var g=v.filter(function(x){return !x.s})[0]||v[0],f=fecha(g.f),q=Math.round((f-dia)/864e5);
+  var g=v.filter(function(x){return !x.s})[0]||v[0],f=cuando(g),q=Math.round((f-dia)/864e5);
   var faltan=q===0?"Es hoy":q===1?"Es mañana":"Quedan "+q+" días";
-  var grande='<p class="area-dia"><span>'+f.getDate()+'</span> '+M[f.getMonth()]+'</p><div class="area-dato"><p class="area-faltan">'+faltan+(g.v?" (fecha prevista)":"")+'</p><h3>'+g.n+'</h3><p><strong>Qué necesitamos de ti.</strong> '+g.p+'</p></div>';
-  function fila(x){var d=fecha(x.f);return '<li><span class="area-cuando">'+d.getDate()+' '+M[d.getMonth()].slice(0,3)+(d.getFullYear()!==dia.getFullYear()&&d.getFullYear()>2027?" "+d.getFullYear():"")+'</span><div><strong>'+x.n+'</strong><span class="area-pide">'+(x.s?"Solo si te toca. ":"")+(x.v?"Fecha prevista. ":"")+x.p+'</span></div><span class="area-modelo">'+(x.m?(x.m.length>3?"Modelos ":"Modelo ")+x.m:"")+'</span></li>'}
+  var grande='<p class="area-dia"><span>'+f.getDate()+'</span> '+M[f.getMonth()]+'</p><div class="area-dato"><p class="area-faltan">'+faltan+(g.v?" (fecha prevista)":"")+'</p><h3>'+g.n+'</h3><p><strong>Qué necesitamos de ti.</strong> '+pide(g)+'</p></div>';
+  function fila(x){var d=cuando(x);return '<li><span class="area-cuando">'+d.getDate()+' '+M[d.getMonth()].slice(0,3)+(d.getFullYear()!==dia.getFullYear()&&d.getFullYear()>2027?" "+d.getFullYear():"")+'</span><div><strong>'+x.n+'</strong><span class="area-pide">'+(x.s?"Solo si te toca. ":"")+(x.v?"Fecha prevista. ":"")+pide(x)+'</span></div><span class="area-modelo">'+(x.m?(x.m.length>3?"Modelos ":"Modelo ")+x.m:"")+'</span></li>'}
   var o=v.filter(function(x){return x!==g});
   return{grande:grande,lista:o.slice(0,4).map(fila).join(""),resto:o.slice(4).map(fila).join(""),n:o.length-4};
 }`;

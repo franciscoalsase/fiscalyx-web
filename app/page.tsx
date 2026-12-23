@@ -146,7 +146,7 @@ export default function Inicio() {
                 </li>
                 <li className="fx-fecha" data-fecha="">
                   <h3 data-tri="limite">{t.limite}</h3>
-                  <p>Lo presentamos con tu visto bueno y te mandamos el justificante.</p>
+                  <p>Último día para domiciliar. Lo presentamos antes, con tu visto bueno, y te mandamos el justificante.</p>
                 </li>
               </ol>
             </div>

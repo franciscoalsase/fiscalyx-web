@@ -88,7 +88,7 @@ export default function CierreAnoAutonomos() {
             </tr>
             <tr>
               <th scope="row">Modelos 303, 130 y 390</th>
-              <td>1 de febrero de 2027</td>
+              <td>1 de febrero de 2027, o 27 de enero si domicilias</td>
               <td>Cuarto trimestre y resumen anual del IVA</td>
             </tr>
           </tbody>
@@ -169,6 +169,7 @@ export default function CierreAnoAutonomos() {
         <li>
           <strong>Hasta el 1 de febrero de 2027:</strong> modelos 303 y 130 del cuarto trimestre, el 390 con el resumen
           del IVA del año, y el 190 y el 180 si presentaste el 111 o el 115. El 30 de enero cae en sábado.
+          Si domicilias el pago, el 303 y el 130 se presentan hasta el 27 de enero.
         </li>
         <li>
           <strong>Hasta el 1 de marzo:</strong> el 347, si con un mismo cliente o proveedor pasaste de 3.005,06 € en el
