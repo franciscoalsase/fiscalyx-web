@@ -38,6 +38,7 @@ const incluye = [
   { t: "Impuesto sobre Sociedades", d: "El modelo 200, preparado con el cierre del año ya revisado contigo." },
   { t: "Cuentas anuales", d: "Las formulamos, preparamos el acta de la junta y las depositamos en el Registro Mercantil." },
   { t: "Un asesor asignado", d: "WhatsApp directo, respuesta en 24 horas laborables y una llamada antes de cada trimestre." },
+  { t: "Tu área de cliente", d: "Tus documentos, tus próximas fechas y tu programa de facturas, en una página." },
   { t: "Una reunión al mes", d: "Si la pides, vemos por videollamada cómo va la sociedad: ingresos, gastos, tesorería y lo que conviene hacer." },
 ];
 

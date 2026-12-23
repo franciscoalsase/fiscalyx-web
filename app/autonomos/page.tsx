@@ -27,6 +27,7 @@ const trato = [
   { t: "Una llamada antes de cada trimestre", d: "Quince minutos para saber cuánto vas a pagar." },
   { t: "WhatsApp con tu asesor", d: "La misma persona, en 24 horas laborables. Y una reunión al mes, si la pides." },
   { t: "Tu programa de facturas, puesto", d: "Lo elegimos contigo y hacemos juntos la primera." },
+  { t: "Tu área de cliente", d: "Tus facturas, tus documentos y tus próximas fechas, en una página." },
   { t: "Altas y cuota de autónomo", d: "Las gestionamos y revisamos tu cuota para evitar regularizaciones." },
   { t: "Cartas de Hacienda explicadas", d: "Nos la reenvías y te decimos qué hacer." },
 ];

@@ -29,6 +29,9 @@ export function Cabecera({ actual, portada = false }: { actual?: string; portada
 
         <div className="cabecera-acciones">
           {portada && <Pausa clase="pausa-ancha" />}
+          <Link href="/area-cliente/" className="cabecera-area" aria-current={actual === "/area-cliente/" ? "page" : undefined}>
+            Área de cliente
+          </Link>
           <Link href="/empezar/" className="boton boton-principal boton-pequeno">
             Empezar<span className="visualmente-oculto"> con Fiscalyx</span>
           </Link>
@@ -43,6 +46,9 @@ export function Cabecera({ actual, portada = false }: { actual?: string; portada
                   {e.label}
                 </Link>
               ))}
+              <Link href="/area-cliente/" aria-current={actual === "/area-cliente/" ? "page" : undefined}>
+                Área de cliente
+              </Link>
               <Link href="/empezar/">Empezar<span className="visualmente-oculto"> con Fiscalyx</span></Link>
             </nav>
           </details>

@@ -135,6 +135,9 @@ export function Pie({
             <li>
               <Link href="/quienes-somos/">Quiénes somos</Link>
             </li>
+            <li>
+              <Link href="/area-cliente/">Área de cliente</Link>
+            </li>
           </ul>
         </div>
 
