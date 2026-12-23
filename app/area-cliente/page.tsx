@@ -45,17 +45,18 @@ export default function AreaCliente() {
           </div>
           <div className="area-puerta area-puerta-documentos">
             <h2>Mis documentos</h2>
-            <p>Mándanos lo que haga falta y descarga tus impuestos ya presentados.</p>
-            <details>
-              <summary className="boton">Abrir mis documentos</summary>
-              <p>
-                Entra con tu enlace personal, el que te mandamos al empezar: es solo tuyo y siempre el mismo. ¿No lo tienes?{" "}
-                <a href={whatsappLink("Hola, soy cliente y necesito mi enlace de documentos.")} target="_blank" rel="nofollow noopener noreferrer">
-                  Pídenoslo por WhatsApp
-                </a>{" "}
-                o manda los documentos a <a href={`mailto:${site.email}`}>{site.email}</a>.
-              </p>
-            </details>
+            <p>
+              Mándanos facturas y papeles, o pídenos copia de un impuesto ya presentado. También por{" "}
+              <a href={`mailto:${site.email}`}>correo</a>.
+            </p>
+            <a
+              className="boton"
+              href={whatsappLink("Hola, soy cliente. Os mando un documento: ")}
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+            >
+              Mandar un documento
+            </a>
           </div>
           <div className="area-puerta area-puerta-carta">
             <h2>Me ha llegado una carta</h2>

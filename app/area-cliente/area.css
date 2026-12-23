@@ -7,7 +7,7 @@ body:has(> .area), body:has(.area) { padding-bottom: 0; }
 .area-puerta { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; padding: clamp(1.75rem, 3vw, 3rem) var(--margen); min-height: clamp(0px, 24vw, 21rem); }
 .area-puerta h2 { font-family: var(--titular); font-weight: 400; font-size: clamp(1.9rem, 2.7vw, 2.75rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0; color: inherit; }
 .area-puerta p { margin: 0; max-width: 30ch; font-size: 1.0625rem; line-height: 1.45; color: inherit; }
-.area-puerta > .boton, .area-puerta > details { margin-top: auto; }
+.area-puerta > .boton { margin-top: auto; }
 .area-puerta p a { color: inherit; font-weight: 600; }
 .area-puerta-facturas { background: var(--tinta); color: #fff; }
 .area-puerta-facturas .boton { background: var(--salmon); color: var(--tinta); }
@@ -15,10 +15,6 @@ body:has(> .area), body:has(.area) { padding-bottom: 0; }
 .area-puerta-documentos .boton, .area-puerta-carta .boton { background: var(--tinta); color: #fff; }
 .area-puerta-carta { background: var(--banda); color: var(--tinta); }
 .area-puerta .boton:hover { background: #fff; color: var(--tinta); }
-.area-puerta summary { list-style: none; cursor: pointer; display: inline-flex; }
-.area-puerta summary::-webkit-details-marker { display: none; }
-.area-puerta details p { margin-top: 0.9rem; max-width: 34ch; }
-.area-puerta details a { color: inherit; font-weight: 600; }
 
 .area-fechas-cabeza { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.25rem 2rem; }
 .area-fechas-cabeza h2 { margin: 0; }
@@ -58,7 +54,7 @@ body:has(> .area), body:has(.area) { padding-bottom: 0; }
 @media (max-width: 860px) {
   .area-puertas { grid-template-columns: minmax(0, 1fr); }
   .area-puerta { min-height: 0; padding-block: 1.75rem; }
-  .area-puerta > .boton, .area-puerta > details { margin-top: 0.4rem; }
+  .area-puerta > .boton { margin-top: 0.4rem; }
   .area-puerta p { max-width: 38ch; }
   .area-grande { grid-template-columns: minmax(0, 1fr); }
   .area-quien { width: 100%; }
