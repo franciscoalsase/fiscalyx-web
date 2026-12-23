@@ -15,7 +15,7 @@ export default function GestoriaElche() {
     <PaginaLocal
       zona="Elche"
       titulo="Gestoría en Elche para autónomos y empresas"
-      entradilla="Llevamos los impuestos y la contabilidad de autónomos y sociedades de Elche, también de los que venden fuera de España: calzado, componentes, textil o comercio por internet. Online, con cuota fija y el mismo asesor todo el año."
+      entradilla="Asesoría fiscal y contable para autónomos y sociedades de Elche, también de los que venden fuera de España: calzado, componentes, textil o comercio por internet. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Torrellano", "El Altet", "Santa Pola", "Crevillent", "Aspe", "Elda", "Petrer"]}
       areaServida={["Elche", "Baix Vinalopó", "Provincia de Alicante"]}
       intro={

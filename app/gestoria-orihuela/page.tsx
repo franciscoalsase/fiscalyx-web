@@ -15,7 +15,7 @@ export default function GestoriaOrihuela() {
     <PaginaLocal
       zona="Orihuela"
       titulo="Gestoría en Orihuela, de la huerta a la costa"
-      entradilla="Llevamos los impuestos y la contabilidad de autónomos, agricultores y sociedades de Orihuela, sus pedanías y Orihuela Costa. Online, con cuota fija y el mismo asesor todo el año."
+      entradilla="Asesoría fiscal y contable para autónomos, agricultores y sociedades de Orihuela, sus pedanías y Orihuela Costa. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["Orihuela Costa", "La Murada", "La Aparecida", "Desamparados", "Bigastro", "Jacarilla", "Redován", "Callosa de Segura"]}
       areaServida={["Orihuela", "Orihuela Costa", "Vega Baja del Segura"]}
       intro={

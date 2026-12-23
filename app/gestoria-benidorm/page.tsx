@@ -15,7 +15,7 @@ export default function GestoriaBenidorm() {
     <PaginaLocal
       zona="Benidorm"
       titulo="Gestoría en Benidorm para hostelería, comercio y autónomos"
-      entradilla="Llevamos los impuestos y la contabilidad de autónomos y sociedades de Benidorm y la Marina Baixa: bares, restaurantes, alojamientos, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
+      entradilla="Asesoría fiscal y contable para autónomos y sociedades de Benidorm y la Marina Baixa: bares, restaurantes, alojamientos, comercio y servicios. Online, con cuota fija y el mismo asesor todo el año."
       municipios={["L'Alfàs del Pi", "La Nucía", "Finestrat", "Villajoyosa", "Altea", "Polop", "Callosa d'en Sarrià"]}
       areaServida={["Benidorm", "Marina Baixa", "Provincia de Alicante"]}
       intro={

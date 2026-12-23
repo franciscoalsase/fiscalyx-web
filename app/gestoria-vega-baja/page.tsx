@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PaginaLocal } from "@/components/PaginaLocal";
 import { SeccionAyudas } from "@/components/SeccionAyudas";
+import { prices } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gestoría online en la Vega Baja",
@@ -15,7 +16,7 @@ export default function GestoriaVegaBaja() {
     <PaginaLocal
       zona="la Vega Baja"
       titulo="Tu gestoría en la Vega Baja, de Orihuela a Torrevieja"
-      entradilla="Somos de aquí. Llevamos los impuestos y la contabilidad de autónomos y sociedades de la Vega Baja, y la Renta de quienes invierten en criptomonedas, con cuota fija y un asesor que conoce la comarca."
+      entradilla="Somos de aquí. Asesoría fiscal y contable para autónomos y sociedades de la Vega Baja, y Renta para quienes invierten en criptomonedas, con cuota fija y un asesor que conoce la comarca."
       municipios={["Orihuela", "Torrevieja", "Callosa de Segura", "Almoradí", "Pilar de la Horadada", "Rojales", "Guardamar del Segura", "Cox", "Redován", "Catral", "Dolores", "Albatera"]}
       areaServida={["Vega Baja del Segura", "Orihuela", "Torrevieja", "Callosa de Segura", "Almoradí", "Pilar de la Horadada"]}
       intro={
@@ -130,6 +131,10 @@ export default function GestoriaVegaBaja() {
         </SeccionAyudas>
       }
       preguntas={[
+        {
+          p: "Busco gestoría en Callosa de Segura, Almoradí o Cox. ¿Me lleváis?",
+          r: `Sí. Trabajamos en Callosa de Segura desde hace años y llevamos autónomos y sociedades de toda la comarca: Almoradí, Cox, Redován, Rafal, Catral, Dolores, Albatera, Bigastro o Rojales. Autónomos por ${prices.autonomoMes} € al mes más IVA, con tu Renta incluida, y sociedades desde ${prices.sociedadMes} € al mes más IVA.`,
+        },
         {
           p: "¿Hay ayudas para abrir un negocio en la Vega Baja?",
           r: "Depende del municipio y del año: las sacan los ayuntamientos y la Cámara de Comercio de Orihuela, con plazos cortos. Si nos cuentas qué vas a abrir y dónde, te decimos qué hay abierto y cómo encaja en tus impuestos.",

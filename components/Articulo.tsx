@@ -213,7 +213,7 @@ export function Articulo({
           </div>
         </article>
       </main>
-      {cripto ? (
+      {cripto && llamada !== cta ? (
         <Pie cierre contacto="/empezar/?plan=cripto" boton={botonCripto} botonCorto={`Cripto desde ${prices.cripto[0].tiers[0].price}`} />
       ) : (
         <Pie cierre />

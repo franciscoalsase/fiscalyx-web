@@ -173,7 +173,7 @@ export function PaginaLocal({
         <section className="seccion seccion-banda" aria-labelledby="local-servicios">
           <div className="contenedor">
             <div className="cabeza-seccion">
-              <h2 id="local-servicios">Servicios y cuotas</h2>
+              <h2 id="local-servicios">Asesoría para autónomos y sociedades en {zona}: cuotas</h2>
             </div>
             <ul className="carta">
               <li>
