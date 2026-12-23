@@ -83,7 +83,7 @@ tr.res td {{ font-weight: 700; border-bottom: none; }}
 <li>Presentamos los dos modelos y te mandamos los justificantes con su código seguro de verificación.</li>
 <li>El día 20 Hacienda carga el importe en tu cuenta domiciliada.</li>
 </ol>
-<p class="firma"><b>Francisco Seva Soriano</b><span>Economista colegiado n.º 4174 del Colegio de Economistas de Alicante</span></p>
+<p class="firma"><b>Fiscalyx</b><span>Economistas colegiados</span></p>
 <div class="pie"><span>Modelo del aviso que enviamos antes de cada trimestre.</span><span>fiscalyx.com</span></div>
 </body></html>"""
 
