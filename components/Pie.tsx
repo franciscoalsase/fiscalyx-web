@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site, whatsappLink } from "@/lib/site";
 import { Logo } from "@/components/Logo";
+import { Acreditaciones } from "@/components/Acreditaciones";
 
 export function Pie({
   contacto = "/empezar/",
@@ -52,6 +53,7 @@ export function Pie({
       </a>
     </nav>
     <footer className="pie">
+      <Acreditaciones />
       <div className="contenedor">
         <div>
           <Link href="/" className="marca" aria-label="Fiscalyx, ir al inicio">

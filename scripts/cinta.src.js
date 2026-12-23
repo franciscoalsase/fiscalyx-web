@@ -44,6 +44,7 @@ function monta(sec) {
       var P = [[GASTO, 0.13], [IVA, 0.15], [IRPF, 0.13], [CUOTA, 0.1], [TINTA, 0.49]], a = 0, abre = s * (tumba ? 1.25 : 2.1), d = c - abre;
       grupos = P.map(function (p) { var w = p[1], g = [p[0], a, a + w, [[-60, c, s * 0.8, 0.5], [L * 0.32, c, s, 1], [L * 0.6, c, s * 0.8, 1], [L * 0.98, d + abre * 2 * (a * 0.86 + w * 0.4) + a * s * 0.3, w * s * 0.95, 0], [L + 40, d + abre * 2 * (a * 0.86 + w * 0.4) + a * s * 0.3, w * s * 0.95, 0]]]; a += w; return g; });
     } else if (tipo === 'trenza') {
+      N = tumba ? 40 : 96; // son dos cintas completas: con la mitad de hilos pesan como una
       grupos = [[TINTA, 0, 1, [[-60, c - s * 0.7, s * 0.6, 0.6], [L * 0.3, c + s * 0.55, s * 0.62, 1], [L * 0.68, c - s * 0.6, s * 0.62, 1], [L + 40, c + s * 0.6, s * 0.6, 0.7]]],
         [IRPF, 0, 1, [[-60, c + s * 0.8, s * 0.4, 0.6], [L * 0.3, c - s * 0.55, s * 0.42, 1], [L * 0.68, c + s * 0.7, s * 0.42, 1], [L + 40, c - s * 0.7, s * 0.4, 0.7]]]];
     } else if (tipo === 'une') {
@@ -62,7 +63,7 @@ function monta(sec) {
 
   function pinta(t, frente) {
     x.clearRect(0, 0, W, H);
-    var L = tumba ? W : H, paso = tumba ? 7 : 9;
+    var L = tumba ? W : H, paso = 9;
     x.lineWidth = tumba || W < 780 ? 0.6 : 0.8; x.lineJoin = 'round';
     grupos.forEach(function (g) {
       var E = g[3], fin = Math.min(g[4] || L + 2, frente);
@@ -82,11 +83,15 @@ function monta(sec) {
     });
   }
 
-  var fase = semilla % 7;
+  var fase = semilla % 7, lentos = 0;
   function cuadro(ahora) {
     if (!ini) ini = ahora;
     var p = Math.min(1, (ahora - ini) / 2600), q = 1 - Math.pow(1 - p, 3);
+    var antes = performance.now();
     pinta(fase + q * 1.1, p >= 1 ? 1e9 : (tumba ? W : H) * 1.45 * Math.min(1, 1 - Math.pow(1 - Math.min(1, p * 1.6), 2)));
+    // Si el móvil no llega, mejor quieta que a tirones: se pinta entera y listo.
+    if (performance.now() - antes > 16) lentos++;
+    if (p < 1 && lentos > 5) ini = -1e9;
     if (p < 1) requestAnimationFrame(cuadro); else vivo = 2;
   }
   function empieza() { if (vivo) return; vivo = 1; if (calma) { vivo = 2; pinta(fase + 1.1, 1e9); } else requestAnimationFrame(cuadro); }
