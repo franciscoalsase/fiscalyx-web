@@ -26,6 +26,7 @@ const script = `(function(){
     var ul=document.getElementById("pc-extras"); ul.innerHTML="";
     extras.forEach(function(x){var li=document.createElement("li");li.textContent=x;ul.appendChild(li)});
     document.getElementById("pc-extras-bloque").hidden=!extras.length;
+    document.getElementById("pc-pedir").href="/empezar/?plan=cripto&tramo="+nivel+(f.elements.m721.checked?"&m721=1":"")+(anios!=="0"?"&anios="+anios:"")+"#tus-datos";
   }
   function en(e){if(e.target&&e.target.closest&&e.target.closest("#presupuesto-cripto"))calc()}
   document.addEventListener("change",en);document.addEventListener("input",en);
@@ -109,7 +110,7 @@ export function PresupuestoCripto() {
           </p>
           <ul id="pc-extras" className="pc-extras"></ul>
         </div>
-        <a className="boton boton-principal" href="#contacto" style={{ marginTop: "1.5rem" }}>
+        <a id="pc-pedir" className="boton boton-principal" href="/empezar/?plan=cripto#tus-datos" style={{ marginTop: "1.5rem" }}>
           Pedir este presupuesto por escrito
         </a>
       </div>

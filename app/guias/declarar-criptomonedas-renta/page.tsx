@@ -298,8 +298,7 @@ export default function DeclararCriptoRenta() {
 
       <h2>Cuándo se presenta</h2>
       <p>
-        Las operaciones de 2026 se declaran en la campaña de la Renta de 2027, que normalmente va de principios de abril
-        al 30 de junio. Si tienes muchas operaciones, no lo dejes para junio: reconstruir el historial y revisar las
+        Las operaciones de 2026 se declaran en la campaña de la Renta de 2027, que va del 6 de abril al 30 de junio. Si tienes muchas operaciones, no lo dejes para junio: reconstruir el historial y revisar las
         transferencias entre plataformas lleva tiempo.
       </p>
     </Articulo>

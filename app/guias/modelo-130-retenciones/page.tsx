@@ -98,7 +98,8 @@ export default function Modelo130() {
         </li>
       </ul>
       <p>
-        El cuarto trimestre de 2026, que se presenta en enero de 2027, sigue al 20 %.
+        El cuarto trimestre de 2026, que se presenta en enero de 2027, sigue al 20 %. Lo que cambia en el IVA y en la
+        cuota está en <Link href="/guias/cambios-autonomos-2027/">Qué cambia para los autónomos en 2027</Link>.
       </p>
 
       <h2>Cuándo no tienes que presentar el 130</h2>

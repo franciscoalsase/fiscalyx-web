@@ -318,7 +318,7 @@ export default function Autonomos() {
               <h2 id="preguntas-aut">Dudas de autónomos antes de empezar</h2>
             </div>
             <Preguntas lista={preguntas} />
-            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "gastos-deducibles-autonomos", "renta-autonomos", "cuota-autonomos-2027", "programas-facturacion-gratis-autonomos", "factura-electronica-verifactu", "requerimiento-hacienda"]} />
+            <GuiasRelacionadas slugs={["darse-de-alta-autonomo", "cambios-autonomos-2027", "gastos-deducibles-autonomos", "renta-autonomos", "cuota-autonomos-2027", "programas-facturacion-gratis-autonomos", "factura-electronica-verifactu", "requerimiento-hacienda"]} />
             <p style={{ marginTop: "2rem" }}>
               ¿Tienes una sociedad? <Link href="/sociedades/">Mira el plan de sociedades</Link>.
             </p>

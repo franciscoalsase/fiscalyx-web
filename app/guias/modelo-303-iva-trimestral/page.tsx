@@ -202,6 +202,11 @@ export default function Modelo303() {
         Si lo pagas domiciliado, el plazo para presentarlo termina unos días antes, normalmente el día 15. Todas las
         fechas, en el <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
       </p>
+      <p>
+        Si en 2026 no pasas de 85.000 €, en marzo de 2027 puedes pedir declarar el IVA una sola vez al año, con tres pagos
+        a cuenta. A quién le conviene, en <Link href="/guias/cambios-autonomos-2027/">Qué cambia para los autónomos en
+        2027</Link>.
+      </p>
 
       <h2>Si sale a devolver o a cero</h2>
       <p>

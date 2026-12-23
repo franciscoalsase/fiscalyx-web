@@ -86,14 +86,15 @@ export default function Calendario2027() {
         </table>
       </div>
       <p className="nota-tabla">
-        Fechas calculadas con las reglas generales. La Agencia Tributaria publica el calendario oficial de 2027 a
-        finales de año: si cambia algo, actualizamos esta tabla.
+        Fechas calculadas con las reglas generales y revisadas el 23 de diciembre de 2026, con el calendario de 2027 de la
+        Agencia Tributaria ya publicado. Si cambia algo, actualizamos esta tabla.
       </p>
 
       <h2>Dos decisiones para marzo de 2027</h2>
       <p>
         El Real Decreto-ley 43/2026, convalidado el 22 de diciembre de 2026, abre durante marzo de 2027 dos opciones
-        con efectos desde el 1 de enero, que se piden con una declaración censal:
+        con efectos desde el 1 de enero, que se piden con una declaración censal. A quién le conviene cada una lo contamos en{" "}
+        <Link href="/guias/cambios-autonomos-2027/">Qué cambia para los autónomos en 2027</Link>:
       </p>
       <ul>
         <li>

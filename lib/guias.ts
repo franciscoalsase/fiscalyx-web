@@ -8,6 +8,13 @@ export type Guia = {
 
 export const guias: Guia[] = [
   {
+    slug: "cambios-autonomos-2027",
+    titulo: "Qué cambia para los autónomos en 2027",
+    resumen: "IVA una vez al año, modelo 130 al 19 %, la cuota nueva y VeriFactu en 2028: qué cambia y qué tienes que decidir en marzo.",
+    tema: "Autónomos",
+    fecha: "diciembre de 2026",
+  },
+  {
     slug: "programas-facturacion-gratis-autonomos",
     titulo: "Programas de facturación gratis para autónomos",
     resumen: "Cuáles son gratis, hasta cuántas facturas llegan, cuáles cumplen VeriFactu y a cuál pasar si te quedas corto.",

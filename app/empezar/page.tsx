@@ -79,6 +79,9 @@ const script = `(function(){
   function inicio(){
     var q=(location.search.match(/[?&]plan=(autonomo|sociedad|cripto)/)||[])[1];
     var r=q&&document.querySelector("#alta input[name=plan][value="+q+"]"); if(r) r.checked=true;
+    var tr=(location.search.match(/[?&]tramo=([0-3])/)||[])[1]; if(q==="cripto"&&tr) document.getElementById("operaciones").value=tr;
+    var ex=[]; if(/[?&]m721=1/.test(location.search)) ex.push("presentar el Modelo 721"); if(/[?&]anios=/.test(location.search)) ex.push("revisar años anteriores sin declarar");
+    if(ex.length){ var te="También necesitas "+ex.join(" y ")+"."; document.getElementById("alta-reparto").value=te; document.getElementById("traido-texto").textContent=te; document.getElementById("traido").hidden=false; }
     var h=location.hash.match(/^#f=(\\d{1,6})&g=(\\d{1,6})(&r=1)?$/);
     if(h){
       var t="Facturas "+eur(+h[1])+" y gastas "+eur(+h[2])+" al trimestre"+(h[3]?", con retención del 15 %":"")+".";
@@ -226,7 +229,7 @@ export default function Empezar() {
                 <a href={`mailto:${site.email}`}>{site.email}</a>.
               </p>
 
-              <div>
+              <div className="alta-enviar">
                 <button className="boton boton-principal" type="submit">
                   Quiero este presupuesto
                 </button>

@@ -54,7 +54,8 @@ export default function CuotaAutonomos2027() {
       <p>
         El Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre y convalidado por el Congreso el 22,
         mantiene en 2027 los tramos y las bases mínimas de 2026. Lo que sube es el mecanismo de equidad
-        intergeneracional (MEI), del 0,90 % al 1 %, y con él tu cuota.
+        intergeneracional (MEI), del 0,90 % al 1 %, y con él tu cuota. El resto de novedades están en{" "}
+        <Link href="/guias/cambios-autonomos-2027/">Qué cambia para los autónomos en 2027</Link>.
       </p>
       <div className="tabla-scroll" tabIndex={0}>
         <table className="tabla tabla-guia">

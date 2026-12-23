@@ -118,17 +118,15 @@ UID:20270630-autonomo-6@fiscalyx.com
 DTSTAMP:20261125T090000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:Último día: Renta de 2026: fin de plazo (previsto)
-DESCRIPTION:Fecha prevista según los años anteriores. La Agencia Tributar
- ia publica las fechas exactas de la campaña en primavera\; si cambian\, a
- ctualizamos este calendario. Con domiciliación\, el plazo acaba unos día
- s antes.\n\nPlazo: Abril a finales de junio.\nMás información: https://w
- ww.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/
+SUMMARY:Último día: Renta de 2026: fin de plazo
+DESCRIPTION:La campaña empieza el 6 de abril. Con domiciliación\, el plaz
+ o acaba unos días antes.\n\nPlazo: 6 de abril al 30 de junio.\nMás infor
+ mación: https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/
 URL:https://www.fiscalyx.com/guias/calendario-fiscal-autonomos-2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Quedan 5 días: Renta de 2026: fin de plazo (previsto)
+DESCRIPTION:Quedan 5 días: Renta de 2026: fin de plazo
 TRIGGER:-P5D
 END:VALARM
 END:VEVENT

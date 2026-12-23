@@ -5,7 +5,7 @@ import { Articulo } from "@/components/Articulo";
 export const metadata: Metadata = {
   title: "Cierre del año para autónomos: qué hacer antes del 31 de diciembre",
   description:
-    "Lo que un autónomo puede revisar antes de fin de año para pagar lo justo: facturas de diciembre, gastos y amortizaciones, plan de pensiones, base de cotización, donativos y plazos de enero.",
+    "Lo que un autónomo puede revisar antes del 31 de diciembre para pagar lo justo: facturas, gastos, plan de pensiones, base de cotización y plazos de enero.",
   alternates: { canonical: "/guias/cierre-del-ano-autonomos/" },
 };
 

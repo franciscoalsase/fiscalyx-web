@@ -77,9 +77,9 @@
   },
   {
     "fecha": "2027-06-30",
-    "cuando": "Abril a finales de junio",
-    "titulo": "Renta de 2026: fin de plazo (previsto)",
-    "texto": "Fecha prevista según los años anteriores. La Agencia Tributaria publica las fechas exactas de la campaña en primavera; si cambian, actualizamos este calendario. Con domiciliación, el plazo acaba unos días antes.",
+    "cuando": "6 de abril al 30 de junio",
+    "titulo": "Renta de 2026: fin de plazo",
+    "texto": "La campaña empieza el 6 de abril. Con domiciliación, el plazo acaba unos días antes.",
     "para": [
       "autonomo"
     ]

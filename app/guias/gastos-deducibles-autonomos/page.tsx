@@ -112,7 +112,8 @@ export default function GastosDeducibles() {
         Para 2026 es el 10 %, con un máximo de 3.000 € al año, en vez del 5 % y 2.000 € habituales. Lo subió el Real
         Decreto-ley 43/2026, que el Congreso convalidó el 22 de diciembre de 2026. Se aplica en la Renta de 2026, que
         se presenta en 2027, y ya en el pago fraccionado del cuarto trimestre de 2026. Para 2027, si no se prorroga,
-        vuelve al 5 % y 2.000 €.
+        vuelve al 5 % y 2.000 €. Es una de las novedades que repasamos en{" "}
+        <Link href="/guias/cambios-autonomos-2027/">Qué cambia para los autónomos en 2027</Link>.
       </p>
 
       <p>

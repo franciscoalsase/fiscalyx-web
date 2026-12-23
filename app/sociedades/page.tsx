@@ -34,10 +34,9 @@ const anio: MesAnio[] = [
 
 const incluye = [
   { t: "Contabilidad y libros oficiales", d: "Registramos tus facturas y movimientos y legalizamos los libros cada año." },
-  { t: "Impuestos trimestrales", d: "IVA, retenciones y pagos fraccionados: modelos 303, 111, 115 y 202 cuando correspondan." },
+  { t: "Impuestos trimestrales y resúmenes anuales", d: "IVA, retenciones y pagos fraccionados: modelos 303, 111, 115 y 202 cuando correspondan, y los resúmenes del año (390, 190, 180 y 347)." },
   { t: "Impuesto sobre Sociedades", d: "El modelo 200, preparado con el cierre del año ya revisado contigo." },
   { t: "Cuentas anuales", d: "Las formulamos, preparamos el acta de la junta y las depositamos en el Registro Mercantil." },
-  { t: "Resúmenes anuales", d: "Modelos 390, 190, 180 y 347." },
   { t: "Un asesor asignado", d: "WhatsApp directo, respuesta en 24 horas laborables y una llamada antes de cada trimestre." },
   { t: "Una reunión al mes", d: "Si la pides, vemos por videollamada cómo va la sociedad: ingresos, gastos, tesorería y lo que conviene hacer." },
 ];
@@ -52,10 +51,6 @@ const preguntas = [
     r: "Trabajamos con toda España salvo el País Vasco y Navarra, que tienen haciendas forales propias, y Canarias, Ceuta y Melilla, que tienen otro sistema de impuestos indirectos. Si tu domicilio fiscal está en una de esas zonas, te lo decimos antes de empezar para que busques un asesor de allí. La Renta con criptomonedas y el Modelo 721 sí los hacemos para residentes en Canarias, porque su IRPF es el común.",
   },
   {
-    p: "¿Por qué el precio es «desde»?",
-    r: "Porque depende del volumen. El precio de partida es para sociedades con operativa sencilla. Antes de empezar revisamos cuántas facturas y movimientos tienes y te damos una cuota cerrada por escrito.",
-  },
-  {
     p: "¿Podéis constituir la sociedad?",
     r: "Sí. Te ayudamos con los estatutos, el NIF y las altas en Hacienda y la Seguridad Social, con el precio por escrito desde el principio. La notaría y el Registro se pagan aparte. Lo explicamos paso a paso en la página de constituir una sociedad.",
   },
@@ -65,7 +60,7 @@ const preguntas = [
   },
   {
     p: "¿Cuánto paga de Impuesto sobre Sociedades una SL pequeña?",
-    r: "En 2026, si facturó menos de un millón de euros el año anterior, el 19 % por los primeros 50.000 € de base imponible y el 21 % por el resto. Entre uno y diez millones, el 23 %. Las sociedades nuevas pagan el 15 % el primer año con beneficio y el siguiente. Y si dejas el beneficio en la empresa, la reserva de capitalización reduce la base.",
+    r: "En 2026, si facturó menos de un millón de euros el año anterior, el 19 % por los primeros 50.000 € de base imponible y el 21 % por el resto; en 2027 bajan al 17 % y al 20 %. Entre uno y diez millones, el 23 %. Las sociedades nuevas pagan el 15 % el primer año con beneficio y el siguiente. Y si dejas el beneficio en la empresa, la reserva de capitalización reduce la base.",
   },
   {
     p: "¿Qué son los pagos fraccionados de abril, octubre y diciembre?",
@@ -101,8 +96,8 @@ export default function Sociedades() {
             <div>
               <h1 style={{ maxWidth: "17ch" }}>La gestoría de tu sociedad, con un economista <span className="trazo">que la conoce</span></h1>
               <p className="entradilla">
-                Contabilidad, impuestos, Impuesto sobre Sociedades y cuentas anuales de tu SL, desde{" "}
-                {prices.sociedadMes} € al mes. Todo incluido en la cuota y siempre con el mismo asesor.
+                Contabilidad, impuestos y cuentas anuales de tu SL, desde {prices.sociedadMes} € al mes y siempre con el
+                mismo asesor.
               </p>
               <div className="acciones">
                 <a className="boton boton-principal" href="/empezar/?plan=sociedad">
@@ -123,7 +118,7 @@ export default function Sociedades() {
           </div>
         </section>
 
-        <section className="seccion seccion-banda" id="calendario" aria-labelledby="anio-sl">
+        <section className="seccion seccion-banda solo-ancho" id="calendario" aria-labelledby="anio-sl">
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="anio-sl">El año de una sociedad, organizado por nosotros</h2>

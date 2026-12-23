@@ -5,7 +5,7 @@ import { Articulo } from "@/components/Articulo";
 export const metadata: Metadata = {
   title: "Informe de origen de fondos de criptomonedas",
   description:
-    "Cómo justificar ante el banco o el notario el dinero que viene de criptomonedas: qué documentos piden, qué debe llevar el informe de trazabilidad y qué hacer si te retienen una transferencia.",
+    "Cómo justificar ante el banco o el notario el dinero que viene de criptomonedas: qué documentos piden y qué debe llevar el informe de trazabilidad.",
   alternates: { canonical: "/guias/informe-origen-fondos-criptomonedas/" },
 };
 

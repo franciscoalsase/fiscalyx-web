@@ -100,8 +100,7 @@ export default function RentaAutonomos() {
         de noviembre. Si lo domicilias, la presentación tiene que hacerse unos días antes del final de la campaña.
       </p>
       <p>
-        La campaña suele ir de abril a finales de junio. Las fechas exactas de la Renta de 2026 las publica Hacienda en
-        primavera; estarán en el <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
+        La campaña de la Renta de 2026 va del 6 de abril al 30 de junio de 2027. Tienes el resto de fechas en el <Link href="/guias/calendario-fiscal-autonomos-2027/">calendario fiscal de 2027</Link>.
       </p>
 
       <h2>Si te equivocaste en una Renta anterior</h2>

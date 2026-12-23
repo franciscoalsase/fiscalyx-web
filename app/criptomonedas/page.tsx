@@ -4,7 +4,6 @@ import { Preguntas } from "@/components/Preguntas";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { GuiasRelacionadas } from "@/components/GuiasRelacionadas";
-import { FormularioContacto } from "@/components/FormularioContacto";
 import { PresupuestoCripto } from "@/components/PresupuestoCripto";
 import { ExtractoInforme } from "@/components/ExtractoInforme";
 import { prices, whatsappLink } from "@/lib/site";
@@ -18,21 +17,17 @@ export const metadata: Metadata = {
 
 const calendario = [
   {
-    cuando: "Enero de 2026",
-    que: "Empieza a aplicarse la directiva europea DAC8: los exchanges de la UE registran los saldos y las operaciones de sus clientes para comunicarlos en 2027.",
+    cuando: "Durante 2026",
+    que: "Los exchanges de la UE registran tus saldos y operaciones para comunicarlos a Hacienda.",
   },
   {
-    cuando: "Primavera de 2027",
-    que: "Presentas la Renta de 2026: la primera que cubren esos datos.",
+    cuando: "Del 6 de abril al 30 de junio de 2027",
+    que: "Presentas la Renta de 2026, la primera que cubren esos datos.",
     destacado: true,
   },
   {
-    cuando: "Septiembre de 2027",
-    que: "Fecha límite para que los países de la UE se intercambien la información de 2026.",
-  },
-  {
     cuando: "Hasta 2031",
-    que: "Hacienda dispone de cuatro años para revisar esa declaración y compararla con lo que le han enviado.",
+    que: "Hacienda puede revisar esa declaración y compararla con lo que le han enviado.",
   },
 ];
 
@@ -91,8 +86,8 @@ export default function Criptomonedas() {
                 para justificarlo si Hacienda pregunta. El precio, antes de empezar y por escrito.
               </p>
               <div className="acciones">
-                <a className="boton boton-principal" href="/empezar/?plan=cripto">
-                  Empezar<span className="visualmente-oculto"> con tus criptomonedas</span>
+                <a className="boton boton-principal" href="#presupuesto">
+                  Mira tu precio
                 </a>
                 <a
                   className="enlace-sencillo"
@@ -109,23 +104,17 @@ export default function Criptomonedas() {
           </div>
         </section>
 
-        <section className="seccion seccion-banda" aria-labelledby="dac8-titulo">
+        <section className="seccion seccion-banda" id="presupuesto" aria-labelledby="presupuesto-titulo">
           <div className="contenedor">
             <div className="cabeza-seccion">
-              <h2 id="dac8-titulo">Por qué la Renta de 2026 es distinta</h2>
-              <p>
-                Hasta ahora, Hacienda dependía en gran parte de lo que tú declarabas. Con la directiva DAC8 recibirá
-                los datos directamente de las plataformas.
-              </p>
+              <h2 id="presupuesto-titulo">Tu precio en tres preguntas</h2>
+              <p>Marca lo que hiciste en el año y te decimos qué plan te corresponde. Sin dejar tus datos.</p>
             </div>
-            <ol className="linea-tiempo">
-              {calendario.map((h) => (
-                <li key={h.cuando} className={h.destacado ? "destacado" : undefined}>
-                  <span className="cuando">{h.cuando}</span>
-                  <p>{h.que}</p>
-                </li>
-              ))}
-            </ol>
+            <PresupuestoCripto />
+            <p className="carta-nota" style={{ marginTop: "2rem" }}>
+              ¿Prefieres hacer números antes? Usa la <Link href="/calculadora-criptomonedas/">calculadora con FIFO</Link> o
+              lee <Link href="/guias/declarar-criptomonedas-renta/">cómo declarar criptomonedas en la Renta</Link>.
+            </p>
           </div>
         </section>
 
@@ -133,7 +122,7 @@ export default function Criptomonedas() {
           <div className="contenedor">
             <div className="cabeza-seccion">
               <h2 id="servicios-titulo">Qué hacemos y cuánto cuesta</h2>
-              <p>El precio depende del número de operaciones. Te lo confirmamos por escrito antes de empezar.</p>
+              <p>Con el IVA incluido, y por escrito antes de empezar.</p>
             </div>
             <div className="servicios">
               {prices.cripto.map((s) => (
@@ -159,26 +148,28 @@ export default function Criptomonedas() {
               ))}
             </div>
             <p style={{ marginTop: "1.25rem", color: "var(--grafito)", fontSize: "1rem" }}>
-              Precios con el IVA incluido. Si además eres cliente de nuestro plan de autónomos, tu Renta con cripto lleva un {prices.descuentoCripto} % de descuento. Atendemos a residentes de toda España, también de Canarias; solo quedan fuera el País Vasco y Navarra, que tienen su propio IRPF.
+              Si además eres cliente de nuestro plan de autónomos, tu Renta con cripto lleva un {prices.descuentoCripto} % de descuento. Atendemos a residentes de toda España, también de Canarias; solo quedan fuera el País Vasco y Navarra, que tienen su propio IRPF.
             </p>
           </div>
         </section>
 
-        <section className="seccion seccion-banda" id="presupuesto" aria-labelledby="presupuesto-titulo">
+        <section className="seccion seccion-banda" aria-labelledby="dac8-titulo">
           <div className="contenedor">
             <div className="cabeza-seccion">
-              <h2 id="presupuesto-titulo">Tu precio en tres preguntas</h2>
-              <p>Marca lo que hiciste el año pasado y te decimos qué plan te corresponde. Sin dejar tus datos.</p>
+              <h2 id="dac8-titulo">Por qué la Renta de 2026 es distinta</h2>
+              <p>
+                Con la directiva DAC8, Hacienda recibe los datos directamente de las plataformas. Lo explicamos en{" "}
+                <Link href="/guias/dac8-criptomonedas/">qué sabrá Hacienda de tus criptomonedas</Link>.
+              </p>
             </div>
-            <PresupuestoCripto />
-            <p className="carta-nota" style={{ marginTop: "2rem" }}>
-              Si prefieres hacer números antes, tienes la <Link href="/calculadora-criptomonedas/">calculadora con
-              FIFO</Link> para ver la ganancia de cada venta, la guía de{" "}
-              <Link href="/guias/declarar-criptomonedas-renta/">cómo declarar criptomonedas en la Renta</Link> y la de{" "}
-              <Link href="/guias/dac8-criptomonedas/">qué sabrá Hacienda con DAC8</Link>. Si el banco te pide
-              justificar tus fondos, mira <Link href="/guias/informe-origen-fondos-criptomonedas/">el informe de origen
-              de fondos</Link>.
-            </p>
+            <ol className="linea-tiempo">
+              {calendario.map((h) => (
+                <li key={h.cuando} className={h.destacado ? "destacado" : undefined}>
+                  <span className="cuando">{h.cuando}</span>
+                  <p>{h.que}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 
@@ -191,21 +182,8 @@ export default function Criptomonedas() {
             <GuiasRelacionadas slugs={["vender-criptomonedas-fin-de-ano", "impuestos-vender-bitcoin", "binance-hacienda", "regularizar-criptomonedas", "permutas-criptomonedas-fifo", "compensar-perdidas-criptomonedas", "modelo-721", "staking-defi-impuestos", "retirar-dinero-binance-hacienda", "coinbase-hacienda", "bit2me-hacienda", "kraken-hacienda", "bitpanda-hacienda"]} />
           </div>
         </section>
-
-        <section className="seccion" id="contacto" aria-labelledby="contacto-cripto">
-          <div className="contenedor contacto">
-            <div>
-              <h2 id="contacto-cripto">Cuéntanos qué tienes</h2>
-              <p style={{ marginTop: "1rem", color: "var(--grafito)" }}>
-                Qué exchanges usas, cuántas operaciones haces más o menos y de qué años. Te respondemos con un
-                presupuesto en 24 horas laborables.
-              </p>
-            </div>
-            <FormularioContacto temaInicial="cripto" />
-          </div>
-        </section>
       </main>
-      <Pie contacto="/empezar/?plan=cripto" />
+      <Pie contacto="/empezar/?plan=cripto" cierre />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     </>
   );
