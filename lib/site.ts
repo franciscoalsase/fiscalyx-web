@@ -35,6 +35,8 @@ export const prices = {
   autonomoMes: 49,
   sociedadMes: 129,
   nominaMes: 15,
+  // Renta sencilla de un particular, con el IVA incluido. El resto, con presupuesto cerrado.
+  rentaSencilla: 59,
   // Descuento en la Renta con criptomonedas para clientes del plan de autónomos, en %.
   descuentoCripto: 20,
   cripto: [

@@ -88,6 +88,9 @@ export function Pie({
               <Link href="/criptomonedas/">Criptomonedas</Link>
             </li>
             <li>
+              <Link href="/declaracion-renta/">Declaración de la Renta</Link>
+            </li>
+            <li>
               <Link href="/precios/">Precios</Link>
             </li>
             <li>

@@ -170,6 +170,10 @@ export default function Inicio() {
                     <span>desde {prices.sociedadMes} € al mes + IVA</span>
                   </li>
                   <li>
+                    <Link href="/declaracion-renta/">Declaración de la Renta</Link>
+                    <span>desde {prices.rentaSencilla} €, IVA incluido</span>
+                  </li>
+                  <li>
                     <Link href="/criptomonedas/">Renta con criptomonedas</Link>
                     <span>desde {prices.cripto[0].tiers[0].price}, IVA incluido</span>
                   </li>

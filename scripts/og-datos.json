@@ -20,6 +20,14 @@
       "pie": "al mes + IVA, con el cierre del año incluido"
     }
   },
+  "declaracion-renta": {
+    "sub": "La sencilla, con precio cerrado. El resto, con presupuesto por escrito.",
+    "dato": {
+      "pre": "Sencilla",
+      "cifra": "59 €",
+      "pie": "la Renta sencilla, con el IVA incluido"
+    }
+  },
   "criptomonedas": {
     "kicker": "Renta con criptomonedas",
     "sub": "Cálculo con FIFO, presentación y un informe que lo justifica, con precio cerrado antes de empezar.",

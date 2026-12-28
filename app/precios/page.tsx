@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const preguntas = [
   {
     p: "¿Los precios llevan IVA?",
-    r: "Las cuotas de autónomos, sociedades y nóminas, no: hay que sumarles el 21 % de IVA, que normalmente te puedes deducir. Los precios de criptomonedas ya lo llevan.",
+    r: "Las cuotas de autónomos, sociedades y nóminas, no: hay que sumarles el 21 % de IVA, que normalmente te puedes deducir. Los de criptomonedas y los de la Renta ya lo llevan.",
   },
   {
     p: "¿Trabajáis con clientes de cualquier comunidad?",
@@ -39,6 +39,7 @@ const eur = (n: number) => `${n.toLocaleString("es-ES", { useGrouping: "always" 
 
 const puntuales: [string, string, string][] = [
   ["Cambiarte desde otra gestoría", "/cambiar-de-gestoria/", "Sin coste si contratas una cuota"],
+  ["Declaración de la Renta", "/declaracion-renta/", `${prices.rentaSencilla} € la sencilla, IVA incluido; el resto, presupuesto cerrado`],
   ["Renta con criptomonedas", "/criptomonedas/", `Desde ${prices.cripto[0].tiers[0].price}`],
   ["Modelo 721", "/guias/modelo-721/", `${prices.cripto[1].tiers[0].price.replace(/^d/, "D")}, según el número de plataformas`],
   ["Regularizar años anteriores de cripto", "/criptomonedas/", `Diagnóstico de ${prices.cripto[2].tiers[0].price}, descontable`],

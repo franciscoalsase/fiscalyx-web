@@ -15,6 +15,7 @@ const num = (re) => re.exec(siteTs)?.[1];
 const autonomo = num(/autonomoMes:\s*(\d+)/);
 const sociedad = num(/sociedadMes:\s*(\d+)/);
 const precios = [...siteTs.matchAll(/price:\s*"([^"]+)"/g)].map((m) => m[1]);
+const renta = num(/rentaSencilla:\s*(\d+)/);
 const colegiado = num(/colegiado:\s*"(\d+)"/);
 const descuento = num(/descuentoCripto:\s*(\d+)/);
 
@@ -91,6 +92,7 @@ ${resto.map(linea).join("\n")}
 ## Otros servicios
 
 - [Constituir una sociedad limitada](${U}/constituir-sociedad/)
+- [Declaración de la Renta](${U}/declaracion-renta/): ${renta} € con IVA incluido la sencilla; el resto, presupuesto cerrado por escrito.
 - [Cambiar de gestoría](${U}/cambiar-de-gestoria/)
 - [Capitalizar el paro (pago único)](${U}/capitalizar-paro/)
 

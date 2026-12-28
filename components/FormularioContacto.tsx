@@ -1,6 +1,6 @@
 import { site } from "@/lib/site";
 
-type Tema = "autonomo" | "sociedad" | "cripto" | "paro" | "otro";
+type Tema = "autonomo" | "sociedad" | "cripto" | "renta" | "paro" | "otro";
 
 // Envío con JavaScript mínimo: sin React en el navegador.
 export const scriptFormularios = `(function(){
@@ -80,6 +80,7 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
             <option value="autonomo">Gestoría de autónomo</option>
             <option value="sociedad">Gestoría de sociedad</option>
             <option value="cripto">Declarar criptomonedas</option>
+            <option value="renta">Declaración de la Renta</option>
             <option value="paro">Capitalizar el paro</option>
             <option value="otro">Otra consulta</option>
           </select>
