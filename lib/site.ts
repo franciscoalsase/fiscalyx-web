@@ -17,6 +17,8 @@ export const site = {
   phoneDisplay: "637 46 08 35",
   phoneIntl: "34637460835",
   horario: "Lunes a viernes, de 8:30 a 17:30",
+  // Franjas de llamada de los formularios: tienen que cuadrar con el horario de arriba.
+  franjas: { manana: "Por la mañana, de 8:30 a 14:00", tarde: "Por la tarde, de 14:00 a 17:30" },
   calendly: "https://calendly.com/francisco-alsase/30min",
   formspreeId: "xkgljdvq",
 };

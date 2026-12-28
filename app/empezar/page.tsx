@@ -207,8 +207,8 @@ export default function Empezar() {
                 <div className="campo">
                   <label htmlFor="franja">¿Cuándo te llamamos?</label>
                   <select id="franja" name="franja" defaultValue="manana">
-                    <option value="manana">Por la mañana, de 8:30 a 14:00</option>
-                    <option value="tarde">Por la tarde, de 14:00 a 17:30</option>
+                    <option value="manana">{site.franjas.manana}</option>
+                    <option value="tarde">{site.franjas.tarde}</option>
                     <option value="whatsapp">Prefiero que me escribáis por WhatsApp</option>
                     <option value="correo">Prefiero que me escribáis por correo</option>
                   </select>

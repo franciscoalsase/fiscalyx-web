@@ -63,8 +63,8 @@ export function FormularioContacto({ temaInicial = "autonomo" }: { temaInicial?:
             <label htmlFor="cuando">Cuándo te viene mejor</label>
             <select id="cuando" name="cuando" defaultValue="cuanto-antes">
               <option value="cuanto-antes">Cuanto antes</option>
-              <option value="manana">Por la mañana (9:00 a 14:00)</option>
-              <option value="tarde">Por la tarde (16:00 a 17:30)</option>
+              <option value="manana">{site.franjas.manana}</option>
+              <option value="tarde">{site.franjas.tarde}</option>
             </select>
           </div>
         </div>
