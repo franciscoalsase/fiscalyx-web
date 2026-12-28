@@ -16,6 +16,7 @@ const autonomo = num(/autonomoMes:\s*(\d+)/);
 const sociedad = num(/sociedadMes:\s*(\d+)/);
 const precios = [...siteTs.matchAll(/price:\s*"([^"]+)"/g)].map((m) => m[1]);
 const renta = num(/rentaSencilla:\s*(\d+)/);
+const sinActividad = num(/trimestreSinActividad:\s*(\d+)/);
 const colegiado = num(/colegiado:\s*"(\d+)"/);
 const descuento = num(/descuentoCripto:\s*(\d+)/);
 
@@ -93,6 +94,7 @@ ${resto.map(linea).join("\n")}
 
 - [Constituir una sociedad limitada](${U}/constituir-sociedad/)
 - [Declaración de la Renta](${U}/declaracion-renta/): ${renta} € con IVA incluido la sencilla; el resto, presupuesto cerrado por escrito.
+- [Declaraciones atrasadas de autónomo](${U}/declaraciones-atrasadas/): ${sinActividad} € + IVA el trimestre sin actividad; el resto, presupuesto cerrado por escrito.
 - [Cambiar de gestoría](${U}/cambiar-de-gestoria/)
 - [Capitalizar el paro (pago único)](${U}/capitalizar-paro/)
 

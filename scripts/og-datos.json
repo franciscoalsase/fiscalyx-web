@@ -20,6 +20,14 @@
       "pie": "al mes + IVA, con el cierre del año incluido"
     }
   },
+  "declaraciones-atrasadas": {
+    "sub": "303, 130 y resúmenes del año. Te decimos qué falta y lo presentamos.",
+    "dato": {
+      "pre": "",
+      "cifra": "39 €",
+      "pie": "más IVA, el trimestre sin actividad"
+    }
+  },
   "declaracion-renta": {
     "sub": "La sencilla, con precio cerrado. El resto, con presupuesto por escrito.",
     "dato": {

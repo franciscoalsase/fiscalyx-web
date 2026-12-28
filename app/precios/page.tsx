@@ -40,6 +40,7 @@ const eur = (n: number) => `${n.toLocaleString("es-ES", { useGrouping: "always" 
 const puntuales: [string, string, string][] = [
   ["Cambiarte desde otra gestoría", "/cambiar-de-gestoria/", "Sin coste si contratas una cuota"],
   ["Declaración de la Renta", "/declaracion-renta/", `${prices.rentaSencilla} € la sencilla, IVA incluido; el resto, presupuesto cerrado`],
+  ["Declaraciones atrasadas", "/declaraciones-atrasadas/", `${prices.trimestreSinActividad} € + IVA el trimestre sin actividad; el resto, presupuesto cerrado`],
   ["Renta con criptomonedas", "/criptomonedas/", `Desde ${prices.cripto[0].tiers[0].price}`],
   ["Modelo 721", "/guias/modelo-721/", `${prices.cripto[1].tiers[0].price.replace(/^d/, "D")}, según el número de plataformas`],
   ["Regularizar años anteriores de cripto", "/criptomonedas/", `Diagnóstico de ${prices.cripto[2].tiers[0].price}, descontable`],

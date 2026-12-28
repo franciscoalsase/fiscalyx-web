@@ -91,6 +91,9 @@ export function Pie({
               <Link href="/declaracion-renta/">Declaración de la Renta</Link>
             </li>
             <li>
+              <Link href="/declaraciones-atrasadas/">Declaraciones atrasadas</Link>
+            </li>
+            <li>
               <Link href="/precios/">Precios</Link>
             </li>
             <li>

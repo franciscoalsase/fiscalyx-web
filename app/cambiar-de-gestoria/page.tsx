@@ -110,7 +110,7 @@ export default function CambiarDeGestoria() {
                   Escríbenos por WhatsApp
                 </a>
               </div>
-              <p className="portada-condiciones">El cambio no te cuesta nada: pedimos nosotros tu documentación a la gestoría anterior y no hay permanencia.</p>
+              <p className="portada-condiciones">El cambio no te cuesta nada: pedimos nosotros tu documentación a la gestoría anterior y no hay permanencia. Si empiezas en enero, tu Renta de 2026 va incluida.</p>
             </div>
           </div>
         </section>

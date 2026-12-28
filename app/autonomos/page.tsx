@@ -43,7 +43,7 @@ const preguntas = [
   },
   {
     p: "Me he retrasado con un trimestre. ¿Qué hago?",
-    r: "Presentarlo cuanto antes, sin esperar a que Hacienda te escriba. Si lo presentas por tu cuenta antes de un requerimiento, no hay sanción: hay un recargo del 1 % más otro 1 % por cada mes completo de retraso. A partir de doce meses, el recargo es del 15 % más intereses. Lo revisamos contigo y lo presentamos.",
+    r: "Presentarlo cuanto antes, sin esperar a que Hacienda te escriba. Si sale a pagar y te adelantas a Hacienda, no hay multa: hay un recargo del 1 % más otro 1 % por cada mes completo de retraso, y pasados doce meses, del 15 % más intereses. Si sale a cero, la multa es de 100 € por declaración, o 60 € si la pagas en plazo y no recurres. Lo revisamos contigo y lo presentamos.",
   },
   {
     p: "¿Qué programa de facturación tengo que usar?",
