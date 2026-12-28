@@ -66,10 +66,12 @@ export default function Inicio() {
           <section className="fx-hero" data-tramo="hero" aria-label="Lo que te queda cada trimestre">
             <canvas aria-hidden="true" />
             <p className="fx-aval">Economistas colegiados y colaboradores sociales de la Agencia Tributaria</p>
-            <h1>Tu asesoría y gestoría online: sabrás lo que pagas antes de pagarlo</h1>
+            <h1>Tu asesoría y gestoría online, siempre con la misma persona</h1>
             <div className="fx-entrada">
               <p>
-                <strong>{prices.autonomoMes}&nbsp;€ al mes + IVA</strong> con tu Renta dentro y sin permanencia
+                Antes de cada trimestre te llamamos y te decimos cuánto vas a pagar.
+                <br />
+                <strong>{prices.autonomoMes}&nbsp;€ al mes + IVA</strong>, con la Renta incluida y sin permanencia.
               </p>
               <Link className="fx-boton" href="/empezar/">
                 Quiero empezar
@@ -126,7 +128,7 @@ export default function Inicio() {
             <div className="fx-dentro fx-pasos">
               <h2 id="fx-trimestre">Así va un trimestre con nosotros</h2>
               <p className="fx-quien">
-                Asesoría y gestoría online para autónomos y sociedades de toda España. Te escribe siempre la misma persona.
+                Asesoría y gestoría online para autónomos y sociedades de toda España.
               </p>
               <ol>
                 <li className="fx-paso fx-paso-1" data-paso="1">
