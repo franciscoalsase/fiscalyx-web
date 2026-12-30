@@ -48,7 +48,8 @@ export default function Privacidad() {
       <p>
         Con la Agencia Tributaria y otras administraciones cuando presentamos algo en tu nombre. El formulario de
         contacto lo gestiona Formspree, Inc., un proveedor con sede en Estados Unidos que actúa como encargado del
-        tratamiento. La web se aloja en Vercel Inc., que también nos da estadísticas de visitas agregadas y sin cookies, y
+        tratamiento. Si reservas una llamada, tu nombre, tu teléfono y tu correo se guardan en Google Calendar, de Google.
+        La web se aloja en Vercel Inc., que también nos da estadísticas de visitas agregadas y sin cookies, y
         está adherida al Marco de Privacidad de Datos UE-EE. UU. Las transferencias a Estados Unidos se hacen con las
         garantías del Reglamento General de Protección de Datos: ese marco, cuando el proveedor está adherido, o las
         cláusulas contractuales tipo aprobadas por la Comisión Europea. Si nos escribes por WhatsApp, se aplica también

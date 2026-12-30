@@ -82,6 +82,12 @@ export default function Precios() {
                 </span>
               </li>
               <li>
+                <Link href="/declaracion-renta/">Renta sencilla</Link>
+                <span>
+                  <strong>{prices.rentaSencilla}&nbsp;€</strong> con IVA
+                </span>
+              </li>
+              <li>
                 <a href="#plan-cripto">Renta con cripto</a>
                 <span>
                   desde <strong>{prices.cripto[0].tiers[0].price.replace(" ", "\u00a0")}</strong>
