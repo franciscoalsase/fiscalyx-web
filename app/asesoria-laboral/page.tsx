@@ -143,10 +143,10 @@ export default function AsesoriaLaboral() {
           </div>
         </section>
 
-        <section className="seccion seccion-banda" aria-labelledby="coste-trabajador">
+        <section className="seccion seccion-banda" aria-labelledby="coste-contratar">
           <div className="contenedor laboral-coste">
             <div className="cabeza-seccion">
-              <h2 id="coste-trabajador">Cuánto te cuesta contratar en 2027</h2>
+              <h2 id="coste-contratar">Cuánto te cuesta contratar en 2027</h2>
               <p>
                 Al sueldo hay que sumarle la Seguridad Social que paga la empresa. Con el salario mínimo a jornada completa,{" "}
                 {euros(SMI_ANUAL)} al año, sale por unos {euros(costeSmiMes)} al mes.
@@ -246,7 +246,7 @@ export default function AsesoriaLaboral() {
         </section>
       </main>
       <Pie contacto="#contacto" boton="Quiero contratar" botonCorto="Contratar" />
-      <script id="coste" dangerouslySetInnerHTML={{ __html: script }} />
+      <script id="coste-trabajador" dangerouslySetInnerHTML={{ __html: script }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datosEstructurados) }} />
     </>
   );
