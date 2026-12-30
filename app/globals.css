@@ -3464,7 +3464,9 @@ main > .seccion:has(> .contacto) ~ .revisado { background: var(--salmon); }
 /* ---------- Guías ---------- */
 
 .articulo { padding-top: 0; }
-.articulo-cabeza { position: relative; max-width: none; margin: 0 calc(50% - 50vw) clamp(2rem, 4vw, 3rem); padding: clamp(2rem, 4.5vw, 4.5rem) max(var(--margen), calc(50vw - var(--ancho) / 2 + var(--margen))) clamp(2.25rem, 4.5vw, 4rem); background: #fff; color: var(--tinta); box-shadow: none; clip-path: none; overflow: clip; }
+/* El ancho se mide sobre main y no sobre la ventana: en Windows la barra de desplazamiento ocupa sitio. */
+main:has(.articulo-cabeza) { container-type: inline-size; }
+.articulo-cabeza { position: relative; max-width: none; margin: 0 calc(50% - 50cqw) clamp(2rem, 4vw, 3rem); padding: clamp(2rem, 4.5vw, 4.5rem) max(var(--margen), calc(50cqw - var(--ancho) / 2 + var(--margen))) clamp(2.25rem, 4.5vw, 4rem); background: #fff; color: var(--tinta); box-shadow: none; clip-path: none; overflow: clip; }
 .articulo-cabeza > :not(canvas) { position: relative; z-index: 1; max-width: 48rem; }
 .articulo-cabeza h1 { max-width: 15em; font-size: clamp(2.3rem, 5vw, 4.6rem); line-height: 1; color: inherit; font-weight: 400; }
 .articulo-cabeza .entradilla { max-width: 40rem; color: var(--tinta); font-size: clamp(1.15rem, 1.5vw, 1.3rem); line-height: 1.5; }

@@ -85,7 +85,7 @@ ${resto.map(linea).join("\n")}
 ## Calculadoras
 
 - [Calculadora trimestral para autónomos](${U}/calculadora-autonomos/): Modelo 303 (IVA) y Modelo 130 (IRPF) de un trimestre.
-- [Calculadora de la cuota de autónomos](${U}/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2026.
+- [Calculadora de la cuota de autónomos](${U}/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2027.
 - [Calculadora de factura de autónomo](${U}/calculadora-factura-autonomo/): IVA, retención de IRPF, total de la factura y lo que se cobra, o cuánto facturar para cobrar una cantidad.
 - [Calculadora autónomo o SL](${U}/calculadora-autonomo-o-sociedad/): impuestos y cotizaciones en cada caso.
 - [Calculadora de criptomonedas con FIFO](${U}/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada.
