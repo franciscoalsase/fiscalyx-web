@@ -32,6 +32,8 @@ const script = `(function(){
     set("r-rendimiento",eur(rendimiento)); set("r-130",eur(irpf));
     set("r-retenciones",eur(ingresos*ret));
     set("r-total",eur(Math.max(0,iva)+irpf));
+    var queda=rendimiento-(exento130?ingresos*ret:irpf);
+    set("r-queda",eur(queda)); set("r-sueldo",eur(queda/3));
     ver("n-130",exento130); ver("fila-retenciones",exento130); ver("n-negativo",iva<0);
   }
   function enCalc(e){if(e.target&&e.target.closest&&e.target.closest("#calc-autonomo"))calc()}
@@ -50,7 +52,7 @@ export default function Calculadora() {
               <h1 style={{ maxWidth: "20ch" }}>¿Cuánto pagarás <span className="trazo">este trimestre</span>?</h1>
               <p className="entradilla">
                 Una estimación del IVA (Modelo 303) y del pago a cuenta del IRPF (Modelo 130) para autónomos en
-                estimación directa. Sin registrarte y sin guardar nada de lo que escribas.
+                estimación directa, y el sueldo que te queda al mes. Sin registrarte y sin guardar nada de lo que escribas.
               </p>
             </div>
           </div>
@@ -153,6 +155,23 @@ export default function Calculadora() {
                       0,00 €
                     </td>
                   </tr>
+                  <tr className="calc-grupo">
+                    <th scope="rowgroup" colSpan={2}>
+                      Tu sueldo
+                    </th>
+                  </tr>
+                  <tr>
+                    <th scope="row">Lo que te queda del trimestre</th>
+                    <td className="importe" id="r-queda">
+                      0,00 €
+                    </td>
+                  </tr>
+                  <tr className="calc-subtotal">
+                    <th scope="row">Tu sueldo neto al mes</th>
+                    <td className="importe" id="r-sueldo">
+                      0,00 €
+                    </td>
+                  </tr>
                 </tbody>
               </table>
 
@@ -165,12 +184,16 @@ export default function Calculadora() {
                 o se pide su devolución en el último.
               </p>
               <p className="aclaracion">
+                Para que el sueldo salga bien, pon tu cuota de autónomos en los gastos sin IVA. Si no la sabes,{" "}
+                <Link href="/calculadora-cuota-autonomos/">calcúlala aquí</Link>. El IRPF se ajusta después en la Renta.
+              </p>
+              <p className="aclaracion">
                 Estimación para un trimestre, en estimación directa y régimen general del IVA, con gastos al 21 %. El
                 130 real se calcula con lo acumulado en el año y resta los pagos anteriores. Para una cifra exacta,
                 hay que revisar cada factura.
               </p>
               <p className="aclaracion parametros">
-                Parámetros revisados el 22 de diciembre de 2026, según la Ley 37/1992 del IVA (artículo 90) y la Ley
+                Parámetros revisados el 30 de diciembre de 2026, según la Ley 37/1992 del IVA (artículo 90) y la Ley
                 35/2006 del IRPF y su reglamento (artículo 110 del RIRPF: el 20 % del rendimiento acumulado; desde los pagos
                 de 2027, el 19 % si facturaste menos de 250.000 €, según el Real Decreto-ley 43/2026).
               </p>

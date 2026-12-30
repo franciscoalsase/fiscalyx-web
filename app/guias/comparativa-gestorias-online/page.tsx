@@ -61,6 +61,13 @@ const filas: { nombre: string; precio: string; renta: string; permanencia: strin
   },
 ];
 
+// Guías que comparan esa plataforma con las demás.
+const ALTERNATIVAS: Record<string, string> = {
+  TaxDown: "/guias/alternativas-taxdown/",
+  Taxfix: "/guias/alternativas-taxfix/",
+  Declarando: "/guias/alternativas-declarando/",
+};
+
 export default function ComparativaGestorias() {
   return (
     <Articulo
@@ -97,7 +104,7 @@ export default function ComparativaGestorias() {
           <tbody>
             {filas.map((f) => (
               <tr key={f.nombre}>
-                <th scope="row">{f.nombre}</th>
+                <th scope="row">{ALTERNATIVAS[f.nombre] ? <Link href={ALTERNATIVAS[f.nombre]}>{f.nombre}</Link> : f.nombre}</th>
                 <td>{f.precio}</td>
                 <td>{f.renta}</td>
                 <td>{f.permanencia}</td>

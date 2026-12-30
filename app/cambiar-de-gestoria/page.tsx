@@ -170,6 +170,10 @@ export default function CambiarDeGestoria() {
               <h2 id="cambio-preguntas">Dudas sobre el cambio</h2>
             </div>
             <Preguntas lista={preguntas} />
+            <p style={{ marginTop: "2rem" }}>
+              ¿Vienes de una plataforma? Mira las <Link href="/guias/alternativas-declarando/">alternativas a Declarando</Link>, a{" "}
+              <Link href="/guias/alternativas-taxdown/">TaxDown</Link> y a <Link href="/guias/alternativas-taxfix/">Taxfix</Link>.
+            </p>
           </div>
         </section>
 

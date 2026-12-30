@@ -208,7 +208,9 @@ export default function CuantoCuestaGestoria() {
         <li>¿Me dais el precio por escrito antes de empezar?</li>
       </ol>
       <p>
-        Si vienes de otra gestoría, mira también <Link href="/cambiar-de-gestoria/">cómo cambiarte sin dejar nada a medias</Link>.
+        Si vienes de otra gestoría, mira también <Link href="/cambiar-de-gestoria/">cómo cambiarte sin dejar nada a medias</Link>. Y
+        si estás pensando en una plataforma, las <Link href="/guias/alternativas-declarando/">alternativas a Declarando</Link>, con
+        el precio de cada una.
       </p>
     </Articulo>
   );
