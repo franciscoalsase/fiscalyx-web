@@ -180,7 +180,7 @@ export default function Inicio() {
                     <span>desde {prices.cripto[0].tiers[0].price}, IVA incluido</span>
                   </li>
                   <li>
-                    <b>Nóminas</b>
+                    <Link href="/asesoria-laboral/">Nóminas</Link>
                     <span>{prices.nominaMes} € al mes por trabajador + IVA</span>
                   </li>
                 </ul>

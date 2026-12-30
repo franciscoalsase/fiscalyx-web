@@ -3660,3 +3660,5 @@ main:has(.articulo-cabeza) { container-type: inline-size; }
 .calc-guia-resultado p + p { margin-top: 0.4rem; color: var(--grafito); font-size: 1.05rem; }
 .calc-guia-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.4rem; margin: 1.4rem 0 0; }
 @media (max-width: 479px) { .calc-guia form { grid-template-columns: 1fr; } }
+.laboral-coste .calc-guia { max-width: 46rem; margin-top: 0; background: #fff; }
+.calc-guia #ct-aviso:empty { display: none; }

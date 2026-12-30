@@ -20,6 +20,14 @@
       "pie": "al mes + IVA, con el cierre del año incluido"
     }
   },
+  "asesoria-laboral": {
+    "sub": "Contratos, altas, nóminas y seguros sociales de tus trabajadores.",
+    "dato": {
+      "pre": "",
+      "cifra": "15 €",
+      "pie": "al mes + IVA por trabajador"
+    }
+  },
   "declaraciones-atrasadas": {
     "sub": "303, 130 y resúmenes del año. Te decimos qué falta y lo presentamos.",
     "dato": {

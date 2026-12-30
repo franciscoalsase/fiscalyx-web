@@ -12,6 +12,7 @@ const rutas = [
   "/sociedades/",
   "/declaracion-renta/",
   "/declaraciones-atrasadas/",
+  "/asesoria-laboral/",
   "/capitalizar-paro/",
   "/calculadora-criptomonedas/",
   "/criptomonedas/",

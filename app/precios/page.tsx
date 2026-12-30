@@ -189,6 +189,7 @@ export default function Precios() {
                     </p>
                   </div>
                   <p>Por trabajador, con sus seguros sociales. Aparte en todos los planes.</p>
+                  <Link className="honorarios-enlace" href="/asesoria-laboral/">Qué incluye y cuánto cuesta contratar</Link>
                 </li>
               </ul>
               <p className="honorarios-pie">

@@ -61,7 +61,7 @@
 ## Calculadoras
 
 - [Calculadora trimestral para autónomos](https://www.fiscalyx.com/calculadora-autonomos/): Modelo 303 (IVA) y Modelo 130 (IRPF) de un trimestre.
-- [Calculadora de la cuota de autónomos](https://www.fiscalyx.com/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2026.
+- [Calculadora de la cuota de autónomos](https://www.fiscalyx.com/calculadora-cuota-autonomos/): tramo y cuota según los rendimientos netos, con la tabla de 2027.
 - [Calculadora de factura de autónomo](https://www.fiscalyx.com/calculadora-factura-autonomo/): IVA, retención de IRPF, total de la factura y lo que se cobra, o cuánto facturar para cobrar una cantidad.
 - [Calculadora autónomo o SL](https://www.fiscalyx.com/calculadora-autonomo-o-sociedad/): impuestos y cotizaciones en cada caso.
 - [Calculadora de criptomonedas con FIFO](https://www.fiscalyx.com/calculadora-criptomonedas/): ganancia o pérdida de cada venta y cuota estimada.
@@ -71,6 +71,7 @@
 - [Constituir una sociedad limitada](https://www.fiscalyx.com/constituir-sociedad/)
 - [Declaración de la Renta](https://www.fiscalyx.com/declaracion-renta/): 59 € con IVA incluido la sencilla; el resto, presupuesto cerrado por escrito.
 - [Declaraciones atrasadas de autónomo](https://www.fiscalyx.com/declaraciones-atrasadas/): 39 € + IVA el trimestre sin actividad; el resto, presupuesto cerrado por escrito.
+- [Asesoría laboral: nóminas y seguros sociales](https://www.fiscalyx.com/asesoria-laboral/): 15 € al mes + IVA por trabajador.
 - [Cambiar de gestoría](https://www.fiscalyx.com/cambiar-de-gestoria/)
 - [Capitalizar el paro (pago único)](https://www.fiscalyx.com/capitalizar-paro/)
 
