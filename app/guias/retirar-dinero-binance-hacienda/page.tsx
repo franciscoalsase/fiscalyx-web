@@ -50,7 +50,7 @@ export default function RetirarBinance() {
       <p>
         <strong>Si tienes cuenta de Binance en España:</strong> desde principios de diciembre de 2026 no envía euros a los
         bancos, así que hay que pasarlos a USDC, llevarlos a otra plataforma y venderlos allí. Las cuentas se cierran el
-        31 de diciembre. Las fechas, y qué tributa al salir, están en{" "}
+        31 de diciembre de 2026. Las fechas, y qué tributa al salir, están en{" "}
         <Link href="/guias/binance-hacienda/">Binance y Hacienda: qué declarar si cierras tu cuenta</Link>.
       </p>
 

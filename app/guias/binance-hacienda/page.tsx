@@ -13,7 +13,7 @@ export default function BinanceHacienda() {
   return (
     <Articulo
       slug="binance-hacienda"
-      resumen="Sacar tus criptomonedas de Binance a tu propio monedero o a otra plataforma no tributa. Lo que tributa es venderlas o cambiarlas por otra, incluso por USDC: la ganancia va a la Renta de 2026, del 19 % al 30 %. Antes del 31 de diciembre, saca tu saldo y descarga el historial completo, porque lo vas a necesitar."
+      resumen="Sacar tus criptomonedas de Binance a tu propio monedero o a otra plataforma no tributa. Lo que tributa es venderlas o cambiarlas por otra, incluso por USDC: la ganancia va a la Renta de 2026, del 19 % al 30 %. Las cuentas se cierran el 31 de diciembre de 2026: si te queda saldo dentro, sácalo cuanto antes, y descarga el historial completo, porque lo vas a necesitar."
       titulo="Binance y Hacienda: qué declarar si cierras tu cuenta"
       entradilla="Binance no obtuvo la autorización europea para seguir operando en España y ha anunciado el cierre de las cuentas afectadas el 31 de diciembre de 2026. Antes de mover nada, conviene saber qué paga impuestos y qué no, y guardar los datos que te van a hacer falta para la Renta."
       tema="Criptomonedas"
@@ -43,7 +43,7 @@ export default function BinanceHacienda() {
         },
         {
           p: "¿Qué pasa si dejo el saldo dentro y Binance lo convierte después del cierre?",
-          r: "Si Binance vende o convierte tus criptomonedas, para Hacienda es una venta o una permuta tuya, con su ganancia o pérdida, aunque no la hayas decidido tú. Además, Binance no ha explicado a dónde irá ese saldo ni cómo se recupera. Es mejor decidir tú qué vendes y qué te llevas antes del 31 de diciembre.",
+          r: "Si Binance vende o convierte tus criptomonedas, para Hacienda es una venta o una permuta tuya, con su ganancia o pérdida, aunque no la hayas decidido tú. Además, Binance no ha explicado a dónde irá ese saldo ni cómo se recupera. Es mejor que decidas tú qué vendes y qué te llevas antes del cierre.",
         },
         {
           p: "¿Sirve el informe fiscal de Binance para la declaración de la Renta?",
@@ -91,7 +91,7 @@ export default function BinanceHacienda() {
               <td>Binance empieza a convertir en USDC los saldos que ya no se pueden retirar, como los euros.</td>
             </tr>
             <tr>
-              <th scope="row">31 de diciembre</th>
+              <th scope="row">31 de diciembre de 2026</th>
               <td>Cierre de las cuentas. Lo que quede dentro pasa a estar inactivo y Binance podrá convertirlo o transferirlo.</td>
             </tr>
           </tbody>
