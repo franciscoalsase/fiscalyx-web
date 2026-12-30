@@ -45,7 +45,8 @@ export default function Cambios2027() {
         { nombre: "Agencia Tributaria: novedades tributarias del Real Decreto-ley 43/2026 (PDF)", url: "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Novedades/2026/BOLINFORM_RDL_43_2026.pdf" },
         { nombre: "Real Decreto-ley 43/2026, de 24 de noviembre (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
         { nombre: "Real Decreto-ley 46/2026, de 15 de diciembre: cotización en 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373" },
-        { nombre: "Tirant: la Agencia Tributaria publica el calendario fiscal de 2027", url: "https://prime.tirant.com/es/actualidad-prime/la-agencia-tributaria-publica-el-calendario-fiscal-de-2027-con-importantes-novedades/" },
+        { nombre: "Agencia Tributaria: calendario de 2027, hasta el 1 de febrero", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/calendario-anual/febrero/hasta-1-febrero.html" },
+        { nombre: "Agencia Tributaria: calendario de 2027, campaña de la Renta", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/calendario-anual/abril/6-abril-hasta-30-junio.html" },
       ]}
       preguntas={[
         {

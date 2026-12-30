@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Articulo } from "@/components/Articulo";
+import { CalculadoraCuotaCorta } from "@/components/CalculadoraCuota";
 
 export const metadata: Metadata = {
   title: "Cuota de autónomos 2027: tramos y tabla",
@@ -45,11 +46,12 @@ export default function CuotaAutonomos2027() {
       fuentes={[
         { nombre: "Seguridad Social: simulador de cuotas de autónomos", url: "https://portal.seg-social.gob.es/wps/portal/importass/importass/tramites/simuladorRETAPublico/inicio/" },
         { nombre: "Real Decreto-ley 46/2026, de 15 de diciembre: cotización en 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373" },
-        { nombre: "Wolters Kluwer: cuotas de autónomos en 2027", url: "https://www.wolterskluwer.com/es-es/expert-insights/cuotas-autonomos-2027" },
-        { nombre: "Proyecto de orden de cotización para 2027: base mínima del autónomo societario", url: "https://www.hoyaragon.es/bolsillo/seguridad-social-474-euros-cuota-autonomo-societario/20261222083507156352.html" },
+        { nombre: "Ministerio de Inclusión: proyecto de orden de cotización para 2027 (PDF)", url: "https://participacion.inclusion.gob.es/participacion/downloadFile?blob=Texto+Orden+cotizacion+2027.pdf&norma=2026033" },
         { nombre: "Orden PJC/297/2026, de 30 de marzo: normas de cotización para 2026 (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7296" },
       ]}
     >
+      <CalculadoraCuotaCorta />
+
       <h2>La tabla de 2027, tramo a tramo</h2>
       <p>
         El Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre y convalidado por el Congreso el 22,
@@ -128,7 +130,7 @@ export default function CuotaAutonomos2027() {
         Si eres socio y administrador de tu propia sociedad, eres autónomo societario. Tu base no
         puede bajar de la mínima del grupo 7 del régimen general, que sube con el salario mínimo. En 2026 es de
         1.424,40 € y la cuota mínima, de 448,69 € al mes. Para 2027, el proyecto de orden de cotización la sube a
-        1.500,33 €, con una cuota mínima de 474,10 € al mes, unos 5.689 € al año. Falta que se publique la orden
+        1.500,30 €, con una cuota mínima de 474,09 € al mes, unos 5.689 € al año. Falta que se publique la orden
         definitiva.
       </p>
       <p>

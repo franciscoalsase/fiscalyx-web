@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
+import { TRAMOS, scriptCuota } from "@/components/CalculadoraCuota";
 
 export const metadata: Metadata = {
   title: "Calculadora de la cuota de autónomos",
@@ -9,53 +10,6 @@ export const metadata: Metadata = {
     "Calcula tu tramo y tu cuota de autónomos según tus rendimientos netos, con la tabla de 2027. También para societarios y tarifa plana.",
   alternates: { canonical: "/calculadora-cuota-autonomos/" },
 };
-
-// Tabla de 2027 (Real Decreto-ley 46/2026: mismas bases que en 2026 y MEI del 1 %): límite superior de rendimientos netos mensuales y base mínima.
-const TRAMOS: [number, number, string][] = [
-  [670, 653.59, "Reducida 1"],
-  [900, 718.95, "Reducida 2"],
-  [1166.7, 849.67, "Reducida 3"],
-  [1300, 950.98, "General 1"],
-  [1500, 960.78, "General 2"],
-  [1700, 960.78, "General 3"],
-  [1850, 1143.79, "General 4"],
-  [2030, 1209.15, "General 5"],
-  [2330, 1274.51, "General 6"],
-  [2760, 1356.21, "General 7"],
-  [3190, 1437.91, "General 8"],
-  [3620, 1519.61, "General 9"],
-  [4050, 1601.31, "General 10"],
-  [6000, 1732.03, "General 11"],
-  [1e15, 1928.1, "General 12"],
-];
-
-const script = `(function(){
-  var T=${JSON.stringify(TRAMOS)};
-  var TIPO=0.316, SOCIETARIO=1500.33, PLANA=89.51;
-  var eur=function(n,d){return n.toLocaleString("es-ES",{style:"currency",currency:"EUR",minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:"always"})};
-  var set=function(id,t){var e=document.getElementById(id);if(e)e.textContent=t};
-  function calc(){
-    var f=document.getElementById("cuota-forma"); if(!f) return;
-    var num=function(n){var v=String(f.elements[n].value).replace(/\\./g,"").replace(",",".").replace(/[^\\d.]/g,"");var x=parseFloat(v);return isFinite(x)&&x>0?x:0};
-    var ingresos=num("ingresos"), gastos=num("gastos"), tipo=f.elements.tipo.value;
-    var neto=Math.max(0,ingresos-gastos);
-    var computable=neto*(tipo==="societario"?0.97:0.93)/12;
-    var t=T.find(function(r){return computable<=r[0]})||T[T.length-1];
-    var base=tipo==="societario"?Math.max(SOCIETARIO,t[1]):t[1];
-    var cuota=tipo==="plana"?PLANA:base*TIPO;
-    set("cu-mes",eur(cuota,2));
-    set("cu-anio",eur(cuota*12,0));
-    set("cu-rend",eur(computable,0));
-    set("cu-tramo",tipo==="plana"?"Tarifa plana (primer año)":t[2]);
-    set("cu-base",tipo==="plana"?"—":eur(base,2));
-    var nota=document.getElementById("cu-nota");
-    nota.textContent=tipo==="plana"?"Durante los primeros doce meses pagas la tarifa plana. Si en ese año tus rendimientos netos quedan por debajo del salario mínimo, puedes pedir doce meses más.":tipo==="societario"?"Como socio y administrador de tu sociedad, tu base no puede bajar de 1.500,33 € al mes, ganes lo que ganes. Es la cifra del proyecto de orden de cotización para 2027.":"Es la cuota mínima de tu tramo. Puedes elegir una base más alta para mejorar tus prestaciones.";
-  }
-  function en(e){if(e.target&&e.target.closest&&e.target.closest("#cuota-forma"))calc()}
-  document.addEventListener("input",en);document.addEventListener("change",en);
-  document.addEventListener("submit",function(e){if(e.target&&e.target.id==="cuota-forma")e.preventDefault()});
-  if(document.readyState!=="loading")calc();else document.addEventListener("DOMContentLoaded",calc);
-})();`;
 
 export default function CalculadoraCuota() {
   return (
@@ -147,7 +101,7 @@ export default function CalculadoraCuota() {
                 1,93 € menos al mes.
               </p>
               <p className="aclaracion parametros">
-                Parámetros revisados el 23 de diciembre de 2026, según el Real Decreto-ley 46/2026.
+                Parámetros revisados el 30 de diciembre de 2026, según el Real Decreto-ley 46/2026 y el proyecto de orden de cotización.
               </p>
             </div>
           </div>
@@ -187,7 +141,7 @@ export default function CalculadoraCuota() {
             </div>
             <p className="nota-tabla">
               Fuente: Real Decreto-ley 46/2026, de 15 de diciembre. Si eres socio y administrador de
-              tu sociedad, tu base no bajará de 1.500,33&nbsp;€ al mes, según el proyecto de orden; en tu primer año puedes pagar la tarifa plana de
+              tu sociedad, tu base no bajará de 1.500,30&nbsp;€ al mes, según el proyecto de orden; en tu primer año puedes pagar la tarifa plana de
               unos 89,51&nbsp;€.
             </p>
           </div>
@@ -211,7 +165,7 @@ export default function CalculadoraCuota() {
         </section>
       </main>
       <Pie cierre />
-      <script id="cuota" dangerouslySetInnerHTML={{ __html: script }} />
+      <script id="cuota" dangerouslySetInnerHTML={{ __html: scriptCuota }} />
     </>
   );
 }
