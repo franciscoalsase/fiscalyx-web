@@ -185,7 +185,9 @@ export default function Sociedades() {
                 <caption>Lo único que va aparte</caption>
                 <tbody>
                   <tr>
-                    <th scope="row">Nóminas y seguros sociales, por trabajador</th>
+                    <th scope="row">
+                      <Link href="/asesoria-laboral/">Nóminas y seguros sociales</Link>, por trabajador
+                    </th>
                     <td className="importe">{prices.nominaMes} € al mes</td>
                   </tr>
                   <tr>

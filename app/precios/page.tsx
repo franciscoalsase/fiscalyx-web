@@ -188,7 +188,7 @@ export default function Precios() {
                       {prices.nominaMes} €<small> al mes</small>
                     </p>
                   </div>
-                  <p>Por trabajador, con sus seguros sociales. Aparte en todos los planes.</p>
+                  <p>Por trabajador, con el contrato, el alta, los seguros sociales y el finiquito. Aparte en todos los planes.</p>
                   <Link className="honorarios-enlace" href="/asesoria-laboral/">Qué incluye y cuánto cuesta contratar</Link>
                 </li>
               </ul>
