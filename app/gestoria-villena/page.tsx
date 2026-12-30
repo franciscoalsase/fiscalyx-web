@@ -22,7 +22,7 @@ export default function GestoriaVillena() {
         <>
           <h2>Industria y campo en la cabecera del Vinalopó</h2>
           <p>
-            Villena tiene unos 34.700 habitantes y uno de los términos municipales más grandes de la provincia. Hasta los
+            Villena tiene unos 35.000 habitantes y uno de los términos municipales más grandes de la provincia. Hasta los
             años sesenta vivió sobre todo de la agricultura; hoy su economía descansa en los servicios y en la industria,
             con el calzado, la construcción y el mueble a la cabeza.
           </p>
@@ -53,8 +53,8 @@ export default function GestoriaVillena() {
         </p>
       }
       fuentes={[
-        { nombre: "Villena: población por edad y nacionalidad, padrón de 2025 (INE, vía City Population)", url: "https://citypopulation.de/en/spain/comunitatvalenciana/alicante/03140__villena" },
-        { nombre: "Villena aprueba el Plan Parcial La Solana: 135.000 m² de suelo industrial (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/villena-aprueba-el-plan-parcial-la-solana-para-crear-135000-metros-cuadrados-de-nuevo-suelo-industrial" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de Villena en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3140&aVLengua=C" },
+        { nombre: "Ayuntamiento de Villena: Plan Parcial La Solana, 135.000 m² de suelo industrial (junio de 2026)", url: "https://www.villena.es/noticia/el-ayuntamiento-aprueba-el-plan-parcial-la-solana-para-desarrollar-135-000-metros-cuadrados-de-nuevo-suelo-industrial/" },
         { nombre: "Ley 37/1992 del IVA (artículos 20.Dos y 84, renuncia a la exención e inversión del sujeto pasivo)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
       ]}
       ayudas={
@@ -62,17 +62,19 @@ export default function GestoriaVillena() {
           id="villena-ayudas"
           titulo="Bono Consumo de Villena 2026"
           filas={[
-            ["Bono Consumo 2026", "Comercios de Villena que se adhieran a la campaña", "300.000 € de fondos municipales; hasta 200 € por persona", "Campaña prevista de agosto a octubre"],
+            ["Primera campaña, del Ayuntamiento", "Comercios, hostelería y servicios de Villena adheridos", "110.000 €: el bono se paga a medias", "Del 5 al 25 de octubre"],
+            ["Segunda campaña, con la Diputación de Alicante", "Establecimientos de Villena adheridos", "458.458 €: también a medias, hasta 400 € en bonos por persona", "Del 9 al 22 de noviembre"],
           ]}
           fuentes={[
-            { nombre: "Villena destina 300.000 euros a una nueva campaña de Bono Consumo (Alicante Plaza, 2026)", url: "https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/villena-destina-300000-euros-a-una-nueva-campana-de-bono-consumo-ayudas-de-hasta-200-euros-por-persona" },
+            { nombre: "Ayuntamiento de Villena: Bono Consumo de octubre de 2026", url: "https://www.villena.es/noticia/villena-pone-en-marcha-una-nueva-edicion-del-bono-consumo-para-incentivar-el-comercio-local/" },
+            { nombre: "Ayuntamiento de Villena: segunda campaña, noviembre de 2026", url: "https://www.villena.es/noticia/villena-pone-en-marcha-la-segunda-campana-del-bono-consumo/" },
           ]}
         >
           <p>
-            La gestiona una entidad colaboradora que elige el Ayuntamiento. Para el comercio, la parte del bono es precio de la venta: se factura el total y el IVA va sobre el total.
+            Las dos han terminado. Para el comercio, la parte del bono es precio de la venta: se factura el total y el IVA va sobre el total.
           </p>
           <p>
-            Si te adhieres, guarda el listado de ventas con bono que te dé la entidad: es lo que necesitamos para cuadrar el IVA del trimestre.
+            Si te adheriste, guarda el listado de ventas con bono: es lo que necesitamos para cuadrar el IVA del trimestre.
           </p>
         </SeccionAyudas>
       }

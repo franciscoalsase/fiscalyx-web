@@ -63,7 +63,7 @@ export default function GestoriaVegaBaja() {
         </p>
       }
       fuentes={[
-        { nombre: "Escala autonómica del IRPF 2026 en la Comunitat Valenciana", url: "https://guiafiscal.es/irpf/valencia/" },
+        { nombre: "Ley 13/1997 de la Generalitat: escala autonómica del IRPF (texto consolidado, BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202" },
         { nombre: "Agència Tributària Valenciana", url: "https://atv.gva.es/" },
         { nombre: "Agencia Tributaria: novedades de la Orden de módulos para 2026 (Orden HAC/1425/2025)", url: "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Novedades/2025/BOLINFORM_orden_modulos_2026.pdf" },
         { nombre: "Agencia Tributaria: reducción de índices de rendimiento neto de 2025 (Orden HAC/484/2026)", url: "https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-noticias/2026/mayo/18/reduccion-indices-rendimiento-neto-actividades-2025.html" },
@@ -119,7 +119,7 @@ export default function GestoriaVegaBaja() {
           ]}
           fuentes={[
             { nombre: "Cámara de Comercio de Orihuela: Pyme Sostenible 2026", url: "https://sede.camara.es/sede/orihuela/tramites/TR0000006635/documento/003000053440" },
-            { nombre: "Ayudas a los comerciantes de La Plasa (Alicante Plaza, mayo de 2026)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-destina-128000-euros-en-ayudas-directas-a-comerciantes-de-la-plasa-por-las-obras-de-reforma" },
+            { nombre: "Ayuntamiento de Torrevieja: ayudas directas a los comerciantes de La Plasa (mayo de 2026)", url: "https://torrevieja.es/es/noticias/2026-05-28-ayuntamiento-torrevieja-destina-128000-euros-ayudas-directas-comerciantes-plasa" },
           ]}
         >
           <p>

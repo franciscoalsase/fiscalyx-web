@@ -63,7 +63,7 @@ export default function GestoriaMurcia() {
       }
       fuentes={[
         { nombre: "Ministerio de Hacienda: Tributación autonómica, medidas 2026", url: "https://www.hacienda.gob.es/SGFAL/FinanciacionTerritorial/Autonomica/Capitulo-I-Tributacion-Autonomica-2026.pdf" },
-        { nombre: "Impuesto sobre el Patrimonio en la Región de Murcia 2026", url: "https://guiafiscal.es/patrimonio/ip/murcia/" },
+        { nombre: "Decreto Legislativo 1/2010 de la Región de Murcia: bonificación del Impuesto sobre el Patrimonio (texto consolidado, BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10542" },
         { nombre: "Agencia Tributaria de la Región de Murcia", url: "https://agenciatributaria.carm.es/" },
       ]}
       extra={

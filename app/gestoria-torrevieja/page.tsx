@@ -23,9 +23,8 @@ export default function GestoriaTorrevieja() {
         <>
           <h2>La ciudad con más vecinos de fuera de España</h2>
           <p>
-            Torrevieja pasó de los 113.000 empadronados en el primer trimestre de 2026, y más de la mitad son
-            extranjeros, de unas 120 nacionalidades. La comunidad más numerosa ya no es la británica sino la ucraniana. Es,
-            además, la ciudad española que más creció en 2025.
+            En mayo de 2026 Torrevieja ya tenía más de 113.000 empadronados, de unas 120 nacionalidades, y más de la
+            mitad son extranjeros. La comunidad más numerosa ya no es la británica sino la ucraniana.
           </p>
           <p>
             Para una gestoría eso significa clientes con preguntas que en otras ciudades casi no aparecen: si eres
@@ -55,8 +54,8 @@ export default function GestoriaTorrevieja() {
         </p>
       }
       fuentes={[
-        { nombre: "Torrevieja supera los 113.000 habitantes (Alicante Plaza, 2026)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-supera-los-113000-habitantes-un-57-son-extranjeros-de-hasta-120-nacionalidades-diferentes" },
-        { nombre: "Torrevieja lidera el crecimiento de población en España en 2025 (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-lidera-el-crecimiento-de-poblacion-en-espana-en-2025-con-un-aumento-del-45" },
+        { nombre: "Ayuntamiento de Torrevieja: más de 113.000 empadronados (mayo de 2026)", url: "https://torrevieja.es/es/noticias/2026-05-12-torrevieja-supera-113000-habitantes-empadronados-consolida-su-crecimiento-como" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: porcentaje de extranjeros en Torrevieja, 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSINDICADORES.DibujaPagina?aNMunId=3133&aNIndicador=2&aVLengua=c" },
         { nombre: "Ley 35/2006 del IRPF (artículo 9, residencia fiscal)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764" },
         { nombre: "Agencia Tributaria: rentas imputadas de inmuebles urbanos de no residentes", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/capitulo-03-tributacion-rentas-comunes-nr/rentas-imputadas-bienes-inmuebles-urbanos.html" },
         { nombre: "Agencia Tributaria: plazos del modelo 210 tras la Orden HAC/623/2026", url: "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/declaracion-irnr-sin-establecimiento-permanente/modelo-plazo-declaracion.html" },
@@ -97,7 +96,7 @@ export default function GestoriaTorrevieja() {
             ["Ayudas directas a los comerciantes de La Plasa", "8 negocios del Mercado Municipal de Abastos afectados por la reforma", "128.000 € en total: 22.000 € a dos negocios y 14.000 € a seis, con un anticipo del 50 %", "Aprobadas en mayo"],
           ]}
           fuentes={[
-            { nombre: "Torrevieja destina 128.000 euros en ayudas directas a comerciantes de La Plasa (Alicante Plaza, mayo de 2026)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/torrevieja-destina-128000-euros-en-ayudas-directas-a-comerciantes-de-la-plasa-por-las-obras-de-reforma" },
+            { nombre: "Ayuntamiento de Torrevieja: ayudas directas a los comerciantes de La Plasa (mayo de 2026)", url: "https://torrevieja.es/es/noticias/2026-05-28-ayuntamiento-torrevieja-destina-128000-euros-ayudas-directas-comerciantes-plasa" },
           ]}
         >
           <p>

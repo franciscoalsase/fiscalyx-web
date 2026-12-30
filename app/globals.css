@@ -3662,3 +3662,16 @@ main:has(.articulo-cabeza) { container-type: inline-size; }
 @media (max-width: 479px) { .calc-guia form { grid-template-columns: 1fr; } }
 .laboral-coste .calc-guia { max-width: 46rem; margin-top: 0; background: #fff; }
 .calc-guia #ct-aviso:empty { display: none; }
+
+/* ---------- Tabla de ayudas de las ciudades: en el móvil, apilada ---------- */
+
+.tabla-ayudas-caja { margin: 1.25rem 0; }
+@media (max-width: 719px) {
+  .tabla-ayudas, .tabla-ayudas tbody, .tabla-ayudas tr, .tabla-ayudas th, .tabla-ayudas td { display: block; width: auto; }
+  .tabla-ayudas thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tabla-ayudas tbody tr { padding: 1rem 0; border-top: 2px solid var(--tinta); }
+  .tabla-ayudas tbody tr:nth-child(n) :is(th, td) { padding: 0; border: 0; }
+  .tabla-ayudas tbody th { font-weight: 700; font-size: 1.125rem; line-height: 1.35; }
+  .tabla-ayudas tbody td { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.75rem; margin-top: 0.6rem; }
+  .tabla-ayudas tbody td::before { content: attr(data-etiqueta); color: var(--grafito); }
+}

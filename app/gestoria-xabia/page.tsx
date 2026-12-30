@@ -22,9 +22,8 @@ export default function GestoriaXabia() {
         <>
           <h2>Casi la mitad de los vecinos llegaron de otro país</h2>
           <p>
-            Xàbia tiene unos 30.800 habitantes empadronados, y cerca del 47&nbsp;% tiene nacionalidad extranjera. Es uno
-            de los municipios de España con más británicos empadronados en proporción, y en verano su población se
-            multiplica.
+            Xàbia tiene unos 31.500 habitantes, y el 48&nbsp;% tiene nacionalidad extranjera. En verano su población
+            se multiplica.
           </p>
           <p>
             Por eso las consultas que más se repiten aquí no son las de un trimestre de IVA, sino las de una familia con
@@ -53,8 +52,8 @@ export default function GestoriaXabia() {
         </p>
       }
       fuentes={[
-        { nombre: "Xàbia: censo de población y nacionalidades (Jávea.com, con datos del INE)", url: "https://www.javea.com/en/censo-de-poblacion-habitantes-y-nacionalidad/" },
-        { nombre: "Calpe, primer municipio con más extranjeros que españoles; Xàbia, 47 % (idealista)", url: "https://www.idealista.com/en/news/node/870309" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de Xàbia en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3082&aVLengua=C" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: porcentaje de extranjeros en Xàbia, 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSINDICADORES.DibujaPagina?aNMunId=3082&aNIndicador=2&aVLengua=c" },
         { nombre: "Agència Tributària Valenciana: novedades fiscales y bonificación del 99 % en sucesiones", url: "https://atv.gva.es/documents/173852445/177585437/Presentaci%C3%B3n+DG+Tributos+novedades+fiscales/ad720e9a-a565-4862-bb72-c281a3a2d500" },
         { nombre: "Ley 29/1987 del Impuesto sobre Sucesiones y Donaciones (disposición adicional segunda, no residentes)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28141" },
       ]}
@@ -63,17 +62,15 @@ export default function GestoriaXabia() {
           id="xabia-ayudas"
           titulo="Bo Consum Xàbia: qué supone para tu negocio"
           filas={[
-            ["Bo Consum Xàbia 2025-2026", "Comercios y servicios de Xàbia con hasta 10 trabajadores, dados de alta en el IAE", "4.000 tarjetas de 100 € que el cliente compra por 50 €", "Adhesión del 26 de noviembre al 12 de diciembre de 2025"],
-            ["Bono Consumo de la Diputación de Alicante, 2026", "Municipios de la Marina Alta adheridos", "433.483 € asignados a Xàbia", "Las fechas las fija el Ayuntamiento"],
+            ["BoConsum Xàbia 2026, con la Diputación de Alicante", "Comercios de Xàbia adheridos; compran los empadronados", "433.483 €: el cliente compra por 75 € y paga 25 €", "Tarjetas a la venta del 27 de octubre al 25 de noviembre"],
           ]}
           fuentes={[
-            { nombre: "Xàbia abre la inscripción de comercios al Bo Consum (Jávea.com, noviembre de 2025)", url: "https://en.javea.com/xabia-abre-la-inscripcion-de-comercios-para-participar-en-el-programa-bono-consumo/" },
-            { nombre: "Bonos consumo de Xàbia 2025-2026 (Jávea.com, diciembre de 2025)", url: "https://en.javea.com/bonos-consumo-2025-4-000-tarjetas-de-100-euros-por-valor-de-50-para-reactivar-el-comercio-local/" },
-            { nombre: "La Diputación de Alicante inyectará 12,6 millones en la Marina Alta (El Debate, julio de 2026)", url: "https://www.eldebate.com/espana/comunidad-valenciana/20260731/diputacion-alicante-inyectara-126-millones-municipios-marina-alta_445625.html" },
+            { nombre: "Ayuntamiento de Xàbia: BoConsum 2026", url: "https://ajxabia.com/ver/10552/xabia-pone-en-marcha-una-nueva-campa%C3%B1a-de-boconsum-que-permitira-comprar-por-valor-de-75-euros-pagando-solo-25.html" },
+            { nombre: "Diputación de Alicante: Plan +Cerca y Bono Consumo 2026 en la Marina Alta", url: "https://www.diputacionalicante.es/noticias/la-diputacion-inyectara-126-millones-en-los-municipios-de-la-marina-alta-con-el-plan-cerca-y-el-bono-consumo/" },
           ]}
         >
           <p>
-            Si tu negocio está adherido, cada venta con tarjeta se factura por los 100 €, con el IVA sobre el total: los 50 € que pone la subvención son parte del precio.
+            Si tu negocio está adherido, cada venta con tarjeta se factura por el importe entero, con el IVA sobre el total: lo que pone la subvención es parte del precio.
           </p>
           <p>
             Para los propietarios extranjeros que no tienen negocio aquí, nada de esto cambia sus impuestos: su tema sigue siendo el modelo 210.

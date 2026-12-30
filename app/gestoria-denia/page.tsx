@@ -23,8 +23,7 @@ export default function GestoriaDenia() {
           <h2>Turismo, temporada y vecinos de muchos países</h2>
           <p>
             Dénia vive del turismo, de la restauración y de los servicios a una población que se multiplica en verano.
-            Una parte grande de sus vecinos ha llegado de otros países, y el departamento municipal de relaciones
-            internacionales atiende a más de 2.000 personas al año en sus trámites.
+            Y una parte grande de sus vecinos ha llegado de otros países.
           </p>
           <p>
             Eso trae a una gestoría consultas que en el interior casi no aparecen: el propietario que vive en Alemania y
@@ -60,7 +59,6 @@ export default function GestoriaDenia() {
       }
       fuentes={[
         { nombre: "Agencia Tributaria: ganancias patrimoniales de no residentes por la venta de inmuebles", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/capitulo-03-tributacion-rentas-comunes-nr/ganancias-patrimoniales/ganancias-patrimoniales-derivadas-venta-inmuebles.html" },
-        { nombre: "Ayuntamiento de Dénia: relaciones internacionales atiende a más de 2.000 personas al año (El Periòdic)", url: "https://www.elperiodic.com/denia/departamento-relaciones-internacionales-denia-atiende-2000-personas_1041601" },
         { nombre: "Texto refundido de la Ley del IRNR (artículos 24, 25 y 28)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4527" },
       ]}
       ayudas={
@@ -68,10 +66,11 @@ export default function GestoriaDenia() {
           id="denia-ayudas"
           titulo="Bonos consumo en Dénia: cómo se facturan"
           filas={[
-            ["Bono Consumo de la Diputación de Alicante", "Comercios y servicios de los municipios adheridos", "517.294 € asignados a Dénia en 2026", "Las fechas de la campaña y de adhesión las fija cada ayuntamiento"],
+            ["Bono Consumo 2026, con la Diputación de Alicante", "Comercios y servicios de Dénia adheridos", "517.294 €; hasta 120 € en bonos por persona", "Del 3 de noviembre al 9 de diciembre"],
           ]}
           fuentes={[
-            { nombre: "La Diputación de Alicante inyectará 12,6 millones en la Marina Alta (El Debate, julio de 2026)", url: "https://www.eldebate.com/espana/comunidad-valenciana/20260731/diputacion-alicante-inyectara-126-millones-municipios-marina-alta_445625.html" },
+            { nombre: "Ayuntamiento de Dénia: vuelven los Bonos Consumo (octubre de 2026)", url: "https://www.denia.es/es/denia/actualitat/noticia.aspx?id=7825" },
+            { nombre: "Diputación de Alicante: Plan +Cerca y Bono Consumo 2026 en la Marina Alta", url: "https://www.diputacionalicante.es/noticias/la-diputacion-inyectara-126-millones-en-los-municipios-de-la-marina-alta-con-el-plan-cerca-y-el-bono-consumo/" },
           ]}
         >
           <p>

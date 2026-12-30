@@ -33,7 +33,7 @@ export default function FacturarExtranjeros() {
       fuentes={[
         { nombre: "Ley 37/1992 del IVA, artículos 69 y 70: lugar de prestación de los servicios", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
         { nombre: "Comisión Europea: comprobar un NIF-IVA en VIES", url: "https://ec.europa.eu/taxation_customs/vies/" },
-        { nombre: "TaxDown: IVA intracomunitario y modelo 349", url: "https://taxdown.es/informacion-autonomos/iva-intracomunitario" },
+        { nombre: "Reglamento del IVA, artículos 78 a 81: declaración recapitulativa (modelo 349)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28925" },
       ]}
     >
       <h2>El cuadro rápido, para servicios</h2>

@@ -21,10 +21,8 @@ export default function GestoriaSanVicente() {
         <>
           <h2>Una ciudad universitaria que también hace empresas</h2>
           <p>
-            San Vicente del Raspeig tiene algo más de 60.000 habitantes empadronados y alberga desde 1979 el campus de la
-            Universidad de Alicante. Cuenta con unas 2.000 empresas de la industria, el comercio, la hostelería y los
-            servicios, y con alrededor de 40 empresas de investigación, desarrollo e innovación vinculadas a la
-            universidad.
+            San Vicente del Raspeig tiene unos 61.000 habitantes y el campus de la Universidad de Alicante. Al
+            comercio, la hostelería y los servicios se suman las empresas que nacen alrededor de la universidad.
           </p>
           <p>
             Eso da un perfil de cliente muy concreto: el profesional que empieza por su cuenta al terminar la carrera,
@@ -52,8 +50,7 @@ export default function GestoriaSanVicente() {
         </p>
       }
       fuentes={[
-        { nombre: "San Vicente supera por primera vez los 60.000 habitantes empadronados (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/san-vicente-supera-por-primera-vez-los-60000-habitantes-empadronados-segun-el-ine" },
-        { nombre: "San Vicente se presenta como ciudad de oportunidades, conocimiento e innovación (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/alacanti/san-vicente-se-presenta-en-china-como-una-ciudad-de-oportunidades-conocimiento-e-innovacion" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de San Vicente del Raspeig en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3122&aVLengua=C" },
         { nombre: "Agencia Tributaria: novedades de la Ley 28/2022 de empresas emergentes", url: "https://sede.agenciatributaria.gob.es/Sede/impuesto-sobre-sociedades/novedades-impuesto-sobre-sociedades/novedades-normativa________.html" },
         { nombre: "Ley 28/2022, de fomento del ecosistema de las empresas emergentes (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739" },
       ]}

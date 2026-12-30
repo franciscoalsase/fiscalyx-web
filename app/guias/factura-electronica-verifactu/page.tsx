@@ -25,9 +25,9 @@ export default function FacturaElectronica() {
       }}
       fuentes={[
         { nombre: "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701" },
-        { nombre: "Convalidación por la Diputación Permanente, 22/12/2026 (elEconomista)", url: "https://www.eleconomista.es/legal/noticias/14039172/12/26/el-congreso-confirma-el-retraso-de-la-puesta-en-marcha-de-verifactu-al-1-de-octubre-de-2028.html" },
+        { nombre: "Congreso de los Diputados: convalidación del Real Decreto-ley 43/2026 (BOE 24/12/2026)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-27040" },
         { nombre: "Agencia Tributaria: medidas del Real Decreto-ley 43/2026", url: "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html" },
-        { nombre: "Nota de Hacienda del 5 de octubre de 2026 y calendario anterior", url: "https://www.infoautonomos.com/blog/retraso-verifactu/" },
+        { nombre: "Agencia Tributaria: nota sobre el nuevo plazo, 6 de octubre de 2028", url: "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html" },
         { nombre: "Orden HAC/1028/2026, de 2 de octubre: solución pública de facturación electrónica (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20587" },
         { nombre: "Real Decreto 238/2026, de 25 de marzo: facturación electrónica obligatoria entre empresarios (BOE)", url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-7295" },
       ]}

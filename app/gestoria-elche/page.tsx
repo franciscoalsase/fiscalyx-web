@@ -22,10 +22,9 @@ export default function GestoriaElche() {
         <>
           <h2>Una ciudad que vende fuera</h2>
           <p>
-            Elche sigue siendo la capital del calzado: según el Ayuntamiento, concentra cerca de la mitad de la producción
-            nacional. Pero el sector ha cambiado. Desde 2020 han cerrado más de mil fábricas de calzado en España, y muchas
-            de las que siguen son talleres pequeños, diseñadores que fabrican por encargo o marcas que venden por internet
-            a toda Europa.
+            En Elche se fabrica alrededor del 42 % del calzado español, según el Ayuntamiento. Muchas de esas empresas
+            son talleres pequeños, diseñadores que fabrican por encargo o marcas que venden por internet a toda
+            Europa.
           </p>
           <p>
             Eso tiene consecuencias en los impuestos que no aparecen en una gestoría de cuota baja. Vender a una tienda de
@@ -61,8 +60,7 @@ export default function GestoriaElche() {
         { nombre: "Ley 37/1992 del IVA (artículos 21, 25 y 73)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
         { nombre: "Ley 20/2007 del Estatuto del trabajo autónomo (artículos 11 a 16, TRADE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409" },
         { nombre: "Real Decreto 197/2009: contrato del TRADE y su registro", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2009-3673" },
-        { nombre: "Elche y su peso en la producción de calzado (Esdiario, septiembre de 2026)", url: "https://www.esdiario.com/comunidad-valenciana/alicante/260915/197795/elche-ve-signos-recuperacion-calzado-temporadas-capa-caida.html" },
-        { nombre: "AEC: empresas de fabricación de calzado de 2020 a 2025 (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/elcheplaza/aec-alerta-del-deterioro-del-sector-del-calzado-y-sus-componentes-y-exige-un-plan-industrial-urgente" },
+        { nombre: "Ayuntamiento de Elche: la industria del calzado", url: "https://www.elche.es/promocion-economica/promocion-economica/invierte-en-elche/" },
       ]}
       extra={
         <section className="seccion seccion-banda" aria-labelledby="elche-trade">
@@ -92,11 +90,11 @@ export default function GestoriaElche() {
           titulo="Ayudas en Elche en 2026, y el IVA de los bonos consumo"
           filas={[
             ["Elx Emplea 2026", "Quien contrata a personas en paro en Elche", "Entre 2.000 € y 3.000 € por contrato", "Contratos desde el 1 de enero; plazo hasta el 31 de agosto"],
-            ["Bonos consumo", "Comercios, hostelería y servicios con domicilio fiscal en Elche", "El cliente paga 100 € por 200 € de bonos; el resto lo pone la subvención", "Adhesión del 9 al 30 de noviembre; canje del 20 de noviembre al 20 de diciembre"],
+            ["Bonos consumo", "Comercios, hostelería y servicios con domicilio fiscal en Elche", "El cliente paga 100 € por 200 € de bonos; el resto lo pone la subvención", "Adhesión hasta el 30 de noviembre; canje del 20 de noviembre al 20 de diciembre"],
           ]}
           fuentes={[
-            { nombre: "Elche aprueba las ayudas Elx Emplea 2026 (Diario de Alicante, abril de 2026)", url: "https://diariodealicante.net/subvenciones-elx-emplea-2026-elche/" },
-            { nombre: "Vuelven los bonos consumo en Elche (COPE Elche, noviembre de 2026)", url: "https://copeelche.com/vuelven-los-bonos-consumo-en-elche-con-una-inversion-de-15-millones-de-euros-para-el-comercio-local/" },
+            { nombre: "Ayuntamiento de Elche: ayudas a la contratación Elx-Emplea 2026", url: "https://www.elche.es/promocion-economica/emprendimiento/asesoramiento-emprendedores/ayudas-elx-emplea/" },
+            { nombre: "Ayuntamiento de Elche: Bonos Consumo de noviembre de 2026", url: "https://www.elche.es/2026/11/vuelven-los-bonos-consumo-en-elche-con-una-inversion-de-15-millones-de-euros-para-el-comercio-local-2/" },
           ]}
         >
           <p>

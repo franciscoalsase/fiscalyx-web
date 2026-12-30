@@ -82,9 +82,9 @@ export default function GestoriaAlicante() {
         </p>
       }
       fuentes={[
-        { nombre: "Escala autonómica del IRPF 2026 en la Comunitat Valenciana", url: "https://guiafiscal.es/irpf/valencia/" },
-        { nombre: "Tramos, mínimo personal y deducciones autonómicas", url: "https://taxdown.es/irpf/tramos-tablas-comunidad-valenciana" },
-        { nombre: "Ley 5/2026: mínimo exento del Patrimonio a 2 millones", url: "https://www.cuatrecasas.com/es/spain/art/comunidad-valenciana-novedades-tributarias-2026" },
+        { nombre: "Ley 13/1997 de la Generalitat: escala, mínimo personal, deducciones y Patrimonio (texto consolidado, BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8202" },
+        { nombre: "Generalitat Valenciana: beneficios fiscales 2026", url: "https://hisenda.gva.es/es/web/tributos/beneficis-fiscals-2026" },
+        { nombre: "Ministerio de Hacienda: Tributación autonómica, medidas 2026", url: "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-i-tributacion-autonomica-2026.pdf" },
       ]}
       extra={
         <section className="seccion" aria-labelledby="alicante-cripto">

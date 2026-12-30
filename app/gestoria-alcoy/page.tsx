@@ -22,10 +22,8 @@ export default function GestoriaAlcoy() {
         <>
           <h2>Una ciudad de empresas</h2>
           <p>
-            Alcoy tiene unos 60.000 habitantes y más de 3.700 empresas, y casi una de cada seis factura más de un millón
-            de euros al año. En l'Alcoià y el Comtat, el textil sigue a la cabeza: reúne cerca del 30&nbsp;% de la
-            facturación y del empleo industrial de las dos comarcas, y a su lado crecen la cosmética, la alimentación y
-            los servicios.
+            Alcoy tiene unos 62.000 habitantes y mucha industria para su tamaño: el textil de siempre y, a su lado, la
+            cosmética, la alimentación y los servicios.
           </p>
           <p>
             Muchas son empresas familiares que empezaron pequeñas y han ido creciendo. Y crecer tiene consecuencias que no
@@ -58,9 +56,7 @@ export default function GestoriaAlcoy() {
         </p>
       }
       fuentes={[
-        { nombre: "Alcoy alcanza los 60.372 habitantes (Alicante Plaza)", url: "https://alicanteplaza.es/alcoy-sigue-ganando-poblacion-alcanza-los-60372-habitantes-y-recupera-la-sexta-posicion-provincial" },
-        { nombre: "El 17,4 % de las empresas de Alcoy facturan más de un millón (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/el-174-de-las-empresas-en-alcoy-facturan-mas-de-un-millon-de-euros-ya-son-654-tras-sumar-un-centenar-en-tres-anos" },
-        { nombre: "El textil, a la cabeza en l'Alcoià y el Comtat (Alicante Plaza)", url: "https://alicanteplaza.es/las-empresas-textiles-siguen-a-la-cabeza-en-lalcoia-y-el-comtat-alcanzan-el-30-de-la-facturacion-y-de-los-empleos" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de Alcoy en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3009&aVLengua=C" },
         { nombre: "Ley de Sociedades de Capital (artículos 257 y 263)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544" },
       ]}
       ayudas={
@@ -71,7 +67,8 @@ export default function GestoriaAlcoy() {
             ["Ayudas al comercio: nuevas aperturas y relevos", "Microempresas que abren un comercio a pie de calle, o que lo toman en relevo, desde el 1 de enero de 2026", "80 % del gasto, hasta 2.000 €, más 300 € por un rótulo en valenciano", "Del 9 de septiembre al 6 de octubre"],
           ]}
           fuentes={[
-            { nombre: "Alcoy ofrece 2.000 euros por abrir un comercio (Talent24h, septiembre de 2026)", url: "https://talent24h.okdiario.com/?p=23397" },
+            { nombre: "Ayuntamiento de Alcoy: convocatoria de ayudas al emprendimiento y al relevo del comercio 2026", url: "https://sedeelectronica.alcoi.org/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000087480610007711" },
+            { nombre: "Ayuntamiento de Alcoy: ayudas de más de 2.000 € por establecimiento (en valenciano)", url: "https://www.alcoi.org/ca/portal/noticias2026/noticia_0399.html" },
           ]}
         >
           <p>

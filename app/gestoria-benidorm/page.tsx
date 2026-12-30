@@ -22,10 +22,8 @@ export default function GestoriaBenidorm() {
         <>
           <h2>Una ciudad que vive del turismo todo el año</h2>
           <p>
-            Benidorm cerró el censo de 2025 con 77.221 habitantes, la cifra más alta de su historia, pero en los días de
-            más afluencia multiplica por cinco su población. En 2025 sumó más de 16 millones de pernoctaciones, dos de
-            cada tres de turistas internacionales, y la comunidad extranjera más numerosa entre sus vecinos es la
-            británica.
+            Benidorm tiene unos 80.000 habitantes y en 2025 sumó más de 16 millones de pernoctaciones, dos de cada
+            tres de turistas internacionales.
           </p>
           <p>
             Para un negocio de aquí, eso se traduce en preguntas muy concretas: si a tu bar le conviene tributar por
@@ -55,15 +53,14 @@ export default function GestoriaBenidorm() {
         </p>
       }
       fuentes={[
-        { nombre: "Benidorm registra la mayor población de su historia con 77.221 habitantes (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/marinabaixa/benidorm-registra-la-mayor-poblacion-de-su-historia-con-77221-habitantes-y-podria-optar-a-gran-ciudad" },
-        { nombre: "Radiografía del turismo en Benidorm: 16 millones de pernoctaciones (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/marinabaixa/radiografia-del-turismo-en-benidorm-16-millones-de-pernoctaciones-el-67-de-los-turistas-internacionales-y-los-apartamentos-creciendo" },
-        { nombre: "Población de Benidorm en verano y residentes extranjeros (idealista)", url: "https://www.idealista.com/en/news/lifestyle-in-spain/2026/01/21/877818-this-is-the-population-of-benidorm-in-2025-summer-and-foreign-residents" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de Benidorm en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3031&aVLengua=C" },
+        { nombre: "Ayuntamiento de Benidorm: más de 16 millones de pernoctaciones en 2025", url: "https://benidorm.org/es/noticias/benidorm-rompe-la-barrera-de-los-3-millones-de-turistas-y-firma-mas-de-16-millones-de-pernoctaciones-en-2025" },
         { nombre: "Ley 37/1992 del IVA (artículo 91, tipos reducidos)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740" },
       ]}
       ayudas={
         <SeccionAyudas
           id="benidorm-ayudas"
-          titulo="Ayuda municipal a nuevos autónomos en Benidorm: abierta hasta el 31 de diciembre"
+          titulo="Ayuda municipal a nuevos autónomos en Benidorm, con plazo hasta el 31 de diciembre de 2026"
           filas={[
             ["Ayudas a nuevos autónomos y empresas 2026", "Altas como autónomo entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, con domicilio fiscal en Benidorm", "700 €; 1.000 € si estás empadronado y además tramitas licencia de apertura", "Hasta el 31 de diciembre de 2026 o hasta agotar 78.000 €"],
           ]}
@@ -82,7 +79,7 @@ export default function GestoriaBenidorm() {
       preguntas={[
         {
           p: "Me di de alta como autónomo en Benidorm en 2026. ¿Puedo pedir la ayuda municipal?",
-          r: "Si te diste de alta entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, tienes el domicilio fiscal en Benidorm y estás empadronado o has pedido licencia de apertura, sí: hasta el 31 de diciembre, mientras quede presupuesto. Son 700 € o 1.000 €.",
+          r: "Si te diste de alta entre el 1 de octubre de 2025 y el 30 de septiembre de 2026, tienes el domicilio fiscal en Benidorm y estás empadronado o has pedido licencia de apertura, sí: el plazo acaba el 31 de diciembre de 2026, mientras quede presupuesto. Son 700 € o 1.000 €.",
         },
         {
           p: "Tengo un bar en Benidorm. ¿Me conviene estar en módulos?",

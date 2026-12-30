@@ -81,7 +81,7 @@ export default function AltaAutonomo() {
         { nombre: "Orden HAC/1526/2024, que suprime el modelo 037 (BOE)", url: "https://www.boe.es/boe/dias/2025/01/09/pdfs/BOE-A-2025-410.pdf" },
         { nombre: "Seguridad Social: Import@ss, alta de autónomos", url: "https://portal.seg-social.gob.es/wps/portal/importass/importass/" },
         { nombre: "Ley 20/2007 del Estatuto del Trabajo Autónomo, artículo 38 ter: tarifa plana", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409" },
-        { nombre: "Declarando: tarifa plana para autónomos en 2026", url: "https://declarando.es/tarifa-plana-autonomos" },
+        { nombre: "Real Decreto-ley 46/2026, de 15 de diciembre: cotización en 2027 (BOE)", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373" },
       ]}
       preguntas={[
         {

@@ -22,9 +22,9 @@ export default function GestoriaOrihuela() {
         <>
           <h2>Dos Orihuelas con impuestos distintos</h2>
           <p>
-            Orihuela cerró 2025 cerca de los 89.000 habitantes, y casi todo el crecimiento vino de la costa, que sumó un
-            7,7 % en un año. En la ciudad y las pedanías pesan la huerta, el comercio y los oficios; en Orihuela Costa, la
-            hostelería, las reformas, el alquiler y una población extranjera muy grande, con los británicos a la cabeza.
+            Orihuela tiene unos 86.000 habitantes. En la ciudad y las pedanías pesan la huerta, el comercio y los
+            oficios; en Orihuela Costa, la hostelería, las reformas, el alquiler y una población extranjera muy
+            grande.
           </p>
           <p>
             Son negocios con problemas fiscales distintos. Un agricultor de La Murada tiene un régimen de IVA que no se
@@ -58,7 +58,7 @@ export default function GestoriaOrihuela() {
         { nombre: "Agencia Tributaria: cálculo de la compensación, manual de IVA 2026", url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-iva-2026/capitulo-06-regimenes-especiales-iva/regimen-especial-agricultura-ganaderia-pesca/calculo-reintegro-compensacion.html" },
         { nombre: "Generalitat Valenciana: preguntas frecuentes sobre viviendas de uso turístico (octubre de 2025)", url: "https://www.gva.es/descarregues/2025/10/124825-Preguntas_frecuentes_(FAQs)_viviendas_de_uso_turistico_16_10_2025_ultima_version.pdf" },
         { nombre: "Tribunal Supremo: sentencia 620/2026 que anula el registro único de arrendamientos (BOE)", url: "https://www.boe.es/boe/dias/2026/06/08/pdfs/BOE-A-2026-12300.pdf" },
-        { nombre: "Orihuela cierra 2025 rozando los 89.000 habitantes (Alicante Plaza)", url: "https://alicanteplaza.es/alicanteplaza/orihuela1/orihuela-cierra-2025-rozando-los-89000-habitantes-crece-un-37-con-la-costa-como-motor" },
+        { nombre: "Generalitat Valenciana, banco de datos municipal: población de Orihuela en 2026", url: "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.dibujaPagina?aNMunId=3099&aVLengua=C" },
       ]}
       extra={
         <>

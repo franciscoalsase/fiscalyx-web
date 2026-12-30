@@ -271,7 +271,7 @@ export default function Autonomos() {
               <Link href="/calculadora-cuota-autonomos/">tu cuota de autónomos</Link>,{" "}
               <Link href="/calculadora-autonomo-o-sociedad/">si te compensa una sociedad</Link>,{" "}
               <Link href="/guias/calendario-fiscal-autonomos-2027/">los plazos de 2027</Link> y{" "}
-              <Link href="/guias/cierre-del-ano-autonomos/">qué hacer antes del 31 de diciembre</Link>.
+              <Link href="/guias/cierre-del-ano-autonomos/">cómo cerrar el año</Link>.
             </p>
           </div>
         </section>

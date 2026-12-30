@@ -1,4 +1,6 @@
 // Sección de ayudas locales en las páginas de ciudad: una tabla corta, cómo tributan y las fuentes oficiales.
+const COLUMNAS = ["Ayuda", "Para quién", "Cuánto", "Plazo en 2026"];
+
 export function SeccionAyudas({
   id,
   titulo,
@@ -16,23 +18,29 @@ export function SeccionAyudas({
     <section className="seccion seccion-banda" aria-labelledby={id}>
       <div className="contenedor texto-estrecho local-texto">
         <h2 id={id}>{titulo}</h2>
-        <div className="tabla-scroll" style={{ margin: "1.25rem 0" }} tabIndex={0}>
-          <table className="tabla">
-            <thead>
-              <tr>
-                <th scope="col">Ayuda</th>
-                <th scope="col">Para quién</th>
-                <th scope="col">Cuánto</th>
-                <th scope="col">Plazo en 2026</th>
+        {/* En el móvil cada ayuda se apila con su etiqueta delante; los role mantienen la tabla para los lectores de pantalla. */}
+        <div className="tabla-scroll tabla-ayudas-caja" tabIndex={0}>
+          <table className="tabla tabla-ayudas" role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                {COLUMNAS.map((c) => (
+                  <th key={c} scope="col" role="columnheader">
+                    {c}
+                  </th>
+                ))}
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
               {filas.map((f) => (
-                <tr key={f[0]}>
-                  <th scope="row">{f[0]}</th>
-                  <td>{f[1]}</td>
-                  <td>{f[2]}</td>
-                  <td>{f[3]}</td>
+                <tr key={f[0]} role="row">
+                  <th scope="row" role="rowheader">
+                    {f[0]}
+                  </th>
+                  {f.slice(1).map((v, i) => (
+                    <td key={i} role="cell" data-etiqueta={COLUMNAS[i + 1]}>
+                      {v}
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>
